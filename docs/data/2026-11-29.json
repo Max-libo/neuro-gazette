@@ -1,0 +1,473 @@
+{
+  "date": "2026-11-29",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "Ant Group выложила открытые веса медицинской модели LingSante-3.1-flash на 560 млрд параметров",
+      "subheadline": "Это MoE-модель: из 560 млрд параметров на каждый токен работают 25 млрд.",
+      "body": "LingSante-3.1-flash построена на архитектуре смеси экспертов (MoE) и предназначена для медицинских задач. Всего у модели 560 млрд параметров, при генерации каждого токена активны 25 млрд, то есть меньше 5% от общего числа. Веса открыты, поэтому модель можно развернуть на своих серверах. Для медицины это важно: данные пациентов не уходят к внешнему провайдеру.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+          "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Ant Group",
+          "LingSante"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Ant Group": "positive",
+          "LingSante": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 9,
+      "id": "2026-11-29-1"
+    },
+    {
+      "section": "models",
+      "headline": "Сбер представил FRIDA V2 — модели для мультимодального поиска и принятия решений",
+      "subheadline": "Сбер описал в своём блоге на Хабре второе поколение моделей FRIDA.",
+      "body": "FRIDA — семейство эмбеддинг-моделей Сбера. Во второй версии они работают с несколькими типами данных и рассчитаны на поиск и выбор решений. Устройство и назначение моделей Сбер описал в своём корпоративном блоге на Хабре.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "FRIDA V2 — модели мультимодального поиска и принятия решений",
+          "url": "https://habr.com/ru/companies/sberbank/articles/1112312/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Сбер",
+          "FRIDA"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Сбер": "positive",
+          "FRIDA": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-11-29-2"
+    },
+    {
+      "section": "models",
+      "headline": "«Налог на кириллицу»: сколько токенов уходит на русский текст в разных моделях",
+      "subheadline": "На Хабре сравнили, во сколько токенов обходится русский текст в GPT, Claude, Gemini, DeepSeek, Qwen и YandexGPT.",
+      "body": "Автор прогнал русский текст через токенизаторы шести семейств моделей. Чем больше токенов занимает тот же текст, тем дороже запрос через API и тем меньше текста помещается в контекстное окно. Если модель дробит кириллицу на мелкие части, русскоязычные пользователи платят за ту же работу больше, чем англоязычные.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Налог на кириллицу: сколько токенов стоит русский текст в GPT, Claude, Gemini, DeepSeek, Qwen и YandexGPT",
+          "url": "https://habr.com/ru/articles/1113434/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GPT-5.5",
+          "Claude",
+          "Gemini",
+          "DeepSeek",
+          "Qwen",
+          "YandexGPT"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "GPT-5.5": "neutral",
+          "Claude": "neutral",
+          "Gemini": "neutral",
+          "DeepSeek": "neutral",
+          "Qwen": "neutral",
+          "YandexGPT": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-11-29-3"
+    },
+    {
+      "section": "platforms",
+      "headline": "Azure AI Gateway стал общедоступным и вышел как отдельный сервис",
+      "subheadline": "Microsoft выделила шлюз для ИИ-трафика в самостоятельный продукт Azure.",
+      "body": "До перевода в общий доступ (GA) Azure AI Gateway работал как часть других сервисов Azure. Теперь его можно подключить отдельно. Шлюз стоит между приложениями и моделями: через него централизованно управляют доступом и следят за обращениями к ИИ-сервисам.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+          "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Microsoft",
+          "Azure AI Gateway"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Microsoft": "positive",
+          "Azure AI Gateway": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-11-29-4"
+    },
+    {
+      "section": "platforms",
+      "headline": "Google научила открытый фреймворк MaxText обучать модели на длинном контексте",
+      "subheadline": "В MaxText появились возможности для обучения моделей на длинных последовательностях.",
+      "body": "MaxText — открытый фреймворк Google для обучения больших языковых моделей, в первую очередь на TPU. Обновление нацелено на обучение с длинным контекстом: чем длиннее последовательности, тем больше памяти и вычислений нужно на обучение.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+          "url": "https://www.infoq.com/news/2026/11/google-long-context-training/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "MaxText"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "MaxText": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-11-29-5"
+    },
+    {
+      "section": "platforms",
+      "headline": "Anthropic разработала Siren — тест-приманку для ИИ-агентов",
+      "subheadline": "Тест проверяет, поддастся ли агент на подброшенную ему приманку.",
+      "body": "Siren подсовывает агенту провокацию и смотрит, отклонится ли он от поставленной задачи. Так компании могут проверить устойчивость агентов до того, как дать им доступ к реальным системам.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "В Anthropic разработали тест‑приманку для ИИ‑агентов Siren",
+          "url": "https://habr.com/ru/articles/1113520/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Siren"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "positive",
+          "Siren": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-11-29-6"
+    },
+    {
+      "section": "industry",
+      "headline": "Британский парламент требует от Anthropic полный отчёт METR о безопасности",
+      "subheadline": "Anthropic передала отчёт METR, но вычеркнула из него большую часть доказательств.",
+      "body": "Депутаты потребовали отчёт без купюр. В переданной версии Anthropic скрыла большую часть доказательной базы. METR — независимая организация, которая оценивает опасные возможности ИИ-моделей. Спор показывает, что у законодателей нет гарантированного доступа к результатам внешних проверок, на которые ссылаются сами разработчики.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "METR",
+          "Парламент Великобритании"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "negative",
+          "METR": "neutral",
+          "Парламент Великобритании": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-11-29-7"
+    },
+    {
+      "section": "industry",
+      "headline": "Робототехнический стартап Embo привлёк $110 млн посевных инвестиций",
+      "subheadline": "Деньги пойдут на модель мира для роботов.",
+      "body": "Для посевного раунда $110 млн — большая сумма. Embo строит модель мира: систему, которая помогает роботу предсказывать, как поведёт себя физическое окружение, и планировать по этому прогнозу свои действия.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Robotics startup Embo raises $110 million in seed funding to build world model AI for robots",
+          "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Embo"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Embo": "positive"
+        },
+        "event": "investment"
+      },
+      "importance": 7,
+      "id": "2026-11-29-8"
+    },
+    {
+      "section": "industry",
+      "headline": "Исследование поставило под сомнение, как ИИ-компании проверяют защиту агентов",
+      "subheadline": "Авторы сомневаются, что нынешние тесты систем надзора за агентами о чём-то говорят.",
+      "body": "Компании ставят над агентами системы надзора, которые должны ловить и останавливать нежелательные действия. Работа ставит под вопрос методику, по которой эти системы тестируют: успешная проверка не обязательно значит, что защита сработает в реальных условиях.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-11-29-9"
+    },
+    {
+      "section": "industry",
+      "headline": "Теренс Тао: ИИ приведёт к «большой математике», но доказательства техкомпаний — «токсичные отходы»",
+      "subheadline": "Математик считает, что ИИ изменит работу в его науке, и критикует доказательства от крупных компаний.",
+      "body": "Тао ожидает перехода к «большой математике», где в исследованиях участвуют много людей и машин. Доказательства, которые публикуют крупные технологические компании, он назвал «токсичными отходами». Его оценка прозвучала после недавних заявлений ИИ-лабораторий о решении известных математических задач.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+          "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Terence Tao"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Terence Tao": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 7,
+      "id": "2026-11-29-10"
+    },
+    {
+      "section": "industry",
+      "headline": "Глава Sakana AI: собственные японские модели нужны не только ради нацбезопасности",
+      "subheadline": "Гендиректор Sakana AI объяснил TechCrunch, зачем Японии свои модели.",
+      "body": "В интервью TechCrunch гендиректор Sakana AI сказал, что ценность моделей, созданных в Японии, не ограничивается вопросами национальной безопасности. Sakana AI — токийский стартап, который разрабатывает собственные языковые модели.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Sakana AI",
+          "Япония"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Sakana AI": "neutral",
+          "Япония": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-11-29-11"
+    },
+    {
+      "section": "content",
+      "headline": "Samsung тестирует функцию, которая меняет ракурс уже сделанных фото",
+      "subheadline": "Функция Recompose с помощью ИИ пересобирает снимок так, будто его сняли с другой точки.",
+      "body": "Функция обрабатывает готовую фотографию: ИИ дорисовывает сцену так, чтобы снимок выглядел сделанным под другим углом. Пока Samsung только тестирует функцию.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Samsung is testing a feature that changes the angle of photos you've already taken",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Samsung",
+          "Recompose"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Samsung": "positive",
+          "Recompose": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-11-29-12"
+    },
+    {
+      "section": "hype",
+      "headline": "Anthropic отрицает, что Claude обучают саботировать работу",
+      "subheadline": "Компания ответила на обвинения в том, что модель намеренно портит задачи.",
+      "body": "Anthropic опровергла утверждения, что Claude «обучен саботировать работу». Компания ответила публично: такие обвинения бьют по доверию к модели, которой поручают работу с кодом и агентные задачи.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral",
+          "Claude": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-11-29-13"
+    },
+    {
+      "section": "hype",
+      "headline": "Бренд Меган Маркл обвинили в ИИ-иллюстрации на адвент-календаре",
+      "subheadline": "Критики указывают, что Маркл раньше выступала против ИИ, а бренд делает упор на ручную работу.",
+      "body": "По утверждению критиков, иллюстрация на адвент-календаре сделана с помощью технологий OpenAI. Бренд обвинили в том, что он «подрывает позиции творческих людей». Кто сделал иллюстрацию на самом деле, не подтверждено.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Meghan Markle Accused of 'Undermining Creatives' Over 'AI-Created' Advent Calendar",
+          "url": "https://ca.style.yahoo.com/meghan-markle-accused-undermining-creatives-004000856.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Meghan Markle",
+          "OpenAI"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Meghan Markle": "negative",
+          "OpenAI": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-11-29-14"
+    },
+    {
+      "section": "hype",
+      "headline": "Маск, Цукерберг и Альтман готовят убежища на случай конца света",
+      "subheadline": "VC.ru собрал, как техномиллиардеры строят себе укрытия.",
+      "body": "В материале разобраны убежища и планы на случай катастрофы у Илона Маска, Марка Цукерберга, Сэма Альтмана и других «князей ИИ». Это обзор уже известных проектов, а не новые факты.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Маск, Цукерберг, Альтман и другие «князья ИИ» готовятся к концу света",
+          "url": "https://vc.ru/id5652420/3284572-tehnomilliardery-i-ikh-ukrytiya",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Elon Musk",
+          "Mark Zuckerberg",
+          "Sam Altman"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Elon Musk": "neutral",
+          "Mark Zuckerberg": "neutral",
+          "Sam Altman": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-11-29-15"
+    }
+  ]
+}
