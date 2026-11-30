@@ -1,0 +1,482 @@
+{
+  "date": "2026-11-30",
+  "published": false,
+  "news": [
+    {
+      "section": "industry",
+      "headline": "Stripe: в Чёрную пятницу некоторые покупатели доверили ИИ-агентам траты больше $10 тыс.",
+      "subheadline": "По данным платёжной компании, ИИ-агенты уже совершают покупки на крупные суммы, а не только пробные заказы.",
+      "body": "Stripe опубликовала данные о покупках, которые ИИ-агенты совершали от имени пользователей в Чёрную пятницу. Часть покупателей позволила агентам потратить больше $10 тыс. Stripe проводит платежи миллионов онлайн-магазинов, поэтому её данные показывают, как реально используется агентская торговля. Сейчас банки и площадки решают, как к таким покупкам относиться: на прошлой неделе Citibank разрешил клиентам пользоваться ИИ-агентами на их собственный риск, а Amazon и Meta обсуждают снятие запрета на агента Muse в магазине Amazon. Вопросы о том, кто подтверждает покупку и кто отвечает за ошибку агента, остаются без ответа, хотя суммы уже заметные.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Stripe"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Stripe": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 9,
+      "id": "2026-11-30-1"
+    },
+    {
+      "section": "industry",
+      "headline": "Индийская платформа для вайб-кодинга Rocket закрывается",
+      "subheadline": "Сервис, который конкурировал с Lovable и Replit, прекращает работу.",
+      "body": "Rocket — индийский сервис, который собирает приложения по текстовому описанию. Он работал на том же рынке, что Lovable и Replit, которые за последний год привлекли крупные раунды. Закрытие Rocket показывает, как трудно небольшим игрокам удержаться в этом сегменте против лидеров с большим бюджетом на вычисления и маркетинг.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Rocket",
+          "Lovable",
+          "Replit",
+          "Индия"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Rocket": "negative",
+          "Lovable": "neutral",
+          "Replit": "neutral",
+          "Индия": "neutral"
+        },
+        "event": "shutdown"
+      },
+      "importance": 7,
+      "id": "2026-11-30-2"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: советник Трампа предложил ограничить доступ к ИИ-чипам, если они попадут в Китай",
+      "subheadline": null,
+      "body": "Директор Национального экономического совета Кевин Хассетт заявил, что доступ к передовым ИИ-чипам нужно ограничить, если выяснится, что к ним получил доступ Китай. По данным СМИ, власти США обсуждают ужесточение экспортного контроля после утечки чипов NVIDIA в Китай.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "U.S. should tighten access to AI chips if they're in \"bad hands,\" Trump adviser says",
+          "url": "https://washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "США могут ужесточить экспортный контроль полупроводников из-за утечки чипов Nvidia в Китай",
+          "url": "https://www.fontanka.ru/2026/11/29/76798981/",
+          "entities": [
+            "NVIDIA",
+            "США",
+            "Китай"
+          ],
+          "sentiment": "negative"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: запрещённые к ввозу чипы NVIDIA Blackwell нашли в шанхайском дата-центре",
+      "tags": {
+        "entities": [
+          "Kevin Hassett",
+          "NVIDIA",
+          "Китай",
+          "США"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Kevin Hassett": "neutral",
+          "NVIDIA": "negative",
+          "Китай": "negative",
+          "США": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-11-30-3"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: Дженсен Хуанг выступит в Конгрессе США на этой неделе",
+      "subheadline": null,
+      "body": "Гендиректора NVIDIA Дженсена Хуанга вызвали дать показания в Конгрессе на этой неделе. Слушания пройдут на фоне его возвращения на пост главы компании и истории с ввозом чипов NVIDIA в Китай.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: NVIDIA вернула Дженсена Хуанга на пост гендиректора",
+      "tags": {
+        "entities": [
+          "Jensen Huang",
+          "NVIDIA",
+          "Конгресс США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Jensen Huang": "neutral",
+          "NVIDIA": "neutral",
+          "Конгресс США": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-11-30-4"
+    },
+    {
+      "section": "industry",
+      "headline": "Почта Китая задействовала 45 человекоподобных роботов Robotera на логистическом центре",
+      "subheadline": "Роботы работают на одном из крупных сортировочных центров почтового оператора.",
+      "body": "China Post поставила 45 гуманоидных роботов производства Robotera на один из своих крупных логистических центров. Для человекоподобных роботов это большая партия: обычно компании тестируют их по нескольку штук на объекте.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Почта Китая задействовала 45 человекоподобных роботов Robotera в одном из своих крупных логистических центров",
+          "url": "https://habr.com/ru/articles/1113686/?utm_campaign=1113686&utm_source=habrahabr&utm_medium=rss",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "China Post",
+          "Robotera",
+          "Китай"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "China Post": "positive",
+          "Robotera": "positive",
+          "Китай": "neutral"
+        },
+        "event": "partnership"
+      },
+      "importance": 5,
+      "id": "2026-11-30-5"
+    },
+    {
+      "section": "industry",
+      "headline": "В Англии и Уэльсе за 2026 год нашли не меньше 25 судебных дел о злоупотреблениях ИИ",
+      "subheadline": "Журналисты собрали случаи, когда ИИ использовали в преступлениях или в ходе разбирательств.",
+      "body": "По подсчётам журналистов, с начала 2026 года в судах Англии и Уэльса рассматривали как минимум 25 дел, связанных со злоупотреблениями ИИ. Подсчёт неполный: в британской судебной статистике такие дела отдельно не учитываются.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "За 2026 год журналисты выявили не менее 25 судебных дел в Англии и Уэльсе, связанных со злоупотреблениями ИИ",
+          "url": "https://habr.com/ru/articles/1113714/?utm_campaign=1113714&utm_source=habrahabr&utm_medium=rss",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Великобритания"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Великобритания": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-11-30-6"
+    },
+    {
+      "section": "industry",
+      "headline": "Разработчик рассказал, сколько заработал на продаже исходников старых игр для обучения ИИ",
+      "subheadline": "Код старых игр стал товаром для компаний, которые собирают данные для обучения моделей.",
+      "body": "Автор статьи на Хабре продавал исходный код старых игр покупателям, которые собирают данные для обучения ИИ. В статье он описывает, как устроена такая сделка, какой код покупают и сколько удалось получить. Это ещё один пример того, как ИИ-компании ищут новые данные для обучения, кроме открытого веба.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Сколько я заработал на продаже исходного кода старых игр для обучения ИИ",
+          "url": "https://habr.com/ru/articles/1113648/?utm_campaign=1113648&utm_source=habrahabr&utm_medium=rss",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Хабр"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Хабр": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-11-30-7"
+    },
+    {
+      "section": "models",
+      "headline": "LlamaIndex выпустила OCRia-nano-1 — OCR-модель на 8,1 млн параметров для процессоров",
+      "subheadline": "Модель разбирает документы без видеокарты.",
+      "body": "OCRia-nano-1 содержит 8,1 млн параметров, это в сотни раз меньше типичных мультимодальных моделей для распознавания документов. Она рассчитана на работу на обычном процессоре, без видеокарты. LlamaIndex известна фреймворком для RAG-систем и сервисом разбора документов, и новая модель вписывается в это направление.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+          "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "LlamaIndex",
+          "OCRia-nano-1"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "LlamaIndex": "positive",
+          "OCRia-nano-1": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-11-30-8"
+    },
+    {
+      "section": "models",
+      "headline": "ИИ за 22 минуты сделал находку в архиве, историки спорят, меняет ли это их профессию",
+      "subheadline": "После споров о доказательствах в математике похожий вопрос возник у исследователей архивов.",
+      "body": "ИИ-система за 22 минуты нашла в архивных материалах то, на поиск чего у историков обычно уходит намного больше времени. Исследователи обсуждают, ждёт ли их профессию такой же поворот, как математику, где модели в последние недели предлагают доказательства давних гипотез, а специалисты спорят об их качестве.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-11-30-9"
+    },
+    {
+      "section": "platforms",
+      "headline": "Pinecone выпустила открытое расширение для векторного поиска в PostgreSQL",
+      "subheadline": "Векторный поиск Pinecone теперь работает внутри PostgreSQL как расширение с открытым кодом.",
+      "body": "До сих пор Pinecone продавала векторную базу данных как облачный сервис. Новое расширение с открытым кодом добавляет векторный поиск в PostgreSQL, поэтому командам, которые уже работают на Postgres, не нужно держать отдельное хранилище эмбеддингов для RAG и агентов. Расширение будет конкурировать с pgvector и другими похожими расширениями.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+          "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Pinecone",
+          "PostgreSQL"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Pinecone": "positive",
+          "PostgreSQL": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-11-30-10"
+    },
+    {
+      "section": "platforms",
+      "headline": "Астрономы-любители с помощью Codex нашли возможные новые экзопланеты в старых данных NASA",
+      "subheadline": "Агент для программирования помог написать код для анализа архивных наблюдений.",
+      "body": "Астрономы-любители использовали OpenAI Codex, чтобы написать код для анализа архивных данных NASA, и нашли в них кандидатов в экзопланеты. Пока это только кандидаты: чтобы признать их планетами, нужна проверка по принятым в астрономии методам.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+          "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Codex",
+          "OpenAI",
+          "NASA"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Codex": "positive",
+          "OpenAI": "positive",
+          "NASA": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-11-30-11"
+    },
+    {
+      "section": "content",
+      "headline": "KreatorFlow даёт скидку 50% на первый месяц доступа к Seedance",
+      "subheadline": "Условия Чёрной пятницы действуют до Киберпонедельника.",
+      "body": "KreatorFlow предлагает скидку 50% на первый месяц подписки и на 8% больше кредитов при покупке пакетов. По словам сервиса, цены действуют до 1 декабря.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Seedance Black Friday 2026",
+          "url": "https://kreatorflow.ai/black-friday",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "−50% на первый месяц, +8% кредитов к пакетам · до 1 декабря",
+      "tags": {
+        "entities": [
+          "KreatorFlow",
+          "Seedance"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "KreatorFlow": "neutral",
+          "Seedance": "neutral"
+        },
+        "event": "promo"
+      },
+      "importance": 5,
+      "id": "2026-11-30-12"
+    },
+    {
+      "section": "hype",
+      "headline": "Премию Atari Homebrew Awards отменили: из-за нейросетей непонятно, кто писал код",
+      "subheadline": "Организаторы конкурса самодельных игр для Atari не смогли определить авторство работ.",
+      "body": "На Atari Homebrew Awards награждают самодельные игры для старых консолей Atari. Организаторы отменили премию: из-за кода, написанного нейросетями, они не могут определить, кто автор работ. В комментариях к решению участники спорят, кого и за что теперь награждать.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Нейросети погубили ретро-игровую премию. Организаторы не могут понять, кто писал код",
+          "url": "https://4pda.to/2026/11/29/463774/nejroseti_pogubili_retro_igrovuyu_premiyu_organizatory_ne_mogut_ponyat_kto_pisal_kod",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Atari Homebrew Awards"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Atari Homebrew Awards": "negative"
+        },
+        "event": "other"
+      },
+      "importance": 7,
+      "id": "2026-11-30-13"
+    },
+    {
+      "section": "hype",
+      "headline": "Блокировки Google-аккаунтов за ИИ-клиенты: паники больше, чем подтверждённых фактов",
+      "subheadline": "Разработчик потерял аккаунт при работе с Antigravity, но кампания против российских программистов не подтверждена.",
+      "body": "SecurityLab пишет о разработчике, у которого заблокировали аккаунт Google, когда он работал с Antigravity. Google причин не назвала. Целенаправленная блокировка россиян, о которой говорит заголовок материала, ничем не подтверждена. Автор разбора на Хабре отделяет слухи от реальных причин блокировок. Риск в том, что вместе с аккаунтом пользователь теряет доступ сразу к почте, документам и другим сервисам Google.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Бан всего Google‑аккаунта за ИИ‑клиенты: где паника, а за что реально банят",
+          "url": "https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss",
+          "type": "media"
+        },
+        {
+          "title": "Google начал банить российских программистов за вайбкодинг",
+          "url": "http://www.securitylab.ru/news/584863.php",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Несколько материалов о блокировках аккаунтов Google объединены",
+      "tags": {
+        "entities": [
+          "Google",
+          "Antigravity"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Google": "negative",
+          "Antigravity": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-11-30-14"
+    },
+    {
+      "section": "hype",
+      "headline": "Продолжение: криптографы готовят заявление о возможном прорыве ИИ-лабораторий",
+      "subheadline": null,
+      "body": "Комиссия из 21 эксперта по криптографии готовит заявление: появляется всё больше признаков, что ИИ-лаборатории преодолели теоретический барьер. Подтверждения взлома пока нет.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": "Взлом RSA с помощью ИИ: СМИ пересказывают слух без оговорок",
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-11-30-15"
+    }
+  ]
+}
