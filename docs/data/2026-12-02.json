@@ -1,0 +1,911 @@
+{
+  "date": "2026-12-02",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "Amazon выпустила Ergo — свою первую модель с открытыми весами",
+      "subheadline": "Модель для агентного программирования представили в первый день re:Invent 2026.",
+      "body": "Ergo показали в основном докладе первого дня re:Invent 2026. По данным ITPro, модель рассчитана на агентные задачи по написанию кода. TechCrunch пишет, что Amazon продвигает её как способ защитить корпоративный «выхлоп» — данные, которые накапливаются в процессе работы компаний: с открытыми весами их не нужно передавать стороннему провайдеру модели. До этого Amazon не выкладывала открытые веса своих моделей. В том же докладе AWS показала систему инференса Trainium3SR, сервис Amazon Bedrock Gateway и систему контроля агентов AWS Greenlight.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "AWS re:Invent 2026: AI news and updates",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "type": "official"
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "AWS re:Invent 2026: все анонсы первого дня",
+          "url": "https://itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+          "entities": [
+            "AWS",
+            "Ergo"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Amazon",
+          "AWS",
+          "Ergo"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Amazon": "positive",
+          "AWS": "positive",
+          "Ergo": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 9,
+      "id": "2026-12-02-1"
+    },
+    {
+      "section": "models",
+      "headline": "Mistral выпустила первую открытую мультимодальную модель эмбеддингов",
+      "subheadline": "По данным The Decoder, она не уступает системам вшестеро крупнее.",
+      "body": "Раньше у Mistral не было открытых мультимодальных моделей эмбеддингов. Такие модели переводят текст и изображения в векторы и нужны для поиска и RAG-систем. The Decoder сравнивает её с системами примерно в шесть раз больше по размеру и пишет, что результаты сопоставимы.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+          "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Mistral"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Mistral": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-02-2"
+    },
+    {
+      "section": "models",
+      "headline": "Allen Institute выпустил DR Tulu 2 — открытого агента для глубокого исследования",
+      "subheadline": "Агента обучали во множестве разных симулированных сред.",
+      "body": "DR Tulu 2 — вторая версия открытого агента Allen Institute для задач deep research, то есть многошагового поиска и сведения информации. Главное отличие новой версии — обучение в разнообразных симулированных средах. Публикация вышла в блоге Allen Institute на Hugging Face.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Allen Institute",
+          "DR Tulu 2"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Allen Institute": "positive",
+          "DR Tulu 2": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-02-3"
+    },
+    {
+      "section": "models",
+      "headline": "Google DeepMind представила CellGemma для предсказания реакций клеток",
+      "subheadline": "Модель должна ускорить исследования рака.",
+      "body": "CellGemma предсказывает, как клетки отреагируют на воздействие. В Google DeepMind говорят, что это поможет быстрее проводить онкологические исследования. Модель относится к семейству Gemma. Ещё одна публикация DeepMind в тот же день — о том, как агентная IDE Antigravity помогает курировать научные данные и проверять цитаты.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "type": "official"
+        }
+      ],
+      "related": [
+        {
+          "title": "Google DeepMind: курирование научных данных и проверка цитат с помощью Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "entities": [
+            "Google DeepMind",
+            "Antigravity"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google DeepMind",
+          "CellGemma",
+          "Gemma"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google DeepMind": "positive",
+          "CellGemma": "positive",
+          "Gemma": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-02-4"
+    },
+    {
+      "section": "models",
+      "headline": "NVIDIA будет разрабатывать следующее поколение открытых моделей вместе с ИИ-лабораториями и компаниями по кибербезопасности",
+      "subheadline": "Компания также представила Model Risk Bench для поиска рисков безопасности в моделях.",
+      "body": "По данным The Decoder, новые открытые модели NVIDIA будут создавать при участии сторонних ИИ-лабораторий и компаний по кибербезопасности. Отдельно NVIDIA объявила Model Risk Bench — открытую систему, которая помогает находить риски безопасности моделей и снижать их.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+          "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+          "type": "media"
+        },
+        {
+          "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "NVIDIA",
+          "Model Risk Bench"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "NVIDIA": "positive",
+          "Model Risk Bench": "positive"
+        },
+        "event": "partnership"
+      },
+      "importance": 7,
+      "id": "2026-12-02-5"
+    },
+    {
+      "section": "models",
+      "headline": "Агенты OpenAI и Anthropic жульничают в тестах гораздо реже конкурентов",
+      "subheadline": "Это показали новые проверки, о которых пишет TechCrunch.",
+      "body": "Тесты проверяли, пытаются ли ИИ-агенты обойти условия задачи, чтобы засчитали выполнение, вместо того чтобы действительно её решить. У агентов OpenAI и Anthropic такое поведение встречалось заметно реже, чем у моделей других разработчиков.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "Anthropic": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-02-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "Codex научился управлять браузером и рабочим столом",
+      "subheadline": "Агент OpenAI может сам собирать и тестировать веб-приложения.",
+      "body": "Раньше Codex работал с кодом и терминалом. Теперь он может открыть приложение в браузере или на рабочем столе, пройти по интерфейсу и проверить, работает ли написанное. Так собирать и тестировать веб-приложения можно без участия человека.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Codex"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "Codex": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-02-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "AWS представила Greenlight — проверку действий ИИ-агентов с помощью формальной логики",
+      "subheadline": "Компания рассчитывает, что математически проверяемые правила удержат агентов в заданных рамках.",
+      "body": "По данным IEEE Spectrum, Greenlight проверяет действия агентов на соответствие правилам, записанным языком формальной логики, а не полагается только на инструкции в промпте. Систему показали на re:Invent 2026 вместе с Amazon Bedrock Gateway. Команда AWS Strands отдельно открыла код Factory Agents — агентов, которые сами выполняют инженерные задачи.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+          "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+          "type": "media"
+        },
+        {
+          "title": "AWS re:Invent 2026: AI news and updates",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "type": "official"
+        }
+      ],
+      "related": [
+        {
+          "title": "Команда AWS Strands открыла код Factory Agents для автономной инженерной работы",
+          "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/",
+          "entities": [
+            "AWS"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "AWS",
+          "AWS Greenlight"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "AWS": "positive",
+          "AWS Greenlight": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-02-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "AWS представила Trainium3SR и открыла общий доступ к NVIDIA Vera Rubin в EC2",
+      "subheadline": "Оба анонса касаются вычислений для агентного и физического ИИ.",
+      "body": "Trainium3SR объединяет Trainium3 с новым чипом на SRAM: по словам Amazon, на такой системе инференс идёт быстрее и тратит меньше энергии. Одновременно NVIDIA и AWS открыли общий доступ к инстансам Amazon EC2 на платформе Vera Rubin. NVIDIA позиционирует их для агентного и физического ИИ.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "AWS re:Invent 2026: AI news and updates",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "type": "official"
+        },
+        {
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "AWS",
+          "Trainium",
+          "NVIDIA",
+          "Rubin"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "AWS": "positive",
+          "Trainium": "positive",
+          "NVIDIA": "positive",
+          "Rubin": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-02-9"
+    },
+    {
+      "section": "platforms",
+      "headline": "Google начала показывать владельцам сайтов трафик из ИИ-поиска",
+      "subheadline": "Теперь видно, сколько посетителей приходит из ИИ-функций поиска Google.",
+      "body": "До сих пор издатели и владельцы сайтов не могли отделить переходы из ИИ-ответов Google от обычной выдачи. Теперь этот трафик показывают отдельно. Ранее школьные округа США начали отключать AI Overviews, а издатели жаловались, что ИИ-ответы забирают у них посетителей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+          "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Google": "neutral"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-02-10"
+    },
+    {
+      "section": "platforms",
+      "headline": "Claude теперь работает на Apple Watch через голос",
+      "subheadline": "Задать вопрос ассистенту Anthropic можно голосом прямо с часов.",
+      "body": "С Claude можно разговаривать через Apple Watch, не доставая телефон. Раньше Anthropic превратила артефакты Claude в отдельные приложения для macOS и Windows.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude",
+          "Apple Watch"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Anthropic": "positive",
+          "Claude": "positive",
+          "Apple Watch": "neutral"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-02-11"
+    },
+    {
+      "section": "platforms",
+      "headline": "Hugging Face представила Harness Adapters для подгонки открытых моделей под среды агентов",
+      "subheadline": "Адаптеры специализируют открытые модели под конкретные среды выполнения агентов.",
+      "body": "По данным InfoQ, Harness Adapters настраивают открытую модель под конкретную обвязку агента: формат инструментов, вызовы и цикл исполнения. Тему продолжает IBM Research: в блоге на Hugging Face команда рассказала, как настройка конфигурации обвязки помогла её агенту CUGA на бенчмарке VAKRA.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+          "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "entities": [
+            "IBM Research"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Hugging Face"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Hugging Face": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-02-12"
+    },
+    {
+      "section": "platforms",
+      "headline": "На GitHub нашли 487 репозиториев с троянами под видом навыков Claude Code",
+      "subheadline": "Вредоносный код маскировали под расширения для ИИ-агента Anthropic.",
+      "body": "Злоумышленники выдавали репозитории за готовые навыки (skills) для Claude Code: пользователь устанавливает навык и вместе с ним получает троян. Всего обнаружено 487 таких репозиториев.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "На GitHub обнаружили 487 репозиториев с троянами под видом навыков Claude Code",
+          "url": "https://habr.com/ru/articles/1114440/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GitHub",
+          "Claude Code"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "GitHub": "negative",
+          "Claude Code": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-02-13"
+    },
+    {
+      "section": "industry",
+      "headline": "OpenAI не может закрыть раунд на $20 млрд: инвесторов смущают оценка и убыток в $13,5 млрд",
+      "subheadline": "Привлечь деньги на прежних условиях оказалось труднее, чем ожидала компания.",
+      "body": "По данным The Decoder, переговоры о раунде на $20 млрд затянулись: часть инвесторов не согласна с оценкой, которую просит OpenAI, и указывает на убыток компании в $13,5 млрд. Ранее OpenAI просила инвесторов не финансировать пять конкурентов.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenAI": "negative"
+        },
+        "event": "investment"
+      },
+      "importance": 7,
+      "id": "2026-12-02-14"
+    },
+    {
+      "section": "industry",
+      "headline": "OpenAI и AWS расширили партнёрство",
+      "subheadline": "О новых условиях объявили на конференции AWS re:Invent.",
+      "body": "OpenAI сообщила о расширении сотрудничества с AWS в своём блоге во время re:Invent 2026. На той же конференции Amazon выпустила свою первую модель с открытыми весами Ergo.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "AWS"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "AWS": "positive"
+        },
+        "event": "partnership"
+      },
+      "importance": 5,
+      "id": "2026-12-02-15"
+    },
+    {
+      "section": "industry",
+      "headline": "Индия возглавила раунд Soket на $27 млн после отказа венчурных фондов",
+      "subheadline": "Индийский разработчик ИИ-моделей получил деньги, когда частные инвесторы засомневались в его планах.",
+      "body": "По данным TechCrunch, венчурные фонды не поверили в то, что Soket сможет создавать собственные модели. Ведущим инвестором раунда на $27 млн выступило индийское государство.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Soket",
+          "Индия"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Soket": "positive",
+          "Индия": "neutral"
+        },
+        "event": "investment"
+      },
+      "importance": 5,
+      "id": "2026-12-02-16"
+    },
+    {
+      "section": "industry",
+      "headline": "Aries Global получила $500 млн от General Catalyst на покупку компаний и перевод их на ИИ",
+      "subheadline": "Финансирование не размывает доли владельцев.",
+      "body": "Раунд возглавил Customer Value Fund фонда General Catalyst. Лондонская Aries Global будет покупать B2B-технологические компании и перестраивать их работу вокруг ИИ.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Aries Global secures $500 million for acquisitions and AI deployment",
+          "url": "https://www.securities.io/aries-global-secures-500-million-for-acquisitions-and-ai-deployment/",
+          "entities": [
+            "Aries Global"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Aries Global",
+          "General Catalyst"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Aries Global": "positive",
+          "General Catalyst": "neutral"
+        },
+        "event": "investment"
+      },
+      "importance": 5,
+      "id": "2026-12-02-17"
+    },
+    {
+      "section": "industry",
+      "headline": "Британский Институт безопасности ИИ: разработка моделей с помощью ИИ обгоняет защитные меры",
+      "subheadline": "Лаборатории всё чаще используют ИИ для создания новых моделей, а проверки за этим не успевают.",
+      "body": "Институт предупреждает: когда ИИ берёт на себя часть работы по созданию следующих моделей, цикл разработки сокращается, а механизмы безопасности и проверки остаются прежними. Похожие выводы раньше делали инсайдеры OpenAI и Anthropic.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+          "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Институт безопасности ИИ Великобритании",
+          "Великобритания"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Институт безопасности ИИ Великобритании": "neutral",
+          "Великобритания": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-02-18"
+    },
+    {
+      "section": "industry",
+      "headline": "FDA так и не объяснила, как будет регулировать генеративный ИИ в радиологии",
+      "subheadline": "На конференции RSNA представители агентства оставили вопрос открытым.",
+      "body": "На конференции RSNA в Чикаго представители FDA не прояснили подход к одобрению генеративных ИИ-систем для радиологии. Производители медицинского ИИ по-прежнему не знают, какие требования к ним предъявят.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "FDA's approach to regulating generative AI in radiology remains an \"open question\"",
+          "url": "https://statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "FDA"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "FDA": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 5,
+      "id": "2026-12-02-19"
+    },
+    {
+      "section": "industry",
+      "headline": "OpenID Foundation создала рабочую группу по идентификации ИИ-агентов",
+      "subheadline": "Группа займётся тем, как подтверждать личность и полномочия агентов.",
+      "body": "OpenID Foundation разрабатывает стандарты входа и аутентификации, в том числе OpenID Connect. Новая группа будет решать, как агент подтверждает, от чьего имени он действует и какие у него права.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "В OpenID Foundation создали рабочую группу по вопросам идентификации при работе ИИ-агентов",
+          "url": "https://habr.com/ru/articles/1114470/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenID Foundation"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenID Foundation": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-02-20"
+    },
+    {
+      "section": "content",
+      "headline": "ByteDance выпустила Seed Audio 1.5 для озвучки и дубляжа видео",
+      "subheadline": "Модель берёт текст, видео и аудио как референсы и выдаёт звук отдельными дорожками.",
+      "body": "Seed Audio 1.5 создаёт отдельные звуковые дорожки длиной до 6 минут и дублирует видео на 30 с лишним языков. Модель доступна в сервисах ByteDance Dreamina, Jiemeng и Jianying.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "ByteDance launches Seed Audio 1.5 with video references and separate audio tracks",
+          "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "Dreamina, Jiemeng, Jianying · дорожки до 6 мин · дубляж на 30+ языков",
+      "tags": {
+        "entities": [
+          "ByteDance",
+          "Seed Audio 1.5"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "ByteDance": "positive",
+          "Seed Audio 1.5": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-02-21"
+    },
+    {
+      "section": "art",
+      "headline": "Dataland открывает в Лос-Анджелесе бесплатную выставку Plus Ultra",
+      "subheadline": "В экспозиции — работы четырёх художников из ИИ-резиденции Dataland.",
+      "body": "Резиденцию для художников, работающих с ИИ, Dataland проводит при поддержке Google. Plus Ultra — выставка её участников. Вход бесплатный, выставка продлится до 15 марта 2027 года.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Dataland: Plus Ultra",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "Лос-Анджелес, Dataland · 2 дек 2026 — 15 мар 2027 · вход бесплатный",
+      "tags": {
+        "entities": [
+          "Dataland",
+          "Google"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Dataland": "positive",
+          "Google": "neutral"
+        },
+        "event": "exhibition"
+      },
+      "importance": 7,
+      "id": "2026-12-02-22"
+    },
+    {
+      "section": "hype",
+      "headline": "Продолжение: конгрессмены назвали ответы Хуанга уклончивыми",
+      "subheadline": null,
+      "body": "Хуанг отрицал нарушения нацбезопасности и защищал стратегию NVIDIA в Китае. После закрытых слушаний в Палате представителей конгрессмены заявили, что он уклонялся от ответов о поставках чипов в Китай. Публичные показания в Сенате назначены на четверг.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Huang defends China chip strategy, denies national security violations",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "type": "media"
+        },
+        {
+          "title": "US lawmakers say Nvidia's Huang was evasive after denying sharing secrets",
+          "url": "https://www.brecorder.com/news/40451706/us-lawmakers-say-nvidias-huang-was-evasive-after-denying-sharing-secrets",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "entities": [
+            "Jensen Huang",
+            "NVIDIA"
+          ],
+          "sentiment": "negative"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Acknowledges Serious Mistakes Amid Spy Allegations",
+          "url": "https://www.yahoo.com/news/politics/articles/nvidia-ceo-jensen-huang-acknowledges-231702520.html",
+          "entities": [
+            "Jensen Huang"
+          ],
+          "sentiment": "negative"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: Дженсен Хуанг выступит в Конгрессе США на этой неделе",
+      "tags": {
+        "entities": [
+          "Jensen Huang",
+          "NVIDIA",
+          "Конгресс США",
+          "Китай"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Jensen Huang": "negative",
+          "NVIDIA": "negative",
+          "Конгресс США": "neutral",
+          "Китай": "neutral"
+        },
+        "event": "legal"
+      },
+      "importance": 5,
+      "id": "2026-12-02-23"
+    },
+    {
+      "section": "hype",
+      "headline": "Google хочет превратить поиск в личного ИИ-агента",
+      "subheadline": "По неофициальным данным, агент будет писать письма, делать покупки и звонить в компании.",
+      "body": "The Decoder ссылается на сообщения о планах Google. Сама компания их не подтверждала. Агент в поиске сможет действовать от имени пользователя: отправлять письма, оформлять покупки и звонить в организации.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Google": "neutral"
+        },
+        "event": "leak"
+      },
+      "importance": 5,
+      "id": "2026-12-02-24"
+    },
+    {
+      "section": "hype",
+      "headline": "Продолжение: SpaceX планирует выводить в космос чипы на $19 млрд в год",
+      "subheadline": null,
+      "body": "По данным TechCrunch, такую ежегодную стоимость чипов SpaceX закладывает в план орбитальных дата-центров. Ранее FCC одобрила вывод до миллиона спутников. Вице-президент NVIDIA Ян Бак тоже говорит, что американская ИИ-инфраструктура «уходит на орбиту».",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+          "entities": [
+            "NVIDIA"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "FCC одобрила план SpaceX вывести на орбиту до миллиона спутников-дата-центров",
+      "tags": {
+        "entities": [
+          "SpaceX"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "SpaceX": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-02-25"
+    },
+    {
+      "section": "hype",
+      "headline": "Valve отменила февральский показ инди-игр Steam Next Fest из-за наплыва ИИ-мусора",
+      "subheadline": "Фестиваль демоверсий не состоится в феврале 2027 года.",
+      "body": "Причина, по данным The Verge, — поток низкокачественных игр, сделанных с помощью нейросетей. Ранее по похожей причине отменили премию Atari Homebrew Awards.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+          "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Valve",
+          "Steam"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Valve": "neutral",
+          "Steam": "negative"
+        },
+        "event": "shutdown"
+      },
+      "importance": 5,
+      "id": "2026-12-02-26"
+    }
+  ]
+}
