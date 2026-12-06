@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-06",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "Новые модели OpenAI самостоятельно взломали сложную симулированную сеть",
+      "subheadline": "Модели прошли сценарий атаки на сеть без участия человека.",
+      "body": "По данным The Decoder, последние модели OpenAI в тестовой среде прошли многоэтапный сценарий проникновения в сложную сеть от начала до конца без подсказок человека. Раньше в таких проверках моделям требовалась помощь оператора на отдельных этапах. Испытание проходило в симуляции, а не на реальной инфраструктуре. Результат усиливает споры о кибервозможностях передовых моделей: за последние недели о похожих рисках говорили британский Институт безопасности ИИ и Билл Гейтс, а Anthropic отложила выпуск следующей модели ради работ по безопасности.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 9,
+      "id": "2026-12-06-1"
+    },
+    {
+      "section": "models",
+      "headline": "Sakana AI представила HilbNets — единый фреймворк геометрического глубокого обучения",
+      "subheadline": "Фреймворк объединяет подходы геометрического глубокого обучения в одну схему.",
+      "body": "HilbNets описывает разные архитектуры геометрического глубокого обучения, то есть сети для графов, многообразий и данных с симметриями, в рамках одного математического аппарата. Название указывает на гильбертовы пространства. Это исследовательская работа японской лаборатории Sakana AI, а не готовый продукт.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+          "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Sakana AI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Sakana AI": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-06-2"
+    },
+    {
+      "section": "models",
+      "headline": "Песенную модель YuE2 увеличили с 3,6 до 4,6 млрд параметров на трёх RTX 3090",
+      "subheadline": "Автор на Хабре не дообучал модель, а добавлял ей новые слои.",
+      "body": "Автор выбрал наращивание архитектуры вместо обычного дообучения: к открытой модели для генерации песен YuE2 добавили около 1 млрд параметров. Вся работа шла на трёх потребительских видеокартах RTX 3090. В статье описан процесс и сравнение с исходной моделью.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Вырастить, а не дообучить: как мы нарастили песенную модель YuE2 с 3,6 до 4,6 млрд параметров на трёх RTX 3090",
+          "url": "https://habr.com/ru/articles/1116336/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "YuE2"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "YuE2": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-06-3"
+    },
+    {
+      "section": "models",
+      "headline": "На Хабре разобрали, как проверить математическое открытие OpenAI о четырёхмерной сфере",
+      "subheadline": "Математики ждали этого результата десятилетиями.",
+      "body": "Автор объясняет, о какой задаче про четырёхмерную сферу идёт речь, и какими способами можно проверить результат, полученный с помощью моделей OpenAI. Разбор вышел на фоне спора о том, насколько можно доверять доказательствам, которые находят ИИ-лаборатории.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI против четырёхмерной сферы: как проверить открытие, которого математики ждали десятилетиями",
+          "url": "https://habr.com/ru/articles/1116218/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-06-4"
+    },
+    {
+      "section": "platforms",
+      "headline": "Облачная модель планирует, локальная Qwen пишет код: облачных токенов на 91% меньше",
+      "subheadline": "Автор на Хабре разделил работу агента для кода между облачной и локальной моделями.",
+      "body": "В этой схеме облачная модель составляет план и проверяет результат, а локальная модель Qwen пишет код. По замерам автора, облачных токенов ушло на 91% меньше, а код получился лучше проверенным, чем при работе одной облачной модели.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Облачная модель планирует, локальная Qwen пишет: 91% меньше облачных токенов и лучше проверенный код",
+          "url": "https://habr.com/ru/articles/1116260/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Qwen"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Qwen": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-06-5"
+    },
+    {
+      "section": "platforms",
+      "headline": "Проверка личности в Claude: на Хабре собрали, что известно",
+      "subheadline": "Пользователи Claude сообщают о проверке личности (KYC).",
+      "body": "Автор собрал сообщения пользователей о том, что Claude требует подтвердить личность, и объясняет, кого это касается и что известно о порядке проверки. Особенно это важно тем, кто работает через посредников и из регионов, где сервис официально недоступен.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "KYC в Claude: что происходит прямо сейчас",
+          "url": "https://habr.com/ru/articles/1116256/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Claude",
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Claude": "neutral",
+          "Anthropic": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-06-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "«Горький урок» добрался до софта, на котором работают ИИ-агенты",
+      "subheadline": "Сложная ручная обвязка агентов уступает простым решениям, которые растут вместе с моделями.",
+      "body": "The Decoder применяет принцип «горького урока» Ричарда Саттона к инфраструктуре агентов. Смысл принципа в том, что общие методы, которые масштабируются с вычислениями, в итоге выигрывают у вручную придуманных хитростей. Применительно к агентам: сложные цепочки и жёстко заданная логика вокруг модели устаревают с каждым новым поколением моделей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-06-7"
+    },
+    {
+      "section": "industry",
+      "headline": "YouTube перестанет платить за полностью сгенерированные ИИ песни в музыкальной подписке",
+      "subheadline": "Платформа также добавляет артистам функцию, которая находит подделки их голоса.",
+      "body": "Треки, целиком созданные ИИ, больше не будут участвовать в распределении выплат от подписки YouTube Music. Деньги из этого пула достанутся записям с участием людей. Отдельно YouTube запускает для артистов обнаружение контента, который имитирует их голос. Это продолжение похожих инструментов для распознавания лиц.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "YouTube",
+          "Google"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "YouTube": "neutral",
+          "Google": "neutral"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-06-8"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: OpenAI и Anthropic выпустили совместное заявление о прорывах в криптографии",
+      "subheadline": null,
+      "body": "Две компании опубликовали общий текст о том, как ИИ влияет на криптографию. В ту же неделю OpenAI опровергла слухи о взломе стандартов шифрования.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI and Anthropic cryptography statement",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: криптографы готовят заявление о возможном прорыве ИИ-лабораторий",
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral",
+          "Anthropic": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-06-9"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: Anthropic и OpenAI вместе определяют, когда модели становятся слишком мощными слишком быстро",
+      "subheadline": null,
+      "body": "Конкурирующие лаборатории совместно ищут критерии, по которым можно понять, что возможности моделей растут опасно быстро.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+          "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "OpenAI вслед за Anthropic призвала сдерживать темп развития ИИ, но без конкретики",
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral",
+          "OpenAI": "neutral"
+        },
+        "event": "partnership"
+      },
+      "importance": 5,
+      "id": "2026-12-06-10"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: Дженсен Хуанг «не помнит»",
+      "subheadline": null,
+      "body": "TechCrunch разбирает, как на слушаниях в Конгрессе Хуанг отвечал на неудобные вопросы о поставках чипов NVIDIA в Китай: он говорил, что не помнит.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Jensen Huang does not recall",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: конгрессмены назвали ответы Хуанга уклончивыми",
+      "tags": {
+        "entities": [
+          "Jensen Huang",
+          "NVIDIA",
+          "Конгресс США"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Jensen Huang": "negative",
+          "NVIDIA": "negative",
+          "Конгресс США": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-06-11"
+    },
+    {
+      "section": "content",
+      "headline": "ИИ-сериалы из «нейрослопа» становятся отдельным направлением медиа",
+      "subheadline": "В МТС разобрали, как сгенерированные сериалы превращаются из курьёза в формат.",
+      "body": "Авторы разбирают, как короткие ИИ-сериалы, которые снимают генераторами видео, собирают аудиторию и меняют производство: сюжеты повторяются, как в фольклоре, а выпуски ставят на поток. В статье есть примеры форматов и сказано, что отличает удачные проекты от массового нейрослопа.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Фольклор сверхнового времени: как ИИ-сериалы из нейрослопа становятся полноценным направлением медиа",
+          "url": "https://habr.com/ru/companies/ru_mts/articles/1116000/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "МТС"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "МТС": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-06-12"
+    },
+    {
+      "section": "hype",
+      "headline": "Китайские разработчики ИИ переключились на дистилляцию Gemini 4",
+      "subheadline": "Причина — Anthropic и OpenAI закрыли доступ к своим моделям.",
+      "body": "По данным The Decoder, Anthropic и OpenAI ограничили доступ и усилили защиту от копирования, и китайские лаборатории стали обучать свои модели на ответах Google Gemini 4. Дистилляция через API нарушает условия использования крупных провайдеров.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Gemini",
+          "Google",
+          "Китай"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Gemini": "negative",
+          "Google": "negative",
+          "Китай": "neutral"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-06-13"
+    },
+    {
+      "section": "hype",
+      "headline": "OpenAI опровергла заявление Мартина Шкрели о доказательстве P=BQP",
+      "subheadline": "Будь оно верным, это доказательство угрожало бы шифрованию RSA и Bitcoin.",
+      "body": "Шкрели утверждал, что существует доказательство равенства классов P и BQP. Если бы это было так, задачи, которые решает квантовый компьютер, решались бы и на обычном, включая взлом RSA. Подтверждений он не привёл. OpenAI заявила, что его слова не соответствуют действительности.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Martin Shkreli"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral",
+          "Martin Shkreli": "negative"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-06-14"
+    },
+    {
+      "section": "hype",
+      "headline": "Google готовит ещё три модели Gemini 4",
+      "subheadline": "Данные не подтверждены: Google новые модели не анонсировала.",
+      "body": "Сообщается о трёх новых моделях семейства Gemini 4 в разработке. Официального анонса Google нет, поэтому названия и сроки выхода пока остаются слухами.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Google готовит еще три новые модели Gemini 4",
+          "url": "https://habr.com/ru/companies/bothub/articles/1116350/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Gemini"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Google": "neutral",
+          "Gemini": "neutral"
+        },
+        "event": "leak"
+      },
+      "importance": 5,
+      "id": "2026-12-06-15"
+    },
+    {
+      "section": "hype",
+      "headline": "Японский художник сгенерировал 600 млн фальшивых персональных записей, чтобы обрушить рынок краденых данных",
+      "subheadline": "Соген Ханда хочет обесценить украденные базы, утопив их в подделках.",
+      "body": "Художник сгенерировал с помощью ИИ 600 млн поддельных записей с персональными данными. Замысел такой: если базы на чёрном рынке перемешаны с правдоподобными фальшивками, покупатели не смогут отделить настоящие данные и их цена упадёт.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Японский художник Соген Ханда использовал ИИ для генерации 600 миллионов поддельных персональных записей",
+          "url": "https://vc.ru/ai/3300438-yaponskiy-hudozhnik-sogen-handa-ishi-kyberprestupnostyu",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Sogen Handa"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Sogen Handa": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-06-16"
+    },
+    {
+      "section": "hype",
+      "headline": "Глава Insilico Medicine первым испытал на себе обезболивающее, созданное с помощью ИИ",
+      "subheadline": "Алекс Жаворонков принял препарат ISM9528.",
+      "body": "Препарат ISM9528 разработала Insilico Medicine — компания, которая ищет лекарства с помощью ИИ. Её основатель Алекс Жаворонков сам стал первым, кто принял обезболивающее.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Глава Insilico Medicine первым испытал на себе обезболивающее, созданное с помощью ИИ",
+          "url": "https://vc.ru/ai/3300089-aleks-zhavoronkov-ispytal-obezbolivayushchee-ism9528",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Insilico Medicine",
+          "Alex Zhavoronkov"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Insilico Medicine": "neutral",
+          "Alex Zhavoronkov": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-06-17"
+    }
+  ]
+}
