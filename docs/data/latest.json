@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "published": false,
   "news": [
     {
-      "section": "models",
-      "headline": "Новые модели OpenAI самостоятельно взломали сложную симулированную сеть",
-      "subheadline": "Модели прошли сценарий атаки на сеть без участия человека.",
-      "body": "По данным The Decoder, последние модели OpenAI в тестовой среде прошли многоэтапный сценарий проникновения в сложную сеть от начала до конца без подсказок человека. Раньше в таких проверках моделям требовалась помощь оператора на отдельных этапах. Испытание проходило в симуляции, а не на реальной инфраструктуре. Результат усиливает споры о кибервозможностях передовых моделей: за последние недели о похожих рисках говорили британский Институт безопасности ИИ и Билл Гейтс, а Anthropic отложила выпуск следующей модели ради работ по безопасности.",
+      "section": "industry",
+      "headline": "Стартап вайб-кодинга Anything закрывает конструктор приложений через год после оценки в $100 млн",
+      "subheadline": "Сервис, который собирал приложения по текстовому описанию, прекращает работу.",
+      "body": "По данным TechCrunch, стартап Anything закрывает свой ИИ-конструктор приложений. Примерно годом раньше компания достигла оценки в $100 млн. Это уже второе закрытие в нише вайб-кодинга за неделю: незадолго до этого о закрытии объявила индийская платформа Rocket. Рынок конструкторов, которые собирают приложения по текстовому запросу, переполнен, а крупные разработчики моделей и IDE встраивают такие же функции в свои продукты. Из-за этого небольшим сервисам всё труднее удерживать пользователей и выручку. Ранее мы писали, что стартапы вайб-кодинга начали искать рост в рекламе.",
       "tier": "hero",
       "sources": [
         {
-          "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
           "type": "media"
         }
       ],
@@ -20,114 +20,62 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "OpenAI"
+          "Anything"
         ],
-        "sentiment": "neutral",
+        "sentiment": "negative",
         "entity_sentiment": {
-          "OpenAI": "neutral"
+          "Anything": "negative"
         },
-        "event": "research"
+        "event": "shutdown"
       },
       "importance": 9,
-      "id": "2026-12-06-1"
+      "id": "2026-12-07-1"
     },
     {
-      "section": "models",
-      "headline": "Sakana AI представила HilbNets — единый фреймворк геометрического глубокого обучения",
-      "subheadline": "Фреймворк объединяет подходы геометрического глубокого обучения в одну схему.",
-      "body": "HilbNets описывает разные архитектуры геометрического глубокого обучения, то есть сети для графов, многообразий и данных с симметриями, в рамках одного математического аппарата. Название указывает на гильбертовы пространства. Это исследовательская работа японской лаборатории Sakana AI, а не готовый продукт.",
+      "section": "industry",
+      "headline": "Продолжение: генпрокурор США не видит преступлений в действиях NVIDIA",
+      "subheadline": null,
+      "body": "Генеральный прокурор США Тодд Бланш заявил, что не считает, что NVIDIA совершала преступления. Сенатор Уоррен, наоборот, требовала уголовного преследования Дженсена Хуанга.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
-          "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+          "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
           "type": "media"
         }
       ],
       "related": [],
       "unconfirmed": false,
-      "duplicate_note": null,
+      "duplicate_note": "Продолжение: Уоррен обвинила Хуанга во лжи Конгрессу и потребовала уголовного преследования",
       "tags": {
         "entities": [
-          "Sakana AI"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Sakana AI": "positive"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-06-2"
-    },
-    {
-      "section": "models",
-      "headline": "Песенную модель YuE2 увеличили с 3,6 до 4,6 млрд параметров на трёх RTX 3090",
-      "subheadline": "Автор на Хабре не дообучал модель, а добавлял ей новые слои.",
-      "body": "Автор выбрал наращивание архитектуры вместо обычного дообучения: к открытой модели для генерации песен YuE2 добавили около 1 млрд параметров. Вся работа шла на трёх потребительских видеокартах RTX 3090. В статье описан процесс и сравнение с исходной моделью.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Вырастить, а не дообучить: как мы нарастили песенную модель YuE2 с 3,6 до 4,6 млрд параметров на трёх RTX 3090",
-          "url": "https://habr.com/ru/articles/1116336/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "YuE2"
+          "Todd Blanche",
+          "NVIDIA",
+          "Минюст США",
+          "Elizabeth Warren"
         ],
         "sentiment": "neutral",
         "entity_sentiment": {
-          "YuE2": "neutral"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-06-3"
-    },
-    {
-      "section": "models",
-      "headline": "На Хабре разобрали, как проверить математическое открытие OpenAI о четырёхмерной сфере",
-      "subheadline": "Математики ждали этого результата десятилетиями.",
-      "body": "Автор объясняет, о какой задаче про четырёхмерную сферу идёт речь, и какими способами можно проверить результат, полученный с помощью моделей OpenAI. Разбор вышел на фоне спора о том, насколько можно доверять доказательствам, которые находят ИИ-лаборатории.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "OpenAI против четырёхмерной сферы: как проверить открытие, которого математики ждали десятилетиями",
-          "url": "https://habr.com/ru/articles/1116218/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "OpenAI"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "OpenAI": "neutral"
+          "Todd Blanche": "neutral",
+          "NVIDIA": "positive",
+          "Минюст США": "neutral",
+          "Elizabeth Warren": "negative"
         },
         "event": "statement"
       },
       "importance": 5,
-      "id": "2026-12-06-4"
+      "id": "2026-12-07-2"
     },
     {
-      "section": "platforms",
-      "headline": "Облачная модель планирует, локальная Qwen пишет код: облачных токенов на 91% меньше",
-      "subheadline": "Автор на Хабре разделил работу агента для кода между облачной и локальной моделями.",
-      "body": "В этой схеме облачная модель составляет план и проверяет результат, а локальная модель Qwen пишет код. По замерам автора, облачных токенов ушло на 91% меньше, а код получился лучше проверенным, чем при работе одной облачной модели.",
-      "tier": "compact",
+      "section": "industry",
+      "headline": "Глава Pangram признал, что детектору ИИ-текстов доверяют больше, чем следует",
+      "subheadline": "Руководитель компании-разработчика сам предостерёг от того, чтобы считать вердикт детектора окончательным.",
+      "body": "По данным The Decoder, CEO Pangram сказал, что пользователи доверяют детектору ИИ-текстов сильнее, чем позволяет его точность. Детекторы вроде Pangram используют вузы, издательства и работодатели, и одного их вердикта бывает достаточно, чтобы обвинить автора. Ранее мы писали, что автору, которого ИИ-детектор обвинил по ошибке, пришлось доказывать своё авторство черновиками, письмами и интервью.",
+      "tier": "regular",
       "sources": [
         {
-          "title": "Облачная модель планирует, локальная Qwen пишет: 91% меньше облачных токенов и лучше проверенный код",
-          "url": "https://habr.com/ru/articles/1116260/",
+          "title": "Pangram's own CEO says people trust the AI detector more than they should",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
           "type": "media"
         }
       ],
@@ -136,58 +84,27 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Qwen"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Qwen": "positive"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-06-5"
-    },
-    {
-      "section": "platforms",
-      "headline": "Проверка личности в Claude: на Хабре собрали, что известно",
-      "subheadline": "Пользователи Claude сообщают о проверке личности (KYC).",
-      "body": "Автор собрал сообщения пользователей о том, что Claude требует подтвердить личность, и объясняет, кого это касается и что известно о порядке проверки. Особенно это важно тем, кто работает через посредников и из регионов, где сервис официально недоступен.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "KYC в Claude: что происходит прямо сейчас",
-          "url": "https://habr.com/ru/articles/1116256/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Claude",
-          "Anthropic"
+          "Pangram"
         ],
         "sentiment": "neutral",
         "entity_sentiment": {
-          "Claude": "neutral",
-          "Anthropic": "neutral"
+          "Pangram": "neutral"
         },
         "event": "statement"
       },
-      "importance": 5,
-      "id": "2026-12-06-6"
+      "importance": 7,
+      "id": "2026-12-07-3"
     },
     {
-      "section": "platforms",
-      "headline": "«Горький урок» добрался до софта, на котором работают ИИ-агенты",
-      "subheadline": "Сложная ручная обвязка агентов уступает простым решениям, которые растут вместе с моделями.",
-      "body": "The Decoder применяет принцип «горького урока» Ричарда Саттона к инфраструктуре агентов. Смысл принципа в том, что общие методы, которые масштабируются с вычислениями, в итоге выигрывают у вручную придуманных хитростей. Применительно к агентам: сложные цепочки и жёстко заданная логика вокруг модели устаревают с каждым новым поколением моделей.",
+      "section": "industry",
+      "headline": "The Decoder: прогнозам Кремниевой долины об ИИ не стоит верить на слово",
+      "subheadline": "Разбор того, почему к прогнозам технологических компаний о развитии ИИ нужно относиться осторожно.",
+      "body": "The Decoder советует критически оценивать прогнозы руководителей и инвесторов из Кремниевой долины о сроках и последствиях развития ИИ. Аргумент издания: у авторов таких прогнозов есть коммерческий интерес в том, как они будут восприняты.",
       "tier": "compact",
       "sources": [
         {
-          "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+          "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
           "type": "media"
         }
       ],
@@ -201,18 +118,18 @@
         "event": "statement"
       },
       "importance": 5,
-      "id": "2026-12-06-7"
+      "id": "2026-12-07-4"
     },
     {
       "section": "industry",
-      "headline": "YouTube перестанет платить за полностью сгенерированные ИИ песни в музыкальной подписке",
-      "subheadline": "Платформа также добавляет артистам функцию, которая находит подделки их голоса.",
-      "body": "Треки, целиком созданные ИИ, больше не будут участвовать в распределении выплат от подписки YouTube Music. Деньги из этого пула достанутся записям с участием людей. Отдельно YouTube запускает для артистов обнаружение контента, который имитирует их голос. Это продолжение похожих инструментов для распознавания лиц.",
-      "tier": "regular",
+      "headline": "Bloomberg: как ИИ-сервисы собирают и используют личные данные",
+      "subheadline": "vc.ru пересказал материал Bloomberg о том, какую конфиденциальную информацию получают ИИ-сервисы.",
+      "body": "В материале разобрано, какие личные данные пользователи передают ИИ-ассистентам в переписке и как компании потом используют эти данные.",
+      "tier": "compact",
       "sources": [
         {
-          "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+          "title": "Bloomberg рассказал, как ИИ собирает и использует вашу конфиденциальную информацию",
+          "url": "https://vc.ru/ai/3301928-kak-ii-sobiraet-i-ispolzuet-lichnye-dannye?from=rss",
           "type": "media"
         }
       ],
@@ -221,124 +138,27 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "YouTube",
-          "Google"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "YouTube": "neutral",
-          "Google": "neutral"
-        },
-        "event": "update"
-      },
-      "importance": 7,
-      "id": "2026-12-06-8"
-    },
-    {
-      "section": "industry",
-      "headline": "Продолжение: OpenAI и Anthropic выпустили совместное заявление о прорывах в криптографии",
-      "subheadline": null,
-      "body": "Две компании опубликовали общий текст о том, как ИИ влияет на криптографию. В ту же неделю OpenAI опровергла слухи о взломе стандартов шифрования.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "OpenAI and Anthropic cryptography statement",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "Продолжение: криптографы готовят заявление о возможном прорыве ИИ-лабораторий",
-      "tags": {
-        "entities": [
-          "OpenAI",
-          "Anthropic"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "OpenAI": "neutral",
-          "Anthropic": "neutral"
-        },
-        "event": "statement"
-      },
-      "importance": 5,
-      "id": "2026-12-06-9"
-    },
-    {
-      "section": "industry",
-      "headline": "Продолжение: Anthropic и OpenAI вместе определяют, когда модели становятся слишком мощными слишком быстро",
-      "subheadline": null,
-      "body": "Конкурирующие лаборатории совместно ищут критерии, по которым можно понять, что возможности моделей растут опасно быстро.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-          "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "OpenAI вслед за Anthropic призвала сдерживать темп развития ИИ, но без конкретики",
-      "tags": {
-        "entities": [
-          "Anthropic",
-          "OpenAI"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Anthropic": "neutral",
-          "OpenAI": "neutral"
-        },
-        "event": "partnership"
-      },
-      "importance": 5,
-      "id": "2026-12-06-10"
-    },
-    {
-      "section": "industry",
-      "headline": "Продолжение: Дженсен Хуанг «не помнит»",
-      "subheadline": null,
-      "body": "TechCrunch разбирает, как на слушаниях в Конгрессе Хуанг отвечал на неудобные вопросы о поставках чипов NVIDIA в Китай: он говорил, что не помнит.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Jensen Huang does not recall",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "Продолжение: конгрессмены назвали ответы Хуанга уклончивыми",
-      "tags": {
-        "entities": [
-          "Jensen Huang",
-          "NVIDIA",
-          "Конгресс США"
+          "Bloomberg"
         ],
         "sentiment": "negative",
         "entity_sentiment": {
-          "Jensen Huang": "negative",
-          "NVIDIA": "negative",
-          "Конгресс США": "neutral"
+          "Bloomberg": "neutral"
         },
         "event": "criticism"
       },
       "importance": 5,
-      "id": "2026-12-06-11"
+      "id": "2026-12-07-5"
     },
     {
-      "section": "content",
-      "headline": "ИИ-сериалы из «нейрослопа» становятся отдельным направлением медиа",
-      "subheadline": "В МТС разобрали, как сгенерированные сериалы превращаются из курьёза в формат.",
-      "body": "Авторы разбирают, как короткие ИИ-сериалы, которые снимают генераторами видео, собирают аудиторию и меняют производство: сюжеты повторяются, как в фольклоре, а выпуски ставят на поток. В статье есть примеры форматов и сказано, что отличает удачные проекты от массового нейрослопа.",
-      "tier": "compact",
+      "section": "models",
+      "headline": "Amazon выпустила Chronos-3 — модель на 1,5 млрд параметров для прогнозирования временных рядов с текстовыми подсказками",
+      "subheadline": "Прогнозом новой версии Chronos можно управлять с помощью текстового описания.",
+      "body": "Chronos — семейство базовых моделей Amazon для прогнозирования временных рядов: спроса, нагрузки, финансовых показателей. В Chronos-3 1,5 млрд параметров. Главное новшество: кроме самих числовых данных модель принимает текст, и с его помощью можно задать контекст и условия прогноза.",
+      "tier": "regular",
       "sources": [
         {
-          "title": "Фольклор сверхнового времени: как ИИ-сериалы из нейрослопа становятся полноценным направлением медиа",
-          "url": "https://habr.com/ru/companies/ru_mts/articles/1116000/",
+          "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+          "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
           "type": "media"
         }
       ],
@@ -347,27 +167,116 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "МТС"
+          "Amazon",
+          "Chronos-3"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Amazon": "positive",
+          "Chronos-3": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-07-6"
+    },
+    {
+      "section": "models",
+      "headline": "Разные ИИ-модели, возможно, приходят к одной общей картине мира",
+      "subheadline": "Исследователи находят признаки того, что модели с разной архитектурой сходятся к похожим представлениям о фактах.",
+      "body": "The Decoder описывает работу о сближении внутренних представлений у разных моделей. Чем крупнее и сильнее модели, тем больше похожи их представления о фактах. Это сравнивают с идеей Платона о едином мире идей. Если гипотеза подтвердится, знания и методы интерпретации будет проще переносить с одной модели на другую.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "AI models may be building Plato's vision of one shared factual world",
+          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-07-7"
+    },
+    {
+      "section": "models",
+      "headline": "Продолжение: доказательство модели OpenAI может закрыть задачу, открытую больше века назад",
+      "subheadline": null,
+      "body": "The Decoder пишет, что если доказательство подтвердится, оно закроет математический вопрос, остававшийся открытым больше ста лет. Проверка доказательства ещё идёт.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "На Хабре разобрали, как проверить математическое открытие OpenAI о четырёхмерной сфере",
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-07-8"
+    },
+    {
+      "section": "models",
+      "headline": "Kimi K3, GLM 5.3 и Qwen 3.8 Max искали ошибки в коде друг друга",
+      "subheadline": "Автор на Хабре устроил перекрёстную проверку трёх китайских моделей.",
+      "body": "Каждая модель проверяла ответы двух других. По итогам автор сравнил, сколько ошибок каждая находит у конкурентов и сколько пропускает у себя.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Kimi K3 vs GLM 5.3 vs Qwen 3.8 Max: заставил их искать ошибки друг друга",
+          "url": "https://habr.com/ru/articles/1116584/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Kimi K3",
+          "GLM 5.3",
+          "Qwen"
         ],
         "sentiment": "neutral",
         "entity_sentiment": {
-          "МТС": "neutral"
+          "Kimi K3": "neutral",
+          "GLM 5.3": "neutral",
+          "Qwen": "neutral"
         },
-        "event": "statement"
+        "event": "research"
       },
       "importance": 5,
-      "id": "2026-12-06-12"
+      "id": "2026-12-07-9"
     },
     {
-      "section": "hype",
-      "headline": "Китайские разработчики ИИ переключились на дистилляцию Gemini 4",
-      "subheadline": "Причина — Anthropic и OpenAI закрыли доступ к своим моделям.",
-      "body": "По данным The Decoder, Anthropic и OpenAI ограничили доступ и усилили защиту от копирования, и китайские лаборатории стали обучать свои модели на ответах Google Gemini 4. Дистилляция через API нарушает условия использования крупных провайдеров.",
+      "section": "models",
+      "headline": "Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next сравнили в программировании на RTX 3080",
+      "subheadline": "На Хабре проверили, какая локальная модель лучше пишет код на потребительской видеокарте.",
+      "body": "Все три модели запускали локально на RTX 3080 и давали им одинаковые задачи на программирование. Сравнивали качество кода и скорость работы на видеокарте среднего класса.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "title": "Кодинг‑бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next",
+          "url": "https://habr.com/ru/articles/1116628/",
           "type": "media"
         }
       ],
@@ -376,63 +285,92 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Gemini",
-          "Google",
-          "Китай"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Gemini": "negative",
-          "Google": "negative",
-          "Китай": "neutral"
-        },
-        "event": "incident"
-      },
-      "importance": 5,
-      "id": "2026-12-06-13"
-    },
-    {
-      "section": "hype",
-      "headline": "OpenAI опровергла заявление Мартина Шкрели о доказательстве P=BQP",
-      "subheadline": "Будь оно верным, это доказательство угрожало бы шифрованию RSA и Bitcoin.",
-      "body": "Шкрели утверждал, что существует доказательство равенства классов P и BQP. Если бы это было так, задачи, которые решает квантовый компьютер, решались бы и на обычном, включая взлом RSA. Подтверждений он не привёл. OpenAI заявила, что его слова не соответствуют действительности.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "OpenAI",
-          "Martin Shkreli"
+          "Qwen",
+          "Inkling 2 Mini"
         ],
         "sentiment": "neutral",
         "entity_sentiment": {
-          "OpenAI": "neutral",
-          "Martin Shkreli": "negative"
+          "Qwen": "neutral",
+          "Inkling 2 Mini": "neutral"
         },
-        "event": "statement"
+        "event": "research"
       },
       "importance": 5,
-      "id": "2026-12-06-14"
+      "id": "2026-12-07-10"
     },
     {
-      "section": "hype",
-      "headline": "Google готовит ещё три модели Gemini 4",
-      "subheadline": "Данные не подтверждены: Google новые модели не анонсировала.",
-      "body": "Сообщается о трёх новых моделях семейства Gemini 4 в разработке. Официального анонса Google нет, поэтому названия и сроки выхода пока остаются слухами.",
+      "section": "platforms",
+      "headline": "Где о выборах писали меньше новостей, пользователи чаще спрашивали Claude, как голосовать",
+      "subheadline": "Анализ запросов к Claude показал связь между освещением выборов в СМИ и обращениями к ассистенту.",
+      "body": "По данным The Decoder, при меньшем освещении выборов в новостях пользователи чаще просили у Claude информацию о голосовании. Это значит, что ИИ-ассистенты частично берут на себя роль источника гражданской информации там, где её не дают СМИ, и ответственность за точность ответов на такие вопросы растёт.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Less news coverage pushed Claude users to seek more voting guidance",
+          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral",
+          "Claude": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-07-11"
+    },
+    {
+      "section": "platforms",
+      "headline": "Qwen3.8 Flash-Next запустили на мини-ПК с Ryzen AI Max+ 395 через 10 разных движков",
+      "subheadline": "На Хабре сравнили движки инференса на GMKtec EVO-X2.",
+      "body": "Одну и ту же модель запускали на мини-ПК GMKtec EVO-X2 с процессором AMD Ryzen AI Max+ 395 через десять движков локального инференса. Цель — выяснить, какой из них лучше всего работает на этом железе.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Google готовит еще три новые модели Gemini 4",
-          "url": "https://habr.com/ru/companies/bothub/articles/1116350/",
-          "type": "rumor"
+          "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
+          "url": "https://habr.com/ru/articles/1116646/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Qwen",
+          "AMD"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Qwen": "neutral",
+          "AMD": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-07-12"
+    },
+    {
+      "section": "hype",
+      "headline": "The Verge: Apple может сделать App Store для ИИ-агентов",
+      "subheadline": "Издание рассуждает о том, что Apple может открыть магазин ИИ-агентов по образцу App Store.",
+      "body": "Это предположение The Verge, а не анонс Apple. Компания такой магазин не объявляла. Если идея будет реализована, Apple сможет контролировать распространение сторонних агентов на своих устройствах так же, как сейчас контролирует распространение приложений.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "type": "media"
         }
       ],
       "related": [],
@@ -440,29 +378,29 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Google",
-          "Gemini"
+          "Apple",
+          "App Store"
         ],
         "sentiment": "neutral",
         "entity_sentiment": {
-          "Google": "neutral",
-          "Gemini": "neutral"
+          "Apple": "neutral",
+          "App Store": "neutral"
         },
-        "event": "leak"
+        "event": "other"
       },
       "importance": 5,
-      "id": "2026-12-06-15"
+      "id": "2026-12-07-13"
     },
     {
       "section": "hype",
-      "headline": "Японский художник сгенерировал 600 млн фальшивых персональных записей, чтобы обрушить рынок краденых данных",
-      "subheadline": "Соген Ханда хочет обесценить украденные базы, утопив их в подделках.",
-      "body": "Художник сгенерировал с помощью ИИ 600 млн поддельных записей с персональными данными. Замысел такой: если базы на чёрном рынке перемешаны с правдоподобными фальшивками, покупатели не смогут отделить настоящие данные и их цена упадёт.",
+      "headline": "В Сеуле чиновники застревают в разговорах с ИИ-ассистентами, которые звонят за жителей",
+      "subheadline": "Район Чжунрян-гу разрешил сотрудникам просить звонящих связываться напрямую.",
+      "body": "Жители Сеула поручают ИИ-ассистентам звонить в госучреждения. В итоге сотрудники попадают в «петли» ИИ-звонков: ассистенты вздыхают в трубку, а люди перед ними извиняются. Администрация района Чжунрян-гу ввела правила, по которым сотрудник может попросить человека позвонить самому.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Японский художник Соген Ханда использовал ИИ для генерации 600 миллионов поддельных персональных записей",
-          "url": "https://vc.ru/ai/3300438-yaponskiy-hudozhnik-sogen-handa-ishi-kyberprestupnostyu",
+          "title": "Humans Apologizing to Sighing AIs: How AI Assistants Are Upending Call Centers",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879706",
           "type": "media"
         }
       ],
@@ -471,27 +409,27 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Sogen Handa"
+          "Южная Корея"
         ],
         "sentiment": "neutral",
         "entity_sentiment": {
-          "Sogen Handa": "neutral"
+          "Южная Корея": "neutral"
         },
-        "event": "other"
+        "event": "regulation"
       },
       "importance": 5,
-      "id": "2026-12-06-16"
+      "id": "2026-12-07-14"
     },
     {
       "section": "hype",
-      "headline": "Глава Insilico Medicine первым испытал на себе обезболивающее, созданное с помощью ИИ",
-      "subheadline": "Алекс Жаворонков принял препарат ISM9528.",
-      "body": "Препарат ISM9528 разработала Insilico Medicine — компания, которая ищет лекарства с помощью ИИ. Её основатель Алекс Жаворонков сам стал первым, кто принял обезболивающее.",
+      "headline": "Claude нашёл неисправность в автомобиле по двухминутной аудиозаписи",
+      "subheadline": "Автор на Хабре рассказал, как диагностировал машину по звуку с помощью ИИ.",
+      "body": "Автор записал звук работающей машины, отдал запись Claude и получил версию неисправности, которая подтвердилась.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Глава Insilico Medicine первым испытал на себе обезболивающее, созданное с помощью ИИ",
-          "url": "https://vc.ru/ai/3300089-aleks-zhavoronkov-ispytal-obezbolivayushchee-ism9528",
+          "title": "Claude помог найти неисправность в автомобиле по двухминутной аудиозаписи",
+          "url": "https://habr.com/ru/articles/1116312/",
           "type": "media"
         }
       ],
@@ -500,18 +438,16 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Insilico Medicine",
-          "Alex Zhavoronkov"
+          "Claude"
         ],
-        "sentiment": "neutral",
+        "sentiment": "positive",
         "entity_sentiment": {
-          "Insilico Medicine": "neutral",
-          "Alex Zhavoronkov": "neutral"
+          "Claude": "positive"
         },
         "event": "other"
       },
       "importance": 5,
-      "id": "2026-12-06-17"
+      "id": "2026-12-07-15"
     }
   ]
 }
