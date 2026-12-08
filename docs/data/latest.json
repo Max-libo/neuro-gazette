@@ -1,195 +1,178 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "published": false,
   "news": [
     {
-      "section": "industry",
-      "headline": "Стартап вайб-кодинга Anything закрывает конструктор приложений через год после оценки в $100 млн",
-      "subheadline": "Сервис, который собирал приложения по текстовому описанию, прекращает работу.",
-      "body": "По данным TechCrunch, стартап Anything закрывает свой ИИ-конструктор приложений. Примерно годом раньше компания достигла оценки в $100 млн. Это уже второе закрытие в нише вайб-кодинга за неделю: незадолго до этого о закрытии объявила индийская платформа Rocket. Рынок конструкторов, которые собирают приложения по текстовому запросу, переполнен, а крупные разработчики моделей и IDE встраивают такие же функции в свои продукты. Из-за этого небольшим сервисам всё труднее удерживать пользователей и выручку. Ранее мы писали, что стартапы вайб-кодинга начали искать рост в рекламе.",
+      "section": "content",
+      "headline": "Alibaba выпустила видеомодель HappyWan: ролик до 45 секунд за один проход",
+      "subheadline": "Pika уже добавила модель в приложение и API, ролики генерируются со звуком.",
+      "body": "Alibaba представила видеомодель HappyWan. Она генерирует ролик длиной до 45 секунд за один запуск. По данным TechNode, большинство видеомоделей ограничены примерно 15 секундами, поэтому длинные ролики обычно собирают из нескольких фрагментов. Pika встроила HappyWan в своё приложение и API: там модель выдаёт ролики до 45 секунд со звуком. Подписчики тарифа Fancy до 20 декабря получают 10 бесплатных генераций в день.",
       "tier": "hero",
       "sources": [
         {
-          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "title": "Alibaba unveils HappyWan AI video model with up to 45 seconds of video generation in a single run",
+          "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
           "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Anything"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Anything": "negative"
         },
-        "event": "shutdown"
-      },
-      "importance": 9,
-      "id": "2026-12-07-1"
-    },
-    {
-      "section": "industry",
-      "headline": "Продолжение: генпрокурор США не видит преступлений в действиях NVIDIA",
-      "subheadline": null,
-      "body": "Генеральный прокурор США Тодд Бланш заявил, что не считает, что NVIDIA совершала преступления. Сенатор Уоррен, наоборот, требовала уголовного преследования Дженсена Хуанга.",
-      "tier": "compact",
-      "sources": [
         {
-          "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "title": "Pika integrates Alibaba's HappyWan to generate 45-second videos in one shot",
+          "url": "https://alphasignal.ai/news/pika-integrates-alibaba-s-happywan-to-generate-45-second-videos-in-one-shot",
           "type": "media"
         }
       ],
       "related": [],
       "unconfirmed": false,
-      "duplicate_note": "Продолжение: Уоррен обвинила Хуанга во лжи Конгрессу и потребовала уголовного преследования",
+      "duplicate_note": "Интеграцию HappyWan в Pika описал AlphaSignal",
+      "details": "Pika: 10 бесплатных генераций в день на тарифе Fancy · до 20 декабря",
       "tags": {
         "entities": [
-          "Todd Blanche",
-          "NVIDIA",
-          "Минюст США",
-          "Elizabeth Warren"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Todd Blanche": "neutral",
-          "NVIDIA": "positive",
-          "Минюст США": "neutral",
-          "Elizabeth Warren": "negative"
-        },
-        "event": "statement"
-      },
-      "importance": 5,
-      "id": "2026-12-07-2"
-    },
-    {
-      "section": "industry",
-      "headline": "Глава Pangram признал, что детектору ИИ-текстов доверяют больше, чем следует",
-      "subheadline": "Руководитель компании-разработчика сам предостерёг от того, чтобы считать вердикт детектора окончательным.",
-      "body": "По данным The Decoder, CEO Pangram сказал, что пользователи доверяют детектору ИИ-текстов сильнее, чем позволяет его точность. Детекторы вроде Pangram используют вузы, издательства и работодатели, и одного их вердикта бывает достаточно, чтобы обвинить автора. Ранее мы писали, что автору, которого ИИ-детектор обвинил по ошибке, пришлось доказывать своё авторство черновиками, письмами и интервью.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Pangram's own CEO says people trust the AI detector more than they should",
-          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Pangram"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Pangram": "neutral"
-        },
-        "event": "statement"
-      },
-      "importance": 7,
-      "id": "2026-12-07-3"
-    },
-    {
-      "section": "industry",
-      "headline": "The Decoder: прогнозам Кремниевой долины об ИИ не стоит верить на слово",
-      "subheadline": "Разбор того, почему к прогнозам технологических компаний о развитии ИИ нужно относиться осторожно.",
-      "body": "The Decoder советует критически оценивать прогнозы руководителей и инвесторов из Кремниевой долины о сроках и последствиях развития ИИ. Аргумент издания: у авторов таких прогнозов есть коммерческий интерес в том, как они будут восприняты.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [],
-        "sentiment": "neutral",
-        "entity_sentiment": {},
-        "event": "statement"
-      },
-      "importance": 5,
-      "id": "2026-12-07-4"
-    },
-    {
-      "section": "industry",
-      "headline": "Bloomberg: как ИИ-сервисы собирают и используют личные данные",
-      "subheadline": "vc.ru пересказал материал Bloomberg о том, какую конфиденциальную информацию получают ИИ-сервисы.",
-      "body": "В материале разобрано, какие личные данные пользователи передают ИИ-ассистентам в переписке и как компании потом используют эти данные.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Bloomberg рассказал, как ИИ собирает и использует вашу конфиденциальную информацию",
-          "url": "https://vc.ru/ai/3301928-kak-ii-sobiraet-i-ispolzuet-lichnye-dannye?from=rss",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Bloomberg"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Bloomberg": "neutral"
-        },
-        "event": "criticism"
-      },
-      "importance": 5,
-      "id": "2026-12-07-5"
-    },
-    {
-      "section": "models",
-      "headline": "Amazon выпустила Chronos-3 — модель на 1,5 млрд параметров для прогнозирования временных рядов с текстовыми подсказками",
-      "subheadline": "Прогнозом новой версии Chronos можно управлять с помощью текстового описания.",
-      "body": "Chronos — семейство базовых моделей Amazon для прогнозирования временных рядов: спроса, нагрузки, финансовых показателей. В Chronos-3 1,5 млрд параметров. Главное новшество: кроме самих числовых данных модель принимает текст, и с его помощью можно задать контекст и условия прогноза.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-          "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Amazon",
-          "Chronos-3"
+          "Alibaba",
+          "HappyWan",
+          "Pika"
         ],
         "sentiment": "positive",
         "entity_sentiment": {
-          "Amazon": "positive",
-          "Chronos-3": "positive"
+          "Alibaba": "positive",
+          "HappyWan": "positive",
+          "Pika": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 9,
+      "id": "2026-12-08-1"
+    },
+    {
+      "section": "content",
+      "headline": "Google Pomelli научилась собирать промо-ролики из фото и видео пользователя",
+      "subheadline": "Экспериментальный маркетинговый инструмент Google Labs теперь делает короткие видео из загруженных снимков и клипов.",
+      "body": "Pomelli — экспериментальный инструмент Google Labs, который готовит маркетинговые материалы для малого бизнеса. В обновлении появилась сборка коротких промо-роликов: пользователь загружает свои фотографии и фрагменты видео, а сервис делает из них ролик.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Pomelli can now turn your photos and video clips into short promo videos",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Pomelli"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "Pomelli": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-08-2"
+    },
+    {
+      "section": "content",
+      "headline": "Suno рассказала, как поддерживает музыкантов-людей",
+      "subheadline": "Генератор музыки опубликовал позицию о «здоровой музыкальной экосистеме».",
+      "body": "Suno опубликовала в блоге текст о поддержке человеческого творчества и музыкальной индустрии. Он вышел вскоре после того, как YouTube объявил, что перестанет платить за полностью сгенерированные ИИ песни в музыкальной подписке.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+          "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Suno"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Suno": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-08-3"
+    },
+    {
+      "section": "models",
+      "headline": "Cohere Transcribe 2 возглавила тесты открытых моделей распознавания речи",
+      "subheadline": "Новая версия модели Cohere для транскрибации лидирует среди моделей с открытыми весами.",
+      "body": "По данным The Decoder, Transcribe 2 обходит другие модели распознавания речи с открытыми весами в отраслевых бенчмарках. Для Cohere, которая работает в основном с корпоративными клиентами, это ещё одна открытая модель в линейке.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Cohere",
+          "Transcribe 2"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Cohere": "positive",
+          "Transcribe 2": "positive"
         },
         "event": "release"
       },
       "importance": 7,
-      "id": "2026-12-07-6"
+      "id": "2026-12-08-4"
     },
     {
       "section": "models",
-      "headline": "Разные ИИ-модели, возможно, приходят к одной общей картине мира",
-      "subheadline": "Исследователи находят признаки того, что модели с разной архитектурой сходятся к похожим представлениям о фактах.",
-      "body": "The Decoder описывает работу о сближении внутренних представлений у разных моделей. Чем крупнее и сильнее модели, тем больше похожи их представления о фактах. Это сравнивают с идеей Платона о едином мире идей. Если гипотеза подтвердится, знания и методы интерпретации будет проще переносить с одной модели на другую.",
-      "tier": "regular",
+      "headline": "NVIDIA представила к NeurIPS открытые модели для исследователей",
+      "subheadline": "Компания предлагает учёным свои открытые модели для работы в разных научных областях.",
+      "body": "NVIDIA приурочила публикацию к конференции NeurIPS. Компания продвигает свои открытые модели как основу для исследований в разных научных дисциплинах.",
+      "tier": "compact",
       "sources": [
         {
-          "title": "AI models may be building Plato's vision of one shared factual world",
-          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "NVIDIA",
+          "NeurIPS"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "NVIDIA": "positive",
+          "NeurIPS": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-08-5"
+    },
+    {
+      "section": "models",
+      "headline": "Исследователь CAIS: ИИ стал заметно лучше справляться с удалённой работой",
+      "subheadline": "По его словам, прогресс большой, но для паники пока нет причин.",
+      "body": "Исследователь Center for AI Safety рассказал ZDNet, что модели значительно продвинулись в задачах, которые выполняют удалённые сотрудники. При этом он считает, что ИИ пока не готов массово их заменить.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "AI just got way better at remote work – but don't freak out yet, CAIS researcher says",
+          "url": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
           "type": "media"
         }
       ],
@@ -197,148 +180,113 @@
       "unconfirmed": false,
       "duplicate_note": null,
       "tags": {
-        "entities": [],
+        "entities": [
+          "Center for AI Safety"
+        ],
         "sentiment": "neutral",
-        "entity_sentiment": {},
+        "entity_sentiment": {
+          "Center for AI Safety": "neutral"
+        },
         "event": "research"
       },
-      "importance": 7,
-      "id": "2026-12-07-7"
+      "importance": 5,
+      "id": "2026-12-08-6"
     },
     {
-      "section": "models",
-      "headline": "Продолжение: доказательство модели OpenAI может закрыть задачу, открытую больше века назад",
-      "subheadline": null,
-      "body": "The Decoder пишет, что если доказательство подтвердится, оно закроет математический вопрос, остававшийся открытым больше ста лет. Проверка доказательства ещё идёт.",
-      "tier": "compact",
+      "section": "platforms",
+      "headline": "NVIDIA, Microsoft и OpenAI вместе займутся связью между ИИ-агентами",
+      "subheadline": "Три компании хотят, чтобы агенты разных разработчиков могли взаимодействовать друг с другом.",
+      "body": "По данным The Verge, NVIDIA, Microsoft и OpenAI объединились, чтобы ИИ-агенты на разных платформах могли связываться между собой. Это одна из первых совместных инициатив производителя чипов, облачного провайдера и разработчика моделей по совместимости агентов.",
+      "tier": "regular",
       "sources": [
         {
-          "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
           "type": "media"
         }
       ],
       "related": [],
       "unconfirmed": false,
-      "duplicate_note": "На Хабре разобрали, как проверить математическое открытие OpenAI о четырёхмерной сфере",
+      "duplicate_note": null,
       "tags": {
         "entities": [
+          "NVIDIA",
+          "Microsoft",
           "OpenAI"
         ],
         "sentiment": "positive",
         "entity_sentiment": {
+          "NVIDIA": "positive",
+          "Microsoft": "positive",
           "OpenAI": "positive"
         },
-        "event": "research"
+        "event": "partnership"
       },
-      "importance": 5,
-      "id": "2026-12-07-8"
-    },
-    {
-      "section": "models",
-      "headline": "Kimi K3, GLM 5.3 и Qwen 3.8 Max искали ошибки в коде друг друга",
-      "subheadline": "Автор на Хабре устроил перекрёстную проверку трёх китайских моделей.",
-      "body": "Каждая модель проверяла ответы двух других. По итогам автор сравнил, сколько ошибок каждая находит у конкурентов и сколько пропускает у себя.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Kimi K3 vs GLM 5.3 vs Qwen 3.8 Max: заставил их искать ошибки друг друга",
-          "url": "https://habr.com/ru/articles/1116584/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Kimi K3",
-          "GLM 5.3",
-          "Qwen"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Kimi K3": "neutral",
-          "GLM 5.3": "neutral",
-          "Qwen": "neutral"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-07-9"
-    },
-    {
-      "section": "models",
-      "headline": "Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next сравнили в программировании на RTX 3080",
-      "subheadline": "На Хабре проверили, какая локальная модель лучше пишет код на потребительской видеокарте.",
-      "body": "Все три модели запускали локально на RTX 3080 и давали им одинаковые задачи на программирование. Сравнивали качество кода и скорость работы на видеокарте среднего класса.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Кодинг‑бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next",
-          "url": "https://habr.com/ru/articles/1116628/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Qwen",
-          "Inkling 2 Mini"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Qwen": "neutral",
-          "Inkling 2 Mini": "neutral"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-07-10"
+      "importance": 7,
+      "id": "2026-12-08-7"
     },
     {
       "section": "platforms",
-      "headline": "Где о выборах писали меньше новостей, пользователи чаще спрашивали Claude, как голосовать",
-      "subheadline": "Анализ запросов к Claude показал связь между освещением выборов в СМИ и обращениями к ассистенту.",
-      "body": "По данным The Decoder, при меньшем освещении выборов в новостях пользователи чаще просили у Claude информацию о голосовании. Это значит, что ИИ-ассистенты частично берут на себя роль источника гражданской информации там, где её не дают СМИ, и ответственность за точность ответов на такие вопросы растёт.",
+      "headline": "AWS перезапустила Amplify как фулстек-платформу с PostgreSQL и деплоем через агентов",
+      "subheadline": "Сервис для веб-приложений получил базу данных PostgreSQL и развёртывание силами ИИ-агентов.",
+      "body": "По данным InfoQ, Amplify теперь работает как фулстек-платформа: в ней есть PostgreSQL, а развёртывание приложений может выполнять ИИ-агент. В тот же день AWS добавила в SageMaker Studio обучение, деплой и мониторинг моделей для HyperPod на EKS, а в Bedrock AgentCore — политики-ограничители, которые проверяют безопасность контента в работе агентов.",
       "tier": "regular",
       "sources": [
         {
-          "title": "Less news coverage pushed Claude users to seek more voting guidance",
-          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+          "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+          "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
           "type": "media"
         }
       ],
-      "related": [],
+      "related": [
+        {
+          "title": "SageMaker Studio: обучение, деплой и мониторинг моделей для HyperPod на EKS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "entities": [
+            "AWS",
+            "SageMaker"
+          ],
+          "sentiment": "positive"
+        },
+        {
+          "title": "Bedrock AgentCore: политики-ограничители для безопасности контента",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+          "entities": [
+            "AWS",
+            "Bedrock"
+          ],
+          "sentiment": "positive"
+        }
+      ],
       "unconfirmed": false,
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Anthropic",
-          "Claude"
+          "AWS",
+          "Amplify",
+          "PostgreSQL"
         ],
-        "sentiment": "neutral",
+        "sentiment": "positive",
         "entity_sentiment": {
-          "Anthropic": "neutral",
-          "Claude": "neutral"
+          "AWS": "positive",
+          "Amplify": "positive",
+          "PostgreSQL": "neutral"
         },
-        "event": "research"
+        "event": "update"
       },
       "importance": 7,
-      "id": "2026-12-07-11"
+      "id": "2026-12-08-8"
     },
     {
       "section": "platforms",
-      "headline": "Qwen3.8 Flash-Next запустили на мини-ПК с Ryzen AI Max+ 395 через 10 разных движков",
-      "subheadline": "На Хабре сравнили движки инференса на GMKtec EVO-X2.",
-      "body": "Одну и ту же модель запускали на мини-ПК GMKtec EVO-X2 с процессором AMD Ryzen AI Max+ 395 через десять движков локального инференса. Цель — выяснить, какой из них лучше всего работает на этом железе.",
+      "headline": "Instinct и DoorDash займутся доставкой, которой управляют ИИ-агенты",
+      "subheadline": null,
+      "body": "Компании объявили о партнёрстве: заказ доставки в DoorDash будет оформлять ИИ-агент.",
       "tier": "compact",
       "sources": [
         {
-          "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
-          "url": "https://habr.com/ru/articles/1116646/",
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
           "type": "media"
         }
       ],
@@ -347,60 +295,213 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Qwen",
-          "AMD"
+          "Instinct",
+          "DoorDash"
         ],
-        "sentiment": "neutral",
+        "sentiment": "positive",
         "entity_sentiment": {
-          "Qwen": "neutral",
-          "AMD": "neutral"
+          "Instinct": "positive",
+          "DoorDash": "positive"
         },
-        "event": "research"
+        "event": "partnership"
       },
       "importance": 5,
-      "id": "2026-12-07-12"
+      "id": "2026-12-08-9"
     },
     {
-      "section": "hype",
-      "headline": "The Verge: Apple может сделать App Store для ИИ-агентов",
-      "subheadline": "Издание рассуждает о том, что Apple может открыть магазин ИИ-агентов по образцу App Store.",
-      "body": "Это предположение The Verge, а не анонс Apple. Компания такой магазин не объявляла. Если идея будет реализована, Apple сможет контролировать распространение сторонних агентов на своих устройствах так же, как сейчас контролирует распространение приложений.",
+      "section": "platforms",
+      "headline": "Шрифт Sans AI превращает текст в бессмыслицу для ИИ-ботов",
+      "subheadline": "Люди видят обычный текст, а краулеры получают мусор.",
+      "body": "Sans AI задуман как защита сайтов от сбора данных для обучения моделей: при скрапинге страницы ИИ-бот получает вместо текста набор бессмысленных символов.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Apple could build an App Store for AI agents",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+          "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
           "type": "media"
         }
       ],
       "related": [],
-      "unconfirmed": true,
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Sans AI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Sans AI": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-08-10"
+    },
+    {
+      "section": "platforms",
+      "headline": "Selectel добавила Qwen4-35B-A3B с контекстом в миллион токенов в Token Factory",
+      "subheadline": null,
+      "body": "Компактная MoE-модель Alibaba доступна в облачном сервисе инференса Selectel.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Вышла Qwen4-35B-A3B. Шустрая модель с миллионным контекстом доступна в Token Factory",
+          "url": "https://habr.com/ru/companies/selectel/articles/1117034/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Selectel",
+          "Qwen"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Selectel": "positive",
+          "Qwen": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-08-11"
+    },
+    {
+      "section": "platforms",
+      "headline": "Каталог Snap Store заполняют шаблонные ИИ-приложения",
+      "subheadline": null,
+      "body": "В магазине приложений для Linux массово появляются однотипные ИИ-приложения, собранные по одному шаблону.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "В каталоге Snap Store массово публикуют шаблонные ИИ-приложения",
+          "url": "https://habr.com/ru/articles/1116900/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Snap Store",
+          "Canonical"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Snap Store": "negative",
+          "Canonical": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-08-12"
+    },
+    {
+      "section": "industry",
+      "headline": "Дарио Амодеи: инвестор угрожал «в мафиозном стиле», чтобы сорвать законы штатов о безопасности ИИ",
+      "subheadline": "Глава Anthropic описал давление, которое оказывали на сторонников регулирования ИИ на уровне штатов.",
+      "body": "По словам Амодеи, один из инвесторов пытался угрозами помешать принятию правил безопасности ИИ в американских штатах. Anthropic поддерживает законы о безопасности ИИ на уровне штатов, в то время как часть индустрии и инвесторов выступает против них.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Dario Amodei",
+          "Anthropic"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Dario Amodei": "neutral",
+          "Anthropic": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 7,
+      "id": "2026-12-08-13"
+    },
+    {
+      "section": "industry",
+      "headline": "OpenAI просит отклонить иски о стрельбе в школе, но засекретить переписку с ChatGPT суд не дал",
+      "subheadline": "Судья отказал компании в запросе скрыть диалоги с чат-ботом от публики.",
+      "body": "OpenAI подала ходатайства об отклонении исков, связанных со стрельбой в школе. До этого судья отклонил её просьбу засекретить переписку стрелка с ChatGPT, так что эти материалы могут стать публичными.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "ChatGPT"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenAI": "negative",
+          "ChatGPT": "negative"
+        },
+        "event": "legal"
+      },
+      "importance": 7,
+      "id": "2026-12-08-14"
+    },
+    {
+      "section": "industry",
+      "headline": "Генпрокуроры штатов проверяют ИИ-функции Apple Watch, которые постоянно слушают пользователя",
+      "subheadline": "Претензии касаются функций часов с постоянно включённым микрофоном.",
+      "body": "Как сообщает 404 Media, генеральные прокуроры нескольких штатов США изучают ИИ-функции Apple Watch, которые работают в режиме постоянного прослушивания. Речь идёт о том, как часы записывают речь владельца и окружающих.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "State Attorneys General Are Looking Into Apple Watch's Always Listening AI Features",
+          "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
       "duplicate_note": null,
       "tags": {
         "entities": [
           "Apple",
-          "App Store"
+          "Apple Watch"
         ],
-        "sentiment": "neutral",
+        "sentiment": "negative",
         "entity_sentiment": {
-          "Apple": "neutral",
-          "App Store": "neutral"
+          "Apple": "negative",
+          "Apple Watch": "negative"
         },
-        "event": "other"
+        "event": "legal"
       },
-      "importance": 5,
-      "id": "2026-12-07-13"
+      "importance": 7,
+      "id": "2026-12-08-15"
     },
     {
-      "section": "hype",
-      "headline": "В Сеуле чиновники застревают в разговорах с ИИ-ассистентами, которые звонят за жителей",
-      "subheadline": "Район Чжунрян-гу разрешил сотрудникам просить звонящих связываться напрямую.",
-      "body": "Жители Сеула поручают ИИ-ассистентам звонить в госучреждения. В итоге сотрудники попадают в «петли» ИИ-звонков: ассистенты вздыхают в трубку, а люди перед ними извиняются. Администрация района Чжунрян-гу ввела правила, по которым сотрудник может попросить человека позвонить самому.",
-      "tier": "compact",
+      "section": "industry",
+      "headline": "Реклама в ChatGPT вышла на $1 млрд выручки в годовом исчислении",
+      "subheadline": "OpenAI построила рекламную систему на языковых моделях.",
+      "body": "InfoQ разбирает устройство рекламного стека ChatGPT: показ и подбор рекламы в нём построены на LLM. Это важный источник дохода на фоне недавних новостей о том, что OpenAI почти на 20% недобрала выручку к собственному прогнозу перед возможным IPO.",
+      "tier": "regular",
       "sources": [
         {
-          "title": "Humans Apologizing to Sighing AIs: How AI Assistants Are Upending Call Centers",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879706",
+          "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+          "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/",
           "type": "media"
         }
       ],
@@ -409,27 +510,123 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Южная Корея"
+          "OpenAI",
+          "ChatGPT"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "ChatGPT": "positive"
+        },
+        "event": "finance"
+      },
+      "importance": 7,
+      "id": "2026-12-08-16"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: тайная сделка NVIDIA с пекинскими регуляторами",
+      "subheadline": null,
+      "body": "По данным TechCrunch, тайная договорённость NVIDIA с регуляторами в Пекине помогла китайским ИИ-лабораториям сократить отставание.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: на слушаниях в Конгрессе Хуанг признал, что чипы NVIDIA попадали в Китай в обход ограничений",
+      "tags": {
+        "entities": [
+          "NVIDIA",
+          "Китай"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "NVIDIA": "negative",
+          "Китай": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-08-17"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: разведка США хочет ограничить ИИ-исследования в криптографии",
+      "subheadline": null,
+      "body": "Американские спецслужбы добиваются новых ограничений на ИИ-исследования, которые в будущем могут помочь взломать шифрование в интернете. MIT Technology Review считает, что паника вокруг криптографии показала: ИИ-компании плохо объясняют обществу свои результаты.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+          "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+          "type": "media"
+        },
+        {
+          "title": "AI's cryptography scare exposed a communication problem that isn't going away",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: Anthropic отрицает, что её ИИ взломал действующие стандарты шифрования",
+      "tags": {
+        "entities": [
+          "США"
         ],
         "sentiment": "neutral",
         "entity_sentiment": {
-          "Южная Корея": "neutral"
+          "США": "neutral"
         },
         "event": "regulation"
       },
       "importance": 5,
-      "id": "2026-12-07-14"
+      "id": "2026-12-08-18"
     },
     {
-      "section": "hype",
-      "headline": "Claude нашёл неисправность в автомобиле по двухминутной аудиозаписи",
-      "subheadline": "Автор на Хабре рассказал, как диагностировал машину по звуку с помощью ИИ.",
-      "body": "Автор записал звук работающей машины, отдал запись Claude и получил версию неисправности, которая подтвердилась.",
+      "section": "industry",
+      "headline": "Продолжение: главный научный сотрудник OpenAI предложил «точку остановки» для ИИ",
+      "subheadline": null,
+      "body": "В интервью MIT Technology Review главный научный сотрудник OpenAI заявил, что в развитии ИИ нужно заранее определить момент, когда следует остановиться.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Claude помог найти неисправность в автомобиле по двухминутной аудиозаписи",
-          "url": "https://habr.com/ru/articles/1116312/",
+          "title": "OpenAI's chief scientist: \"We must establish a stopping point\"",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "OpenAI вслед за Anthropic призвала сдерживать темп развития ИИ, но без конкретики",
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-08-19"
+    },
+    {
+      "section": "hype",
+      "headline": "Сэм Альтман посоветовал спросить ChatGPT, как сэкономить на подписках, — тот предложил перейти на Claude",
+      "subheadline": "Совет главы OpenAI обернулся рекламой конкурента.",
+      "body": "Пользователи последовали совету Альтмана и попросили ChatGPT найти, на каких подписках можно сэкономить. В ответ чат-бот порекомендовал Claude от Anthropic.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Глава OpenAI посоветовал попросить ChatGPT найти способ сэкономить деньги на подписки — ИИ порекомендовал Claude",
+          "url": "https://habr.com/ru/articles/1116878/",
           "type": "media"
         }
       ],
@@ -438,16 +635,78 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
+          "Sam Altman",
+          "ChatGPT",
           "Claude"
         ],
-        "sentiment": "positive",
+        "sentiment": "neutral",
         "entity_sentiment": {
+          "Sam Altman": "negative",
+          "ChatGPT": "neutral",
           "Claude": "positive"
+        },
+        "event": "statement"
+      },
+      "importance": 7,
+      "id": "2026-12-08-20"
+    },
+    {
+      "section": "hype",
+      "headline": "Аноним прислал математикам 4,5 млн строк на Lean и утверждает, что решил открытую задачу геометрии",
+      "subheadline": "Формальное доказательство такого объёма проверить вручную почти невозможно.",
+      "body": "Кто автор и использовался ли ИИ при написании кода, неизвестно. Проверка заявки сводится к тому, примет ли доказательство сам Lean и корректно ли в нём сформулирована задача.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Аноним прислал математикам 4,5 млн строк Lean-кода с заявкой на решение открытой проблемы геометрии",
+          "url": "https://habr.com/ru/companies/bothub/articles/1116772/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Lean"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Lean": "neutral"
         },
         "event": "other"
       },
+      "importance": 7,
+      "id": "2026-12-08-21"
+    },
+    {
+      "section": "hype",
+      "headline": "The Verge: наступила эпоха ИИ-паранойи",
+      "subheadline": null,
+      "body": "Зрители всё чаще подозревают использование ИИ в фильмах и играх. Поводом для статьи стал дракон из «Шрека 5».",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Welcome to the age of AI paranoia",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Shrek 5"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Shrek 5": "negative"
+        },
+        "event": "criticism"
+      },
       "importance": 5,
-      "id": "2026-12-07-15"
+      "id": "2026-12-08-22"
     }
   ]
 }
