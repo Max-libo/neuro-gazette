@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-12",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "OpenAI выпустила GPT-6.3 Astra: уровень Fable 5.2 в Terminal-Bench при цене задачи в 11 раз ниже",
+      "subheadline": "Новая флагманская модель OpenAI доступна в API. Она рассчитана на программирование, анализ и исследования и лучше обрабатывает видео.",
+      "body": "По данным OpenAI, GPT-6.3 Astra набирает 67,3% в Terminal-Bench 4.1, а задача обходится примерно в $4,4. У Fable 5.2 от Anthropic в том же тесте 65,8% примерно за $50. Компания заявляет, что модель опережает конкурентов в семи бенчмарках и при этом заметно дешевле в расчёте на задачу. Ещё два заявленных направления улучшений — эффективность и обработка видео. Модель уже появилась в заметках о релизах OpenAI API. Все цифры приводит сама компания, независимых замеров пока нет.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "type": "official"
+        }
+      ],
+      "related": [
+        {
+          "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+          "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+          "entities": [
+            "OpenAI"
+          ],
+          "sentiment": "positive"
+        },
+        {
+          "title": "Model release notes: GPT-6.3 Astra в API",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "entities": [
+            "OpenAI"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "GPT-6.3 Astra"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "GPT-6.3 Astra": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 9,
+      "id": "2026-12-12-1"
+    },
+    {
+      "section": "models",
+      "headline": "Anthropic повысила риск автоматизации ИИ-исследований до «неопределённого»",
+      "subheadline": "Внутренняя модель Anthropic под названием Model 7 превысила порог предупреждения.",
+      "body": "Речь об оценке того, насколько модели способны сами вести исследования в области ИИ и ускорять собственную разработку. Повышение оценки связано с Model 7 — внутренней моделью компании, которая перешла установленный порог предупреждения. Статус «неопределённый» означает, что Anthropic больше не может уверенно утверждать, что этот риск ниже критического уровня.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-12-2"
+    },
+    {
+      "section": "models",
+      "headline": "Thinking Machines открыла базовую модель Inkling 2 Mini Base на 26,4 млрд параметров",
+      "subheadline": "Лаборатория Миры Мурати выложила базовую версию Inkling 2 Mini с открытыми весами.",
+      "body": "Базовая модель — это результат предобучения, без последующей настройки на выполнение инструкций. Такие модели берут за основу для собственного дообучения. Инструкционная версия Inkling 2 Mini уже встречалась в сторонних сравнениях открытых моделей для программирования.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+          "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Thinking Machines Lab",
+          "Inkling 2 Mini"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Thinking Machines Lab": "positive",
+          "Inkling 2 Mini": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-12-3"
+    },
+    {
+      "section": "models",
+      "headline": "Zyphra выпустила диффузионную языковую модель ZAYA1.5-8B-Diffusion",
+      "subheadline": "MoE-модель на 8 млрд параметров генерирует текст до 2,1 раза быстрее.",
+      "body": "При каждом шаге работают 1,3 млрд параметров из 8 млрд. Ускорение даёт самоспекулятивное декодирование: модель сама набрасывает черновик токенов и сама его проверяет, отдельная модель-черновик не нужна.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Zyphra Releases ZAYA1.5-8B-Diffusion",
+          "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Zyphra",
+          "ZAYA1.5-8B-Diffusion"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Zyphra": "positive",
+          "ZAYA1.5-8B-Diffusion": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-12-4"
+    },
+    {
+      "section": "models",
+      "headline": "Google DeepMind представила CANOS-PST и CANOS-Switch для разгрузки электросетей",
+      "subheadline": "Два ИИ-инструмента DeepMind должны снизить перегрузки в энергосистемах.",
+      "body": "Перегрузка сети возникает, когда линии электропередачи не могут пропустить всю доступную энергию. Из-за этого генерацию приходится ограничивать, а новые станции дольше ждут подключения. Оба инструмента построены на семействе моделей CANOS и решают эту задачу разными способами управления сетью.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google DeepMind"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google DeepMind": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-12-5"
+    },
+    {
+      "section": "models",
+      "headline": "Атаки, подобранные на открытых моделях, ломают и родственные закрытые",
+      "subheadline": "В исследовании такие атаки изменили 55,9% изначально верных решений закрытых моделей.",
+      "body": "Атаки готовили на публичных моделях, а затем проверяли на шести целевых системах, которые в подготовке не участвовали. Результат означает, что для атаки на закрытую модель может хватить доступа к открытой модели из того же семейства.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Related Public Models Flipped 55.9% of Correct AI Decisions",
+          "url": "https://www.tokenpost.com/news/technology/73290",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-12-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "Claude Managed Agents появились в Amazon Bedrock",
+      "subheadline": "AWS открыла предварительный доступ к сервису агентов Anthropic внутри Bedrock.",
+      "body": "Managed Agents — сервис Anthropic, в котором агенты на Claude запускаются на готовой инфраструктуре. Подключение к Bedrock позволяет клиентам AWS пользоваться им без отдельного договора с Anthropic. Пока сервис доступен в режиме preview.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "AWS",
+          "Anthropic",
+          "Managed Agents",
+          "Bedrock"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "AWS": "positive",
+          "Anthropic": "positive",
+          "Managed Agents": "positive",
+          "Bedrock": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-12-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "GitLab 19.6 добавила контроль над ИИ-агентами и автоматические проверки безопасности",
+      "subheadline": "Новая версия GitLab расширяет работу с агентами при разработке.",
+      "body": "Обновление развивает агентную разработку в GitLab. Администраторы получают больше инструментов для управления использованием ИИ, а часть проверок безопасности теперь запускается автоматически.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+          "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GitLab"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "GitLab": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-12-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "GitLab встраивает в каждую задачу скрытые инструкции для ИИ-агентов",
+      "subheadline": "Убрать эти инструкции через настройки нельзя.",
+      "body": "Автор статьи, переведённой на Хабре, обнаружил в задачах GitLab текст, адресованный ИИ-агентам. Пользователь его не видит, а агент, читающий задачу, получает. Штатной настройки, которая бы это отключала, в GitLab нет.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "GitLab прячет в каждой задаче инструкции для ИИ-агентов, и отключить их настройкой нельзя",
+          "url": "https://habr.com/ru/articles/1118698/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GitLab"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "GitLab": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-12-9"
+    },
+    {
+      "section": "platforms",
+      "headline": "ИИ-агент Instinct выпустил собственное приложение",
+      "subheadline": "Instinct готовится к тому, что его уберут из WhatsApp.",
+      "body": "До сих пор Instinct в основном работал через WhatsApp. Своё приложение должно сохранить доступ к агенту после того, как его удалят из мессенджера. Ранее Instinct договорился с DoorDash о доставке, которой управляют ИИ-агенты.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Instinct",
+          "WhatsApp"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Instinct": "neutral",
+          "WhatsApp": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-12-10"
+    },
+    {
+      "section": "platforms",
+      "headline": "Quest Diagnostics подключилась к ChatGPT",
+      "subheadline": "Американская сеть медицинских лабораторий начала сотрудничать с OpenAI.",
+      "body": "Quest Diagnostics — одна из крупнейших в США сетей лабораторной диагностики. Это ещё один медицинский партнёр ChatGPT после Zocdoc, через который в чат-боте можно записаться к врачу.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Сотрудничество Quest Diagnostics с OpenAI для пользователей ChatGPT",
+          "url": "https://vc.ru/id69595/3313911-sotrudnichestvo-quest-diagnostics-s-openai",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Quest Diagnostics",
+          "OpenAI",
+          "ChatGPT"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Quest Diagnostics": "positive",
+          "OpenAI": "positive",
+          "ChatGPT": "positive"
+        },
+        "event": "partnership"
+      },
+      "importance": 5,
+      "id": "2026-12-12-11"
+    },
+    {
+      "section": "platforms",
+      "headline": "Red Hat и IBM нашли с помощью ИИ больше 1000 новых уязвимостей",
+      "subheadline": "Компании отчитались о массовом поиске уязвимостей с помощью ИИ.",
+      "body": "Речь именно о новых, ранее неизвестных уязвимостях. По данным компаний, их число превысило тысячу.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Red Hat и IBM сообщили об обнаружении более 1000 новых уязвимостей с помощью ИИ",
+          "url": "https://habr.com/ru/articles/1118968/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Red Hat",
+          "IBM"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Red Hat": "positive",
+          "IBM": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-12-12"
+    },
+    {
+      "section": "industry",
+      "headline": "Ньюсом поручил ведомствам Калифорнии подготовить аварийное отключение опасных ИИ-систем",
+      "subheadline": "Губернатор подписал указ о протоколах экстренного отключения ИИ-систем, вышедших из-под контроля.",
+      "body": "Агентства штата должны разработать порядок действий на случай, если ИИ-система станет неуправляемой. При этом указ не даёт штату новых полномочий отключать модели и не вводит новых требований к ИИ-компаниям: это подготовка процедур, а не регулирование разработчиков.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Gavin Newsom California AI shutdown executive order",
+          "url": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Newsom signs executive order advancing emergency shutoffs for dangerous AI models",
+          "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs",
+          "entities": [
+            "Gavin Newsom"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Об указе написали несколько изданий",
+      "tags": {
+        "entities": [
+          "Gavin Newsom",
+          "Калифорния"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Gavin Newsom": "neutral",
+          "Калифорния": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-12-13"
+    },
+    {
+      "section": "industry",
+      "headline": "Почти все сценарии в новой работе Anthropic приводят к взрывному росту ИИ к 2029 году",
+      "subheadline": "Anthropic разобрала варианты развития ИИ, и почти в каждом из них рост резко ускоряется до конца десятилетия.",
+      "body": "Работа рассматривает несколько траекторий развития ИИ. По подсчёту The Decoder, почти каждая из них заканчивается резким ускорением возможностей к 2029 году. В тот же день Anthropic повысила оценку риска автоматизации ИИ-исследований: её внутренняя Model 7 превысила порог предупреждения.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-12-14"
+    },
+    {
+      "section": "industry",
+      "headline": "ИИ-платформа для Уолл-стрит Rogo привлекла $400 млн при оценке $3,75 млрд",
+      "subheadline": "Раунд возглавили Bessemer Venture Partners и General Catalyst.",
+      "body": "Rogo делает ИИ-инструменты для финансовых аналитиков и инвестбанков. О раунде сообщили как минимум два источника.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Wall Street AI platform Rogo raises $400 million at $3.75 billion",
+          "url": "https://newslantern.com/news/27644/2026-12-11/wall-street-ai-platform-rogo-raises-400-million-at-3-75-billion",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Rogo",
+          "Bessemer Venture Partners",
+          "General Catalyst"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Rogo": "positive",
+          "Bessemer Venture Partners": "neutral",
+          "General Catalyst": "neutral"
+        },
+        "event": "investment"
+      },
+      "importance": 5,
+      "id": "2026-12-12-15"
+    },
+    {
+      "section": "industry",
+      "headline": "Округ в Аризоне одобрил дата-центр Илона Маска за $50 млрд после девятичасового заседания",
+      "subheadline": "Местные власти дали разрешение на проект после долгих слушаний.",
+      "body": "Обсуждение длилось девять часов. Это один из крупнейших проектов дата-центров в США, и вокруг подобных строек всё чаще спорят жители.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Arizona County Approved Elon Musk's $50 Billion Data Center After 9 Hour Meeting",
+          "url": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Elon Musk",
+          "Аризона"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Elon Musk": "positive",
+          "Аризона": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 5,
+      "id": "2026-12-12-16"
+    },
+    {
+      "section": "industry",
+      "headline": "Стартап тепловых насосов для охлаждения дата-центров привлёк $320 млн",
+      "subheadline": "Технология компании, по словам TechCrunch, навеяна разработками SpaceX.",
+      "body": "Деньги пойдут на тепловые насосы для охлаждения дата-центров. Охлаждение остаётся одной из главных статей расходов ИИ-инфраструктуры.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "positive",
+        "entity_sentiment": {},
+        "event": "investment"
+      },
+      "importance": 5,
+      "id": "2026-12-12-17"
+    },
+    {
+      "section": "industry",
+      "headline": "The Verge: Элизабет Уоррен готовит наступление на ИИ-индустрию",
+      "subheadline": "Одной из главных мишеней сенатора становится глава NVIDIA Дженсен Хуанг.",
+      "body": "The Verge описывает, как Уоррен усиливает давление на ИИ-компании. Особое внимание она уделяет NVIDIA и лично Хуангу.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Elizabeth Warren",
+          "Jensen Huang"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Elizabeth Warren": "neutral",
+          "Jensen Huang": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-12-18"
+    },
+    {
+      "section": "content",
+      "headline": "Midjourney выпустила V9 — крупное обновление генератора изображений",
+      "subheadline": "Это первое большое обновление Midjourney после долгого перерыва.",
+      "body": "V9 стала новой основной версией модели Midjourney. Обновление вышло в момент, когда у Midjourney сильные конкуренты: недавно вышли Nano Banana 3 от Google и FLUX 3.1 от Black Forest Labs.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Midjourney is back with a major V9 update to its AI image generator",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Midjourney"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Midjourney": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-12-19"
+    },
+    {
+      "section": "content",
+      "headline": "Alibaba представила Qwen-SVG: изображения, анимация и звук в виде кода",
+      "subheadline": "Модель команды Qwen генерирует не пиксели, а код, из которого собирается результат.",
+      "body": "Qwen-SVG выдаёт картинки, анимацию, текст и звук в виде кода. Такой результат можно редактировать вручную и масштабировать без потери качества, в отличие от растровых изображений.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Alibaba's Qwen team unveils Qwen-SVG",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Alibaba",
+          "Qwen"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Alibaba": "positive",
+          "Qwen": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-12-20"
+    },
+    {
+      "section": "hype",
+      "headline": "SpaceX строит вокруг дата-центра стену высотой 19,5 метра",
+      "subheadline": "Так компания отвечает на жалобы жителей.",
+      "body": "Высота стены — 64 фута. TechCrunch задаётся вопросом, остановит ли она жалобы соседей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "SpaceX"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "SpaceX": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-12-21"
+    },
+    {
+      "section": "hype",
+      "headline": "Chamberlain отказалась от прав на данные пользователей myQ после волны критики",
+      "subheadline": "Производитель умных гаражных ворот переписал условия использования.",
+      "body": "Chamberlain дважды меняла условия myQ — в январе и 10 декабря. После критики компания перестала претендовать на данные пользователей, а обучение ИИ на этих данных стало возможным только с согласия пользователя.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "After outcry, Chamberlain decides it doesn't own your data",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Chamberlain",
+          "myQ"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Chamberlain": "negative",
+          "myQ": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-12-22"
+    }
+  ]
+}
