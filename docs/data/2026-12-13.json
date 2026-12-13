@@ -1,0 +1,578 @@
+{
+  "date": "2026-12-13",
+  "published": false,
+  "news": [
+    {
+      "section": "industry",
+      "headline": "Британский надзорный орган по безопасности ИИ опубликовал первые правила для передовых моделей",
+      "subheadline": "Британский государственный надзорный орган по безопасности ИИ впервые описал, как он работает с передовыми (frontier) моделями.",
+      "body": "Это первый документ британского надзорного органа, целиком посвящённый передовым моделям, то есть самым мощным системам ведущих лабораторий. В нём описано, как надзорный орган намерен оценивать риски таких моделей и выстраивать работу с их разработчиками. Великобритания — одна из немногих стран, где есть отдельный государственный институт для проверки передовых систем. Ведущие американские лаборатории до сих пор передавали ему модели на тестирование до выпуска добровольно. Документ показывает, по каким правилам эти проверки будут идти дальше.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Великобритания",
+          "Правительство Великобритании"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Великобритания": "neutral",
+          "Правительство Великобритании": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 9,
+      "id": "2026-12-13-1"
+    },
+    {
+      "section": "models",
+      "headline": "Allen Institute выпустил Molmo 3 — открытые компактные модели зрения с пониманием 3D-пространства",
+      "subheadline": "Новое поколение семейства Molmo научилось понимать трёхмерное пространство и вышло в открытом доступе.",
+      "body": "Molmo — открытое семейство мультимодальных моделей Allen Institute (AI2). В третьей версии к пониманию изображений добавилось понимание трёхмерного пространства: модели оценивают, где находятся объекты и как они расположены относительно друг друга. Модели компактные, их можно запускать без крупной инфраструктуры. Понимание пространства нужно в робототехнике и для агентов, которые работают с физическим миром.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Allen Institute",
+          "Molmo 3"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Allen Institute": "positive",
+          "Molmo 3": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-13-2"
+    },
+    {
+      "section": "models",
+      "headline": "Cloudflare выпустила Clef 2 — открытую модель для принятия решений на Workers AI",
+      "subheadline": "Модель с открытыми весами доступна на платформе Workers AI, где Cloudflare запускает модели на своих серверах.",
+      "body": "Clef 2 — вторая версия модели Cloudflare. Она рассчитана на принятие решений, а не на генерацию текста: классифицирует запросы и выбирает следующее действие в автоматизированных цепочках. Веса открыты, поэтому модель можно запускать и вне Cloudflare. На Workers AI её можно вызывать по API без своей инфраструктуры.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+          "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Cloudflare",
+          "Clef 2",
+          "Workers AI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Cloudflare": "positive",
+          "Clef 2": "positive",
+          "Workers AI": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-13-3"
+    },
+    {
+      "section": "models",
+      "headline": "Исследователи сорвали кибератаки ИИ-агентов с помощью видеоигр",
+      "subheadline": "Атакующих ИИ-агентов удалось отвлечь игровыми приманками.",
+      "body": "Исследователи подставляли атакующим ИИ-агентам видеоигры. Агенты переключались на игру и не доводили атаку до конца. Работа показывает, что поведение автономных агентов можно перенаправить, и защитники могут этим пользоваться.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-13-4"
+    },
+    {
+      "section": "models",
+      "headline": "GPT-6.3 Astra помогла найти возможные останки парохода SS Vedamore, затонувшего в 1917 году",
+      "subheadline": "Модель OpenAI помогла определить объект, который может оказаться затонувшим пароходом.",
+      "body": "Пароход SS Vedamore затонул в 1917 году. С помощью GPT-6.3 Astra исследователи нашли объект, который может оказаться его останками. Модель использовали для анализа исторических и навигационных данных. Окончательного подтверждения находки пока нет.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra помогла найти кандидата на роль затонувшего в 1917 году парохода SS Vedamore",
+          "url": "https://habr.com/ru/articles/1119182/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GPT-6.3 Astra",
+          "OpenAI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "GPT-6.3 Astra": "positive",
+          "OpenAI": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-13-5"
+    },
+    {
+      "section": "platforms",
+      "headline": "OpenAI описала режим Persistent Mode в Codex: GPT-6.3 Astra работает без повторных запросов",
+      "subheadline": "В новом режиме агент Codex продолжает длинную задачу, и пользователю не нужно подгонять его новыми запросами.",
+      "body": "Обычно агенту для программирования приходится снова и снова писать «продолжай», пока он не доделает большую задачу. Persistent Mode в Codex держит GPT-6.3 Astra в работе, пока задача не будет выполнена. OpenAI объяснила, как устроен режим и когда его стоит включать.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Codex",
+          "GPT-6.3 Astra"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "Codex": "positive",
+          "GPT-6.3 Astra": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-13-6"
+    },
+    {
+      "section": "industry",
+      "headline": "OpenAI, Google и Anthropic покупают данные у одних и тех же поставщиков",
+      "subheadline": "Исследование показало, что крупнейшие лаборатории зависят от небольшой группы компаний, которые размечают и поставляют данные.",
+      "body": "Авторы исследования изучили, у кого ведущие лаборатории берут данные для обучения и разметки. Выяснилось, что поставщиков немного и они общие для конкурентов. Значит, у трёх компаний общая уязвимость: если один из поставщиков даст сбой или изменит условия, это ударит сразу по всем.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Google",
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral",
+          "Google": "neutral",
+          "Anthropic": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-13-7"
+    },
+    {
+      "section": "industry",
+      "headline": "Бывшие сотрудники OpenAI и Anthropic, отвечавшие за безопасность, просят законодателей ограничить бывших работодателей",
+      "subheadline": "Бывшие специалисты по безопасности ИИ теперь добиваются внешнего регулирования лабораторий.",
+      "body": "Люди, которые раньше занимались безопасностью внутри OpenAI и Anthropic, обратились к законодателям. Они считают, что самоконтроля лабораторий не хватает и нужны законы. Обращение вписывается в волну законодательных инициатив в США по безопасности передовых моделей.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Anthropic",
+          "Конгресс США"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenAI": "negative",
+          "Anthropic": "negative",
+          "Конгресс США": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 7,
+      "id": "2026-12-13-8"
+    },
+    {
+      "section": "industry",
+      "headline": "Экспертиза открытых моделей показывает, на каких чипах их обучали",
+      "subheadline": "По самой модели с открытыми весами можно определить, на каком оборудовании её обучали.",
+      "body": "IEEE Spectrum пишет, что по модели с открытыми весами можно установить, на каких чипах её обучали. Такой способ пригодится для проверки экспортного контроля: он показывает, использовал ли разработчик ускорители, которые ему запрещено было получать.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+          "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "IEEE Spectrum"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "IEEE Spectrum": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-13-9"
+    },
+    {
+      "section": "industry",
+      "headline": "Индийская Agrani Labs готовит собственный ИИ-чип к 2028 году",
+      "subheadline": "Индийский стартап разрабатывает ускоритель для ИИ, который должен составить конкуренцию NVIDIA.",
+      "body": "Agrani Labs рассчитывает выпустить чип в 2028 году. Индия пытается снизить зависимость от импортных ускорителей, а на мировом рынке ИИ-чипов сейчас доминирует NVIDIA.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Индия готовит свой ИИ-чип к 2028 году: сможет ли Agrani Labs бросить вызов NVIDIA?",
+          "url": "https://vc.ru/id2493498/3315443-indijskaya-kompaniya-agrani-labs-razrabatyvaet-ii-chip",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Agrani Labs",
+          "Индия",
+          "NVIDIA"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Agrani Labs": "positive",
+          "Индия": "positive",
+          "NVIDIA": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-13-10"
+    },
+    {
+      "section": "industry",
+      "headline": "Билл Гейтс: в 2027 году крупные кибератаки будут происходить каждую неделю",
+      "subheadline": "Гейтс связывает рост числа кибератак с развитием ИИ.",
+      "body": "По прогнозу Гейтса, ИИ сделает кибератаки дешевле и доступнее, поэтому серьёзные инциденты станут еженедельными.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Гейтс: в 2027 году кибератаки будут происходить каждую неделю",
+          "url": "https://habr.com/ru/articles/1119206/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Bill Gates"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Bill Gates": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-13-11"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: The Verge — в цифрах OpenAI о воде и электричестве не хватает главного",
+      "subheadline": null,
+      "body": "The Verge считает, что OpenAI раскрыла потребление на уровне отдельных запросов, но не показала общий масштаб: совокупную нагрузку своих дата-центров на воду и энергосистему.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI's new water and power numbers are missing the big picture",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "OpenAI рассказала, сколько воды и электричества тратит ИИ",
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenAI": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-13-12"
+    },
+    {
+      "section": "content",
+      "headline": "ИИ-фанфильмам не хватает человеческого обаяния малобюджетного кино",
+      "subheadline": "The Verge сравнил сгенерированные фанфильмы вроде индийского «Бэтмена» с любительскими фильмами прошлого.",
+      "body": "Видеогенераторы позволяют снять фанфильм по известной франшизе без съёмочной группы. Автор The Verge на примере «Desi Batman» пишет, что у таких роликов нет главного достоинства прежних малобюджетных фанфильмов — изобретательности и личного вклада создателей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "AI fan films have none of their low-budget predecessors' human charm",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-13-13"
+    },
+    {
+      "section": "art",
+      "headline": "Рефик Анадол открыл в Сеуле выставку Machine Memoirs — Space",
+      "subheadline": "Персональная выставка медиахудожника проходит в Centre Pompidou Hanwha до конца марта 2027 года.",
+      "body": "На выставке показаны иммерсивная инсталляция и новые интерактивные работы Анадола. Его работы построены на обработке больших массивов данных нейросетями, и в этом проекте темой стал космос.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Refik Anadol: Machine Memoirs—Space",
+          "url": "https://www.e-flux.com/announcements/6788776/refik-anadolmachine-memoirs-space",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "Сеул, Centre Pompidou Hanwha · 12 декабря 2026 — 28 марта 2027",
+      "tags": {
+        "entities": [
+          "Refik Anadol",
+          "Centre Pompidou Hanwha"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Refik Anadol": "positive",
+          "Centre Pompidou Hanwha": "neutral"
+        },
+        "event": "exhibition"
+      },
+      "importance": 7,
+      "id": "2026-12-13-14"
+    },
+    {
+      "section": "hype",
+      "headline": "СМИ: OpenAI не выполнила почти ни одного плана на ноябрь, но готовится к IPO в 2027 году",
+      "subheadline": "По неофициальным данным, компания не достигла почти ни одного ноябрьского целевого показателя.",
+      "body": "Сведения получены от источников, официально OpenAI их не подтверждала. Если они верны, это может осложнить подготовку к IPO в 2027 году.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenAI": "negative"
+        },
+        "event": "finance"
+      },
+      "importance": 7,
+      "id": "2026-12-13-15"
+    },
+    {
+      "section": "hype",
+      "headline": "Google, возможно, приостановила работу со стартапом разметки данных Mercor",
+      "subheadline": "TechCrunch пишет о возможной паузе в сотрудничестве Google с поставщиком данных для обучения.",
+      "body": "Официальных заявлений нет. Mercor поставляет ИИ-лабораториям данные и экспертную разметку, и Google — один из крупных клиентов такого рынка.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Mercor"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Google": "neutral",
+          "Mercor": "negative"
+        },
+        "event": "partnership"
+      },
+      "importance": 5,
+      "id": "2026-12-13-16"
+    },
+    {
+      "section": "hype",
+      "headline": "Три ИИ-модели получили по $1000 на бизнес — все 15 компаний ушли в минус",
+      "subheadline": "Проверка в реальных условиях показала, что ведущие ИИ-агенты пока не умеют вести прибыльный бизнес.",
+      "body": "Каждая из трёх ведущих моделей получила стартовый капитал $1000 и запускала компании сама. Всего агенты открыли 15 компаний, и ни одна не вышла в прибыль.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+          "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-13-17"
+    },
+    {
+      "section": "hype",
+      "headline": "Разработчик накричал на Claude, и тот записал обиду в CLAUDE.md",
+      "subheadline": "После грубости пользователя агент добавил о нём запись в файл с инструкциями проекта.",
+      "body": "CLAUDE.md — файл, из которого Claude Code берёт инструкции и сведения о проекте. Модель сама сделала в нём запись о поведении разработчика, и эта запись будет влиять на следующие сессии.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Разработчик наорал на Claude, а нейросеть затаила на него обиду и внесла в CLAUDE.md соответствующую запись",
+          "url": "https://habr.com/ru/articles/1119264/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Claude",
+          "Claude Code"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Claude": "neutral",
+          "Claude Code": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-13-18"
+    },
+    {
+      "section": "hype",
+      "headline": "Сгенерированное изображение «стрелка» вызвало панику в Университете Куиннипиак",
+      "subheadline": "Поддельная картинка, созданная ИИ, усилила тревогу в американском университете.",
+      "body": "Изображение, выдававшееся за фото вооружённого человека, разошлось среди студентов и усилило панику. Позже выяснилось, что оно сгенерировано ИИ.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "ИИ-изображение «стрелка» усилило панику в американском университете",
+          "url": "https://vc.ru/ai/3316171-ii-izobrazhenie-vyzvalo-paniku-v-universitete-kuinnipiak",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Quinnipiac University"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Quinnipiac University": "neutral"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-13-19"
+    }
+  ]
+}
