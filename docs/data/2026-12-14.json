@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-14",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "Бенчмарк Meta FAIR: лучший ИИ-агент дотянул до уровня эксперта в обучении LLM лишь в 3,4% попыток",
+      "subheadline": "Meta FAIR опубликовала Mini-Frontier-Lab, бенчмарк, который проверяет, могут ли ИИ-агенты самостоятельно вести работу по обучению языковых моделей",
+      "body": "Mini-Frontier-Lab описан в работе arXiv:2612.17333. Агент получает задачи по обучению языковых моделей, близкие к тем, которыми заняты исследователи передовых лабораторий, и его результат сравнивают с экспертным порогом. Лучший из протестированных агентов прошёл этот порог в 3,4% попыток, в остальных случаях до уровня специалиста он не дотянул. Работа вышла на фоне споров о том, насколько скоро ИИ сможет автоматизировать собственную разработку. Бенчмарк даёт для этого спора измеримую точку отсчёта: на реальных задачах обучения моделей нынешние агенты в подавляющем большинстве случаев не справляются.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Meta study: AI agents and LLM training tasks",
+          "url": "https://cryptobriefing.com/meta-study-ai-agents-llm-training-tasks/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Meta"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Meta": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 9,
+      "id": "2026-12-14-1"
+    },
+    {
+      "section": "models",
+      "headline": "GPT-6.3 Astra за 20 минут освоила управление роботизированным сканером микроплёнки",
+      "subheadline": "Новые демонстрации показывают, как модель OpenAI работает с физическим оборудованием и нестандартными данными",
+      "body": "Модель за 20 минут научилась управлять роботизированным сканером микроплёнки. Готовой инструкции под эту задачу у неё не было. На Хабре разобрали ещё один пример: пользователь показал, что GPT-6.3 Astra восстанавливает рукописный текст по записи движения руки, без изображения самих букв. CineD отдельно пишет, что модель напрямую понимает видео и аудио и точнее следует сторибордам при работе с роликами.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Пользователь показал, что GPT‑6.3 Astra умеет восстанавливать рукописный текст по движению руки",
+          "url": "https://habr.com/ru/articles/1119524/",
+          "entities": [
+            "GPT-6.3 Astra"
+          ],
+          "sentiment": "positive"
+        },
+        {
+          "title": "GPT-6.3 Astra: нативное понимание видео и аудио, работа со сторибордами",
+          "url": "https://cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing",
+          "entities": [
+            "OpenAI",
+            "GPT-6.3 Astra"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Несколько публикаций о возможностях GPT-6.3 Astra объединены в одну заметку",
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "GPT-6.3 Astra"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "GPT-6.3 Astra": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-14-2"
+    },
+    {
+      "section": "models",
+      "headline": "Профессор математики назвал доказательство OpenAI расширенной гипотезы Римана «психоделическим сном сверхчеловеческого ИИ»",
+      "subheadline": "Математики разбирают новое доказательство расширенной гипотезы Римана, полученное с помощью модели OpenAI",
+      "body": "Расширенная гипотеза Римана обобщает классическую гипотезу Римана на более широкий класс дзета-функций и много лет остаётся одной из центральных открытых задач теории чисел. Профессор описал доказательство как «психоделический сон, вызванный сверхчеловеческим ИИ». По оценке математика, ход рассуждений в нём сильно отличается от привычных человеческих доказательств. Независимой проверки корректности результата в публикации нет.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-14-3"
+    },
+    {
+      "section": "models",
+      "headline": "Aleph Alpha выпустила Bienenelfe-Mini — MoE-модель на 11,9 млрд параметров",
+      "subheadline": "При генерации каждого токена задействовано лишь 0,65 млрд параметров",
+      "body": "Модель построена по архитектуре Mixture of Experts: на каждый токен работает примерно 5,5% от общего числа параметров. Такая схема снижает стоимость инференса при сохранении общей ёмкости модели. Немецкая Aleph Alpha ориентирована на европейский корпоративный и государственный рынок.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+          "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Aleph Alpha",
+          "Bienenelfe-Mini"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Aleph Alpha": "positive",
+          "Bienenelfe-Mini": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-14-4"
+    },
+    {
+      "section": "models",
+      "headline": "GigaChat 4 708B и DeepSeek V4.1 Flash сравнили в трёх агентных средах",
+      "subheadline": "Модели проверили в Pi, OpenCode и DeepSeek Harness",
+      "body": "Автор на Хабре прогнал флагманскую GigaChat 4 на 708 млрд параметров и облегчённую DeepSeek V4.1 Flash через три агентные обвязки для программирования. Цель — выяснить, насколько результат модели зависит от среды, в которой она работает как агент.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "GigaChat 4 708B и DeepSeek V4.1 Flash: сравнение в Pi, OpenCode и DeepSeek Harness",
+          "url": "https://habr.com/ru/articles/1119324/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GigaChat 4",
+          "DeepSeek V4.1 Flash"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "GigaChat 4": "neutral",
+          "DeepSeek V4.1 Flash": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-14-5"
+    },
+    {
+      "section": "models",
+      "headline": "Запутанные открытые задачи могут не стать для ИИ непреодолимой стеной",
+      "subheadline": "Новый анализ оспаривает тезис критиков о том, что ИИ не справится с плохо определёнными задачами",
+      "body": "Критики считают задачи без чёткой постановки и критерия успеха главным пределом нынешних моделей. По данным разбора The Decoder, этот барьер может оказаться временным, а не принципиальным.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+          "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-14-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "NVIDIA Nanolize переписывает разросшиеся кодовые базы с нуля с помощью ИИ-агентов",
+      "subheadline": "Вместо постепенного рефакторинга агенты заново собирают систему с тем же поведением",
+      "body": "Подход Nanolize рассчитан на перегруженные кодовые базы, которые дорого поддерживать. Агенты не правят существующий код по частям, а пересобирают проект с нуля и воспроизводят его функциональность в более компактном виде.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "NVIDIA",
+          "Nanolize"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "NVIDIA": "positive",
+          "Nanolize": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-14-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "Unitree представила библиотеку навыков для своих роботов",
+      "subheadline": "Готовые навыки можно подключать к роботам Unitree, не обучая каждое действие с нуля",
+      "body": "Китайская Unitree выпускает гуманоидных и четвероногих роботов. Библиотека собирает отдельные навыки в общий набор, из которого разработчики берут готовые модули поведения для своих задач.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Unitree представила библиотеку навыков для роботов",
+          "url": "https://habr.com/ru/articles/1119648/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Unitree"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Unitree": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-14-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "Исследования менеджмента предлагают использовать для проектирования команд ИИ-агентов",
+      "subheadline": "Выводы десятилетий изучения человеческих команд переносят на мультиагентные системы",
+      "body": "Авторы предлагают строить распределение ролей, иерархию и координацию между агентами на результатах исследований управления людьми, а не подбирать схему взаимодействия заново для каждой системы.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "How decades of human management research could guide the design of AI agent teams",
+          "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-14-9"
+    },
+    {
+      "section": "industry",
+      "headline": "Опрос Anthropic: люди боятся разучиться думать самостоятельно",
+      "subheadline": "Среди опасений пользователей ИИ — потеря навыка самостоятельного мышления",
+      "body": "Anthropic опросила людей об их отношении к ИИ. Одним из заметных страхов оказалась зависимость от ассистентов: респонденты опасаются, что, перекладывая задачи на модели, перестанут думать сами.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-14-10"
+    },
+    {
+      "section": "industry",
+      "headline": "Axios: Anthropic обвиняют в попытке захватить регулирование ИИ",
+      "subheadline": "Венчурные инвесторы подозревают, что лоббизм компании направлен против открытых моделей",
+      "body": "По данным Axios, лоббистская активность Anthropic усилила подозрения венчурных инвесторов, что компания хочет задушить open-source ИИ. В регуляторном захвате её обвиняют администрация Трампа, конкурирующие лаборатории и инвесторы. Издание рассматривает это в контексте сценария, в котором гонка ИИ заканчивается доминированием одной компании.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "The AI race's ultimate endgame: One company",
+          "url": "https://axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Правительство США"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "negative",
+          "Правительство США": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 7,
+      "id": "2026-12-14-11"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: криптографы против ограничений на криптоанализ в моделях Anthropic и OpenAI",
+      "subheadline": null,
+      "body": "Криптографы публично призвали Anthropic и OpenAI пересмотреть запрет на использование их моделей для криптоанализа.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Криптографы призвали Anthropic и OpenAI пересмотреть ограничения на криптоанализ ИИ‑моделей",
+          "url": "https://habr.com/ru/articles/1119408/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: Anthropic запретила криптоанализ с помощью Claude",
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "OpenAI"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "negative",
+          "OpenAI": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-14-12"
+    },
+    {
+      "section": "hype",
+      "headline": "Глава Anthropic советуется со своей лошадью перед принятием решений",
+      "subheadline": "Генеральный директор Anthropic рассказал о необычной привычке",
+      "body": "Хабр пересказывает историю о том, что Дарио Амодеи обсуждает решения со своей лошадью, прежде чем их принять.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Глава Anthropic советуется со своей лошадью перед принятием решений",
+          "url": "https://habr.com/ru/articles/1119420/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Dario Amodei",
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Dario Amodei": "neutral",
+          "Anthropic": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-14-13"
+    },
+    {
+      "section": "hype",
+      "headline": "За ИИ-роликами про викингов, заполонившими интернет, стоит больше, чем кажется",
+      "subheadline": "TechCrunch разобрался, откуда берётся волна сгенерированных видео о викингах",
+      "body": "Сгенерированные ролики о викингах массово расходятся по соцсетям. TechCrunch выяснил, что это не разрозненные вирусные видео, а явление, за которым стоит нечто большее.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "There's more to the AI viking slop that's circulating the internet",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-14-14"
+    }
+  ]
+}
