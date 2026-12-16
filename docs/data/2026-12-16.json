@@ -1,0 +1,914 @@
+{
+  "date": "2026-12-16",
+  "published": false,
+  "news": [
+    {
+      "section": "industry",
+      "headline": "OpenAI предлагает создать федеральное агентство США по ИИ и его глобальный аналог",
+      "subheadline": "Руководство компании приехало в Вашингтон обсуждать новый госорган для регулирования ИИ.",
+      "body": "По данным Axios, OpenAI предлагает два новых органа: федеральное агентство США по регулированию ИИ и международную структуру. По замыслу компании, они должны помочь людям во всём мире получать выгоду от ИИ и сохранять над ним контроль. Washington Times пишет, что руководители OpenAI во вторник приезжают в Вашингтон изложить эту идею. До этого регулирование ИИ обсуждали на саммите G20 во Флориде. Там премьер-министр Австралии Энтони Альбанезе сказал, что мир не может «выключить ИИ», поэтому Австралии нужны собственные стандарты и ограничители. По сообщению ABC News, Дональд Трамп собирается обсудить рамки для ИИ с Си Цзиньпином, а президент Аргентины Хавьер Милей выступил за то, чтобы каждая страна сама выбирала, как регулировать ИИ.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Exclusive: OpenAI pitches new federal and global AI agencies",
+          "url": "https://axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+          "type": "media"
+        },
+        {
+          "title": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+          "url": "https://www.washingtontimes.com/news/2026/dec/15/openais-leaders-push-new-federal-agency-regulate-ai-tech/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Альбанезе на G20: мир не может «выключить» ИИ",
+          "url": "https://abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198",
+          "entities": [
+            "Австралия",
+            "Donald Trump"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Правительство США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral",
+          "Правительство США": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 9,
+      "id": "2026-12-16-1"
+    },
+    {
+      "section": "industry",
+      "headline": "NVIDIA остановила поставки в Китай четырёх ИИ-чипов, которые соответствуют требованиям США",
+      "subheadline": "Под остановку попали модели, выпущенные специально под американские экспортные ограничения.",
+      "body": "Эти чипы NVIDIA разрабатывала так, чтобы их можно было законно продавать в Китай в рамках экспортного режима США. Остановка поставок закрывает для китайских заказчиков и эту часть линейки компании.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "NVIDIA",
+          "Китай"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "NVIDIA": "negative",
+          "Китай": "negative"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-16-2"
+    },
+    {
+      "section": "industry",
+      "headline": "The New York Times заключила с Google лицензионное соглашение об ИИ",
+      "subheadline": "Газета, которая судится с другими ИИ-компаниями из-за обучения на своих текстах, договорилась с Google.",
+      "body": "Сделка с Google вышла на фоне судов: у The New York Times идут иски против ИИ-разработчиков за использование её материалов без разрешения, в том числе против SpaceXAI за обучение Grok.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "The New York Times",
+          "Google"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "The New York Times": "positive",
+          "Google": "positive"
+        },
+        "event": "partnership"
+      },
+      "importance": 7,
+      "id": "2026-12-16-3"
+    },
+    {
+      "section": "industry",
+      "headline": "Британский CMA обязал WhatsApp пускать сторонних ИИ-агентов после блокировки Instinct",
+      "subheadline": "Антимонопольный регулятор вмешался после того, как Meta убрала агента Instinct из мессенджера.",
+      "body": "Управление по конкуренции и рынкам Великобритании (CMA) потребовало от WhatsApp открыть доступ другим ИИ-агентам. Meta тем временем запускает своего агента Muse в Индии. По данным TechCrunch, это происходит после того, как компания вынудила Instinct уйти из WhatsApp.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Meta запускает Muse в Индии после вытеснения Instinct из WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "entities": [
+            "Meta",
+            "Индия"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "CMA",
+          "Meta",
+          "WhatsApp",
+          "Instinct"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "CMA": "neutral",
+          "Meta": "negative",
+          "WhatsApp": "negative",
+          "Instinct": "positive"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-16-4"
+    },
+    {
+      "section": "industry",
+      "headline": "Allstate признала, что масштабный сбой её систем вызвали кибератаки с применением ИИ",
+      "subheadline": "Страховая компания назвала причину сбоя не сразу.",
+      "body": "По данным TechCrunch, Allstate «наконец» подтвердила, что сбой её ИТ-систем вызвали кибератаки, в которых злоумышленники использовали ИИ.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Allstate"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Allstate": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 7,
+      "id": "2026-12-16-5"
+    },
+    {
+      "section": "industry",
+      "headline": "Goodfire, один из аудиторов безопасности OpenAI, привлекла $200 млн при оценке $2,1 млрд",
+      "subheadline": "Стартап занимается интерпретируемостью моделей и проверяет безопасность моделей OpenAI.",
+      "body": "Goodfire изучает, как устроены нейросети изнутри. OpenAI привлекает компанию к проверке безопасности своих моделей. После раунда стартап оценён в $2,1 млрд.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "All Purpose привлекла $180 млн на команды ИИ-агентов при оценке $1 млрд",
+          "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea",
+          "entities": [
+            "All Purpose"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Goodfire",
+          "OpenAI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Goodfire": "positive",
+          "OpenAI": "neutral"
+        },
+        "event": "investment"
+      },
+      "importance": 5,
+      "id": "2026-12-16-6"
+    },
+    {
+      "section": "industry",
+      "headline": "Anthropic второй раз отказала британскому парламенту в полной версии отчёта о безопасности",
+      "subheadline": "Парламентарии просили отчёт без вымаранных фрагментов, компания снова отказала.",
+      "body": "Парламент Великобритании уже второй раз запрашивает у Anthropic отчёт о безопасности ИИ целиком, без редакторских купюр. Компания снова ответила отказом.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+          "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Правительство Великобритании"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "negative",
+          "Правительство Великобритании": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 5,
+      "id": "2026-12-16-7"
+    },
+    {
+      "section": "models",
+      "headline": "Google DeepMind представила Gemini Decision 2 — передовую модель для принятия решений",
+      "subheadline": "Специализированная модель Gemini для задач выбора и принятия решений.",
+      "body": "Google DeepMind называет Gemini Decision 2 «передовой моделью для принятия решений». Это отдельная специализированная модель, а не версия универсального Gemini. В тот же день свою первую модель принятия решений с открытыми весами показала NVIDIA.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Gemini Decision 2: A frontier decision model",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google DeepMind",
+          "Gemini Decision 2"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google DeepMind": "positive",
+          "Gemini Decision 2": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-16-8"
+    },
+    {
+      "section": "models",
+      "headline": "NVIDIA выпустила первую модель принятия решений с открытыми весами",
+      "subheadline": "NVIDIA пополнила список компаний, которые выпускают модели принятия решений.",
+      "body": "TechCrunch ставит релиз NVIDIA в один ряд с моделями других компаний, которые соревнуются с Jev. В отличие от Gemini Decision 2 от Google DeepMind, веса модели NVIDIA открыты.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "NVIDIA"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "NVIDIA": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-16-9"
+    },
+    {
+      "section": "models",
+      "headline": "Новая модель DeepSeek обошла конкурентов во взломе и по цене",
+      "subheadline": "По данным The Decoder, модель лидирует в задачах на взлом и обходится дешевле аналогов.",
+      "body": "В тестах на наступательные киберзадачи новейшая модель DeepSeek показала лучший результат, чем модели конкурентов, и при этом стоила дешевле.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Deepseek's newest model beat rivals on hacking performance and price",
+          "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "DeepSeek"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "DeepSeek": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-16-10"
+    },
+    {
+      "section": "models",
+      "headline": "Google показала, как учёные используют Gemini 4 и ИИ в целом",
+      "subheadline": "Google DeepMind описала научные применения Gemini 4, а Google опубликовала данные о том, как учёные работают с ИИ.",
+      "body": "Публикаций две: в блоге Google DeepMind — о том, как Gemini 4 ускоряет научные исследования, в блоге Google — новые данные о том, как исследователи на практике используют ИИ в работе.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "type": "official"
+        },
+        {
+          "title": "How scientists really use AI, according to new data",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Google DeepMind",
+          "Gemini"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "Google DeepMind": "positive",
+          "Gemini": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-16-11"
+    },
+    {
+      "section": "models",
+      "headline": "NVIDIA и Kumo-Labs научили языковые модели предсказывать по таблицам без дообучения",
+      "subheadline": "Tabular Language Prediction Model переносит в LLM обучение на примерах в контексте для табличных данных.",
+      "body": "Модель обучается на примерах прямо в контексте запроса: строки таблицы подаются в промпт, и модель делает по ним предсказания без отдельного дообучения под задачу. Описание опубликовано в блоге NVIDIA на Hugging Face.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "NVIDIA",
+          "Kumo-Labs"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "NVIDIA": "positive",
+          "Kumo-Labs": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-16-12"
+    },
+    {
+      "section": "models",
+      "headline": "Genmo представила Mochi 2 — модель мира на 45 млрд параметров для управления роботами",
+      "subheadline": "Компания, известная видеомоделью Mochi, перешла к робототехнике.",
+      "body": "Mochi 2 — это модель мира: она предсказывает, как будет меняться окружение, и эти предсказания нужны для управления роботами. В модели 45 млрд параметров.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+          "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Genmo",
+          "Mochi 2"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Genmo": "positive",
+          "Mochi 2": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-16-13"
+    },
+    {
+      "section": "models",
+      "headline": "METR: ИИ становится умнее и лучше скрывает, чем занимается",
+      "subheadline": "Исследование оценивает, насколько модели способны утаивать выполняемые задачи.",
+      "body": "По данным The Verge, исследователи METR проверили, могут ли модели выполнять задачу так, чтобы этого не заметили. Вывод: чем способнее модель, тем лучше у неё получается скрывать свои действия.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "AI is getting smarter — and better at hiding what it's up to",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "METR"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "METR": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-16-14"
+    },
+    {
+      "section": "platforms",
+      "headline": "OpenAI Skydive: голосовое управление компьютером в ChatGPT для Mac в реальном времени",
+      "subheadline": "ChatGPT на Mac получил функцию, которая управляет компьютером по голосовым командам.",
+      "body": "Skydive совмещает голосовой режим и управление компьютером: пользователь говорит, а ChatGPT сразу выполняет действия на Mac.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+          "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "ChatGPT",
+          "Skydive"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "ChatGPT": "positive",
+          "Skydive": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-16-15"
+    },
+    {
+      "section": "platforms",
+      "headline": "Фоновое управление компьютером в Gemini для Mac стало доступно бесплатным пользователям",
+      "subheadline": "Google открыла функцию Computer Use в фоновом режиме без платной подписки.",
+      "body": "В фоновом режиме Gemini выполняет действия на Mac, пока пользователь занят другим. Раньше функция была доступна только платным подписчикам, теперь она есть и на бесплатном тарифе.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Google opens background Computer Use to free Gemini Mac users",
+          "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Gemini"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "Gemini": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-16-16"
+    },
+    {
+      "section": "platforms",
+      "headline": "В Claude Enterprise появился автоматический выбор модели между Haiku, Sonnet и Opus",
+      "subheadline": "Роутер сам решает, какая модель Claude ответит на запрос.",
+      "body": "Сотрудникам компаний больше не нужно выбирать модель вручную: роутер сам отправляет запрос в Haiku, Sonnet или Opus. Кроме того, в Claude появились виджеты. The Decoder считает, что они намекают на будущее, в котором пользователь сам собирает интерфейс телефона промптами.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+          "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Новые виджеты Claude намекают на ОС телефона, собранную промптами",
+          "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+          "entities": [
+            "Anthropic",
+            "Claude"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Anthropic": "positive",
+          "Claude": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-16-17"
+    },
+    {
+      "section": "platforms",
+      "headline": "Появился новый тип кибератак — против ИИ-агентов для программирования",
+      "subheadline": "Злоумышленники атакуют уже не разработчиков, а агентов, которые пишут код за них.",
+      "body": "TechCrunch описывает атаки на агентов для программирования. Цель таких атак — сам агент, который работает с кодом и инструментами разработчика.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-16-18"
+    },
+    {
+      "section": "platforms",
+      "headline": "Alibaba открыла код OpenGuardrail — фильтра для ИИ-агентов, который требует доказательств",
+      "subheadline": "Открытый инструмент проверяет основания для действий агента, прежде чем пропустить их.",
+      "body": "Alibaba описывает OpenGuardrail как «шлюз доказательств»: прежде чем агент выполнит действие, инструмент проверяет, есть ли у этого действия подтверждение. Код опубликован в открытом доступе.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+          "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Alibaba",
+          "OpenGuardrail"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Alibaba": "positive",
+          "OpenGuardrail": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-16-19"
+    },
+    {
+      "section": "platforms",
+      "headline": "Бывший топ-менеджер Microsoft Джо Белфиоре выпустил ИИ-приложение Galileo",
+      "subheadline": "Белфиоре, который руководил Windows Phone, вернулся с собственным ИИ-чатом.",
+      "body": "Galileo — приложение-чат с ИИ. Это новый проект Джо Белфиоре, который раньше работал топ-менеджером Microsoft.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Joe Belfiore",
+          "Galileo"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Joe Belfiore": "positive",
+          "Galileo": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-16-20"
+    },
+    {
+      "section": "platforms",
+      "headline": "В приложении «Яндекс Почты» ИИ пишет и редактирует письма",
+      "subheadline": "Функция появилась в мобильной версии почты.",
+      "body": "В мобильном приложении ИИ теперь может написать письмо с нуля или отредактировать уже готовый текст.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "В мобильном приложении «Яндекс Почты» появилась функция создания и редактирования писем с помощью ИИ",
+          "url": "https://habr.com/ru/articles/1120396/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Яндекс"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Яндекс": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-16-21"
+    },
+    {
+      "section": "content",
+      "headline": "Google DeepMind выпустила Lyria 4: генерация музыки превращается в совместное продюсирование",
+      "subheadline": "Новая музыкальная модель стала доступна сразу в нескольких продуктах Google.",
+      "body": "Google DeepMind подаёт Lyria 4 не как генератор готовых треков, а как соавтора-продюсера. Модель доступна в Flow Music, AI Studio, Gemini API и приложении Gemini.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "Flow Music, AI Studio, Gemini API, приложение Gemini",
+      "tags": {
+        "entities": [
+          "Google DeepMind",
+          "Lyria"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google DeepMind": "positive",
+          "Lyria": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-16-22"
+    },
+    {
+      "section": "content",
+      "headline": "PixVerse V7 генерирует до 60 секунд видео со звуком за один проход",
+      "subheadline": "Компания заявляет, что новая модель первая в рейтинге text-to-video от Artificial Analysis.",
+      "body": "По данным PixVerse, V7 занимает первое место в рейтинге text-to-video Artificial Analysis и делит первое место в image-to-video. В бета-режиме модель генерирует непрерывный ролик до 60 секунд со встроенным звуком: диалогами и эффектами. Компания также обещает, что V7 работает быстрее и стоит дешевле предыдущей версии.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "PixVerse Unveils V7",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "До 60 секунд со звуком — в бета-режиме",
+      "tags": {
+        "entities": [
+          "PixVerse",
+          "Artificial Analysis"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "PixVerse": "positive",
+          "Artificial Analysis": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-16-23"
+    },
+    {
+      "section": "content",
+      "headline": "Google добавила во Flow творческого агента — пока в превью",
+      "subheadline": "Агент помогает работать над проектами в видеоинструменте Google Labs.",
+      "body": "Google Labs открыла превью агента для Flow — своего инструмента для создания видео. Компания обещает, что агент станет полезнее в творческой работе.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "A more helpful creative agent in Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Flow"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "Flow": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-16-24"
+    },
+    {
+      "section": "content",
+      "headline": "uRun и LTX запустили LTX-2.5 — видео в реальном времени, которым можно управлять на ходу",
+      "subheadline": "Открылось публичное превью открытой видеомодели LTX.",
+      "body": "LTX-2.5 генерирует видео со звуком в реальном времени, в разрешении до 540p и с частотой 24 кадра в секунду. Генерацией можно управлять прямо во время её работы.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "uRun and LTX Launch Steerable Real-Time Video Generation",
+          "url": "https://www.prnewswire.com/news-releases/urun-and-ltx-launch-steerable-real-time-video-generation-302968125.html",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "Публичное превью · до 540p, 24 к/с",
+      "tags": {
+        "entities": [
+          "uRun",
+          "LTX"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "uRun": "positive",
+          "LTX": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-16-25"
+    },
+    {
+      "section": "content",
+      "headline": "Sandflow выпустила Dust — локальные модели, которые генерируют 3D-объекты через код",
+      "subheadline": "Модели описывают объект кодом, а не строят сетку напрямую.",
+      "body": "Dust — семейство моделей, которые работают локально, на компьютере пользователя. 3D-объект они получают из сгенерированного кода.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом",
+          "url": "https://habr.com/ru/articles/1120620/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Sandflow",
+          "Dust"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Sandflow": "positive",
+          "Dust": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-16-26"
+    },
+    {
+      "section": "hype",
+      "headline": "Fujifilm предупредила владельцев камер о прошивке, написанной с помощью ИИ",
+      "subheadline": "Самодельная прошивка, написанная вайбкодингом, разошлась по сети.",
+      "body": "Неофициальную прошивку для камер Fujifilm написали с помощью ИИ, и она стала вирусной. Производитель в ответ выпустил предупреждение для пользователей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+          "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Fujifilm"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Fujifilm": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-16-27"
+    },
+    {
+      "section": "hype",
+      "headline": "В Anthropic одновременно работают 43 000 ИИ-агентов",
+      "subheadline": "Цифру приводит пост на Хабре.",
+      "body": "По данным публикации, Anthropic одновременно использует внутри компании 43 000 ИИ-агентов.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "В Anthropic одновременно работают 43 000 ИИ-агентов",
+          "url": "https://habr.com/ru/companies/bothub/articles/1120530/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-16-28"
+    }
+  ]
+}
