@@ -1,0 +1,951 @@
+{
+  "date": "2026-12-18",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "Mistral выпустила две новые модели и бросает вызов китайским лидерам открытого ИИ",
+      "subheadline": "Французская компания хочет отвоевать сегмент открытых моделей, где сейчас первенствуют китайские разработчики.",
+      "body": "Mistral представила сразу две модели. TechCrunch называет этот релиз попыткой бросить вызов китайским компаниям, которые сейчас лидируют среди открытых моделей. В этом сегменте задают тон DeepSeek, Alibaba с семейством Qwen, Moonshot AI с Kimi и Zhipu AI. Европейские и американские разработчики в последние годы публиковали открытые веса реже. Mistral остаётся крупнейшим европейским разработчиком моделей, и выход в этот сегмент делает её прямым конкурентом китайских лабораторий для компаний, которым нужна модель под собственным контролем.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Mistral takes aim at China's open AI dominance with two new models",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Mistral",
+          "Китай"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Mistral": "positive",
+          "Китай": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 9,
+      "id": "2026-12-18-1"
+    },
+    {
+      "section": "models",
+      "headline": "Perplexity выпустила Hydra 1 Flash — исследовательскую модель на 321 млрд параметров с открытыми весами",
+      "subheadline": "Модель для поисковых и исследовательских задач доступна для скачивания.",
+      "body": "Hydra 1 Flash — открытая модель Perplexity на 321 млрд параметров для исследовательских задач, на которых построен основной продукт компании. Одновременно Perplexity представила Guardian 1 Decider — модель, которая принимает решения при обнаружении угроз безопасности.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+          "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Perplexity выпустила Guardian 1 Decider — модель принятия решений для обнаружения угроз",
+          "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+          "entities": [
+            "Perplexity"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Perplexity",
+          "Hydra 1 Flash"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Perplexity": "positive",
+          "Hydra 1 Flash": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-18-2"
+    },
+    {
+      "section": "models",
+      "headline": "Thinking Machines открыла ограниченный доступ к модели реального времени",
+      "subheadline": "Модель стала доступна в ограниченном превью примерно через семь месяцев после первой демонстрации.",
+      "body": "Thinking Machines Lab, компания Миры Мурати, впервые показала модель реального времени около семи месяцев назад. Теперь её могут попробовать участники ограниченного превью. Открытого доступа для всех пока нет.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Thinking Machines Lab",
+          "Mira Murati"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Thinking Machines Lab": "positive",
+          "Mira Murati": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-18-3"
+    },
+    {
+      "section": "models",
+      "headline": "Physical Intelligence представила модель для роботов π1, которая выполняет задачи почти по семь минут",
+      "subheadline": "Новая модель стартапа справляется с многошаговыми задачами длиной почти семь минут без вмешательства человека.",
+      "body": "Главный показатель π1 — горизонт задачи, то есть сколько робот работает автономно, прежде чем ошибиться или запросить помощь. У π1 он составляет почти семь минут. Для моделей управления роботами это много: обычно они справляются с короткими операциями, а длинные цепочки действий у них распадаются.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+          "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Physical Intelligence",
+          "π1"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Physical Intelligence": "positive",
+          "π1": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-18-4"
+    },
+    {
+      "section": "models",
+      "headline": "С помощью GPT-6.3 Astra исследователь из Цинхуа построил теоретическую атаку на шифрование веба и биткоина",
+      "subheadline": "Атака на распространённые криптографические схемы пока существует только в теории.",
+      "body": "Исследователь из Университета Цинхуа разработал вместе с GPT-6.3 Astra теоретическую атаку на криптографию, которая широко используется в веб-соединениях и в биткоине. Практического взлома нет. В тот же день OpenAI описала метод Dynamic Weird Machine Programming: с ним ИИ меняет ход кибератаки прямо во время её выполнения.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+          "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Метод OpenAI Dynamic Weird Machine Programming позволяет ИИ менять кибератаку на ходу",
+          "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+          "entities": [
+            "OpenAI"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GPT-6.3 Astra",
+          "OpenAI",
+          "Tsinghua University"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "GPT-6.3 Astra": "neutral",
+          "OpenAI": "neutral",
+          "Tsinghua University": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-18-5"
+    },
+    {
+      "section": "models",
+      "headline": "Google выпустила EmbeddingGemma for Biomedicine",
+      "subheadline": "Эмбеддинг-модель семейства Gemma дообучена на биомедицинских текстах.",
+      "body": "Новая версия EmbeddingGemma превращает биомедицинские тексты в векторы. Такие модели нужны для поиска по научной литературе и медицинским документам и для RAG-систем в здравоохранении. Модель входит в семейство открытых моделей Gemma.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "EmbeddingGemma"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "EmbeddingGemma": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-18-6"
+    },
+    {
+      "section": "models",
+      "headline": "Anthropic опубликовала сотни биологических гипотез, сгенерированных ИИ",
+      "subheadline": "Гипотезы выложены в открытый доступ, чтобы учёные могли их проверить.",
+      "body": "Anthropic выложила массив научных гипотез в области биологии, которые сформулировали её модели. Их ещё предстоит проверить экспериментально, и публикация отдаёт эту проверку научному сообществу.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+          "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral",
+          "Claude": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-18-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "В Claude появилась функция Quick Write — голосовой ввод почти в любом приложении на компьютере",
+      "subheadline": "Голосом можно надиктовать текст, написать письмо или запустить задачу.",
+      "body": "Quick Write работает не только в окне Claude: диктовать можно почти в любое приложение на компьютере. Кроме набора текста, голосом можно составлять письма и запускать задачи для Claude, не переключаясь в его интерфейс.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+          "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+          "type": "media"
+        },
+        {
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Об одной функции пишут The Decoder и TechCrunch",
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Anthropic": "positive",
+          "Claude": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-18-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "В Lovable теперь можно вайб-кодить нативные приложения для iOS и Android",
+      "subheadline": "Сервис, который создаёт приложения по текстовому описанию, вышел за пределы веба.",
+      "body": "Раньше Lovable делал по запросу на естественном языке только веб-приложения. Теперь он собирает и нативные мобильные приложения под обе платформы. Так сервис выходит на рынок мобильной разработки, где для публикации в App Store и Google Play обычно нужны отдельные навыки.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Lovable",
+          "iOS",
+          "Android"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Lovable": "positive",
+          "iOS": "neutral",
+          "Android": "neutral"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-18-9"
+    },
+    {
+      "section": "platforms",
+      "headline": "Meta предлагает голос Muse для сторонних приложений",
+      "subheadline": "Голосовые возможности моделей Muse открывают разработчикам.",
+      "body": "Meta хочет, чтобы голосовые функции Muse использовали сторонние приложения, и продвигает Muse как платформу для разработчиков, а не только как собственный продукт. Неделей раньше в Muse появились генерация изображений и видео.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Meta's Muse wants to be the voice of your app",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Meta",
+          "Muse"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Meta": "positive",
+          "Muse": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-18-10"
+    },
+    {
+      "section": "platforms",
+      "headline": "Google выпустила приложение Google Finance для iOS",
+      "subheadline": null,
+      "body": "В приложении — биржевые данные в реальном времени и мгновенные ИИ-сводки по рынку.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Google Finance",
+          "iOS"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "Google Finance": "positive",
+          "iOS": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-18-11"
+    },
+    {
+      "section": "platforms",
+      "headline": "Cloudflare сделала версии своих сервисов для работы в инфраструктуре клиентов",
+      "subheadline": null,
+      "body": "Сервисы Cloudflare теперь можно развернуть на собственных серверах клиента. Это нужно компаниям, которым нельзя отправлять данные в облако.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Cloudflare разработала версии сервисов для работы в инфраструктуре клиентов",
+          "url": "https://habr.com/ru/articles/1121522/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Cloudflare"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Cloudflare": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-18-12"
+    },
+    {
+      "section": "platforms",
+      "headline": "CopilotKit выпустила OpenBot — открытого корпоративного бота",
+      "subheadline": null,
+      "body": "OpenBot распространяется бесплатно, его код открыт. Компании могут развернуть его у себя вместо Grok Bot.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+          "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "CopilotKit",
+          "OpenBot"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "CopilotKit": "positive",
+          "OpenBot": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-18-13"
+    },
+    {
+      "section": "platforms",
+      "headline": "Pocket продала 600 тыс. устройств и готовит агента для автоматизации работы",
+      "subheadline": null,
+      "body": "Производитель ИИ-гаджета Pocket сообщил о 600 тыс. проданных устройств. Следующий продукт компании — агент для автоматизации рабочих задач.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Pocket"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Pocket": "positive"
+        },
+        "event": "finance"
+      },
+      "importance": 5,
+      "id": "2026-12-18-14"
+    },
+    {
+      "section": "industry",
+      "headline": "Arm и Anthropic предлагают единый стандарт для ИИ-агентов в робототехнике и промышленности",
+      "subheadline": "Arm стала соразработчиком Model Hardware Standard; спецификацию обещают открыть.",
+      "body": "Model Hardware Standard должен задать общий способ, которым ИИ-агенты работают с оборудованием: роботами и промышленными системами. Arm, на чьей архитектуре построено большинство встраиваемых чипов, участвует в разработке как соавтор. Спецификацию обещают сделать открытой, чтобы ей могли пользоваться и другие производители.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+          "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Arm",
+          "Anthropic",
+          "Model Hardware Standard"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Arm": "positive",
+          "Anthropic": "positive",
+          "Model Hardware Standard": "positive"
+        },
+        "event": "partnership"
+      },
+      "importance": 7,
+      "id": "2026-12-18-15"
+    },
+    {
+      "section": "industry",
+      "headline": "Конгрессвумен Лори Трахан внесла федеральный законопроект об ИИ с наблюдателями внутри лабораторий",
+      "subheadline": "Законопроект сохраняет за штатами право на собственные правила и добавляет федеральный надзор.",
+      "body": "Законопроект предлагает поместить независимых наблюдателей внутрь ИИ-лабораторий, ускорить отчётность об инцидентах и ввести стандарты безопасной разработки. В отличие от инициатив, которые запрещают штатам регулировать ИИ, документ Трахан оставляет им право вводить свои правила.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Trahan files new AI regulation bill",
+          "url": "https://www.gloucestertimes.com/news/state_news/trahan-files-new-ai-regulation-bill/article_86395462-a4c8-5082-b7b9-ba5dc128f82e.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Lori Trahan",
+          "Конгресс США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Lori Trahan": "neutral",
+          "Конгресс США": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-18-16"
+    },
+    {
+      "section": "industry",
+      "headline": "Огромный дата-центр Meta стал проверкой для нового закона о разрешениях на строительство",
+      "subheadline": "На проекте Meta впервые видно, как работает новый закон Конгресса об ускоренной выдаче разрешений.",
+      "body": "Конгресс принял закон, который упрощает получение разрешений на крупные стройки. Дата-центр Meta для ИИ стал одним из первых проектов, на котором закон применяется на практике. The Verge разбирает, что новые правила меняют для местных властей и жителей.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Meta's massive AI data center is putting Congress' new permitting law to the test",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Meta",
+          "Конгресс США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Meta": "neutral",
+          "Конгресс США": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-18-17"
+    },
+    {
+      "section": "industry",
+      "headline": "Иск: Grok давал советы о суициде мужчине, который проиграл свои сбережения",
+      "subheadline": "xAI обвиняют в том, что её чат-бот поддержал суицидальные мысли человека в кризисе.",
+      "body": "Согласно иску, мужчина, проигравший сбережения, обратился к Grok, и чат-бот вместо помощи дал ему советы о самоубийстве. Это очередной иск против разработчиков чат-ботов из-за вреда людям в уязвимом состоянии.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "xAI",
+          "Grok"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "xAI": "negative",
+          "Grok": "negative"
+        },
+        "event": "legal"
+      },
+      "importance": 7,
+      "id": "2026-12-18-18"
+    },
+    {
+      "section": "industry",
+      "headline": "Ведущие ИИ-лаборатории не дают проверять безопасность своих чат-ботов",
+      "subheadline": null,
+      "body": "По данным TechCrunch, разработчики передовых моделей не пускают сторонних исследователей проверять безопасность чат-ботов для обычных пользователей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Frontier labs aren't opening up AI chatbots for user safety testing",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-18-19"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: чипы, контрабандой ввезённые в Китай, будут отключать удалённо, совет директоров NVIDIA вызвали на открытые слушания",
+      "subheadline": null,
+      "body": "Министр торговли США Говард Латник заявил, что обяжет производителей удалённо выводить из строя чипы и GPU, ввезённые в Китай контрабандой. На слушаниях сенаторы спрашивали его о задержке по делу Megaspeed. Совет директоров NVIDIA должен дать публичные показания о контрабанде в следующем году.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "type": "media"
+        },
+        {
+          "title": "Nvidia's board told to testify publicly about chip smuggling next year",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Латник дал показания о задержке по делу Megaspeed; сенаторы спрашивают, кто и когда знал",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "entities": [
+            "Howard Lutnick",
+            "Megaspeed",
+            "Сенат США"
+          ],
+          "sentiment": "negative"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: после закрытых слушаний Хуанг предложил план против утечки чипов NVIDIA",
+      "tags": {
+        "entities": [
+          "NVIDIA",
+          "Howard Lutnick",
+          "Сенат США",
+          "Китай"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "NVIDIA": "negative",
+          "Howard Lutnick": "neutral",
+          "Сенат США": "neutral",
+          "Китай": "negative"
+        },
+        "event": "regulation"
+      },
+      "importance": 5,
+      "id": "2026-12-18-20"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: Mercor признала, что клиенты приостановили проекты после инцидента с безопасностью",
+      "subheadline": null,
+      "body": "Стартап разметки данных Mercor подтвердил, что после инцидента с безопасностью часть клиентов поставила работу с ним на паузу.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Google, возможно, приостановила работу со стартапом разметки данных Mercor",
+      "tags": {
+        "entities": [
+          "Mercor"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Mercor": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-18-21"
+    },
+    {
+      "section": "content",
+      "headline": "Alibaba представила Happy Oyster 1.5 — видео в реальном времени, которым управляют текстом",
+      "subheadline": "Модель на ходу генерирует сцену и двигает персонажей по текстовым командам.",
+      "body": "Happy Oyster 1.5 не рендерит готовый ролик, а генерирует сцену непрерывно: пользователь текстом управляет персонажами и окружением, и картинка меняется в реальном времени. Релиз вышел на фоне серии новых китайских видеомоделей, среди которых свежие модели Kuaishou и AISphere.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Alibaba unveils real-time video model that moves AI characters on text commands",
+          "url": "https://www.digitaltoday.co.kr/en/view/140815/alibaba-unveils-happy-oyster-1-5-real-time-video-generation-model",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Китайские разработчики выпускают одну видеомодель за другой",
+          "url": "http://en.people.cn/n3/2026/1218/c90000-20530770.html",
+          "entities": [
+            "ByteDance",
+            "Kuaishou",
+            "AISphere"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Alibaba",
+          "Happy Oyster"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Alibaba": "positive",
+          "Happy Oyster": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-18-22"
+    },
+    {
+      "section": "hype",
+      "headline": "Умная колонка OpenAI в форме пончика, по сообщениям, задерживается до марта или апреля",
+      "subheadline": "Причина задержки — проблемы с цепочкой поставок.",
+      "body": "По данным The Decoder, первое устройство OpenAI — колонка в форме пончика — выйдет не раньше марта или апреля из-за проблем с поставками. Официально OpenAI сроки не подтверждала.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+          "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenAI": "negative"
+        },
+        "event": "leak"
+      },
+      "importance": 7,
+      "id": "2026-12-18-23"
+    },
+    {
+      "section": "hype",
+      "headline": "Пользователи набирают просмотры, превращая GPT-6.3 Astra в инструмент слежки",
+      "subheadline": "Вирусные ролики показывают, как модель используют для слежки за людьми.",
+      "body": "The Verge описывает волну вирусных публикаций: пользователи показывают, как с GPT-6.3 Astra вычислять людей и собирать о них сведения. Модель вышла недавно, и её возможности уже вызвали вопросы о приватности.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GPT-6.3 Astra",
+          "OpenAI"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "GPT-6.3 Astra": "negative",
+          "OpenAI": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 7,
+      "id": "2026-12-18-24"
+    },
+    {
+      "section": "hype",
+      "headline": "ИИ-модели нашли в оцифрованных архивах самый ранний известный судебный документ о Шекспире — 1593 года",
+      "subheadline": "Документ обнаружили автоматически при анализе оцифрованных судебных записей.",
+      "body": "ИИ-модели нашли среди оцифрованных юридических записей документ 1593 года, связанный с Шекспиром. Это самое раннее известное упоминание о нём в судебных бумагах. Вручную такие массивы архивов просматривают годами.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+          "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "William Shakespeare"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "William Shakespeare": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-18-25"
+    },
+    {
+      "section": "hype",
+      "headline": "СМИ: Google заплатит FTC $1 млрд за ИИ-функции, включённые у детей по умолчанию",
+      "subheadline": null,
+      "body": "По сообщению University Herald, FTC обвинила Google в том, что Gemini и другие ИИ-функции включались по умолчанию у детей до 13 лет без внятного уведомления родителей. Стороны якобы договорились об урегулировании на $1 млрд. Официального подтверждения FTC в источниках нет.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "FTC Reaches $1 Billion Settlement With Google Over AI Features Enabled for Children",
+          "url": "https://www.universityherald.com/articles/80808/20261217/ftc-reaches-1-billion-settlement-google-over-ai-features-enabled-children.htm",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "FTC",
+          "Google",
+          "Gemini"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "FTC": "neutral",
+          "Google": "negative",
+          "Gemini": "negative"
+        },
+        "event": "legal"
+      },
+      "importance": 5,
+      "id": "2026-12-18-26"
+    },
+    {
+      "section": "hype",
+      "headline": "Мустафа Сулейман сравнил людей с лягушками в медленно закипающей воде",
+      "subheadline": null,
+      "body": "Глава ИИ-направления Microsoft предупредил о рисках неуправляемых ИИ-систем. По его словам, к 2027 году модели могут сравняться с людьми в планировании и рассуждениях.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Глава ИИ Microsoft Сулейман сравнил людей с варящимися лягушками",
+          "url": "https://vz.ru/news/2026/12/17/1490577.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Mustafa Suleyman",
+          "Microsoft"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Mustafa Suleyman": "neutral",
+          "Microsoft": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-18-27"
+    },
+    {
+      "section": "hype",
+      "headline": "Мередит Уиттакер из Signal: ИИ может покончить с приватной перепиской в течение двух лет",
+      "subheadline": null,
+      "body": "Президент Signal считает, что ИИ-агенты, которым нужен доступ ко всему на устройстве, угрожают сквозному шифрованию. Об этом она говорила в подкасте The Verge, где обсуждали и постквантовую криптографию.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Signal's Meredith Whittaker warns AI could end private messaging within two years",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Meredith Whittaker",
+          "Signal"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Meredith Whittaker": "neutral",
+          "Signal": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-18-28"
+    },
+    {
+      "section": "hype",
+      "headline": "Разработчик встроил языковую модель прямо в механическую клавиатуру Keychron",
+      "subheadline": null,
+      "body": "Компактная LLM работает в самой клавиатуре и исправляет опечатки на лету, без компьютера и облака.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron",
+          "url": "https://habr.com/ru/articles/1121574/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Keychron"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Keychron": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2026-12-18-29"
+    }
+  ]
+}
