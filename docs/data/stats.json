@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18",
-  "total_issues": 97,
-  "total_entities": 1511,
+  "updated": "2026-12-19",
+  "total_issues": 98,
+  "total_entities": 1527,
   "entities": {
     "OpenAI": {
-      "mentions": 298,
-      "positive": 126,
+      "mentions": 303,
+      "positive": 129,
       "negative": 80,
-      "neutral": 92,
+      "neutral": 94,
       "first_seen": "2026-04-04",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 67,
@@ -36,20 +36,20 @@
           "neutral": 28
         },
         "2026-12": {
-          "mentions": 64,
-          "positive": 20,
+          "mentions": 69,
+          "positive": 23,
           "negative": 16,
-          "neutral": 28
+          "neutral": 30
         }
       }
     },
     "Anthropic": {
-      "mentions": 249,
+      "mentions": 250,
       "positive": 110,
       "negative": 57,
-      "neutral": 82,
+      "neutral": 83,
       "first_seen": "2026-04-04",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 64,
@@ -76,20 +76,20 @@
           "neutral": 27
         },
         "2026-12": {
-          "mentions": 44,
+          "mentions": 45,
           "positive": 12,
           "negative": 10,
-          "neutral": 22
+          "neutral": 23
         }
       }
     },
     "Google": {
-      "mentions": 187,
-      "positive": 129,
-      "negative": 22,
-      "neutral": 36,
+      "mentions": 190,
+      "positive": 130,
+      "negative": 23,
+      "neutral": 37,
       "first_seen": "2026-04-05",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 45,
@@ -116,20 +116,20 @@
           "neutral": 7
         },
         "2026-12": {
-          "mentions": 36,
-          "positive": 19,
-          "negative": 5,
-          "neutral": 12
+          "mentions": 39,
+          "positive": 20,
+          "negative": 6,
+          "neutral": 13
         }
       }
     },
     "NVIDIA": {
-      "mentions": 134,
+      "mentions": 136,
       "positive": 59,
       "negative": 48,
-      "neutral": 27,
+      "neutral": 29,
       "first_seen": "2026-04-05",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 15,
@@ -156,10 +156,50 @@
           "neutral": 12
         },
         "2026-12": {
-          "mentions": 29,
+          "mentions": 31,
           "positive": 11,
           "negative": 10,
-          "neutral": 8
+          "neutral": 10
+        }
+      }
+    },
+    "ChatGPT": {
+      "mentions": 90,
+      "positive": 38,
+      "negative": 32,
+      "neutral": 20,
+      "first_seen": "2026-04-04",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 29,
+          "positive": 11,
+          "negative": 13,
+          "neutral": 5
+        },
+        "2026-05": {
+          "mentions": 14,
+          "positive": 6,
+          "negative": 4,
+          "neutral": 4
+        },
+        "2026-10": {
+          "mentions": 11,
+          "positive": 4,
+          "negative": 4,
+          "neutral": 3
+        },
+        "2026-11": {
+          "mentions": 17,
+          "positive": 8,
+          "negative": 7,
+          "neutral": 2
+        },
+        "2026-12": {
+          "mentions": 19,
+          "positive": 9,
+          "negative": 4,
+          "neutral": 6
         }
       }
     },
@@ -203,53 +243,13 @@
         }
       }
     },
-    "ChatGPT": {
-      "mentions": 87,
-      "positive": 36,
-      "negative": 32,
-      "neutral": 19,
-      "first_seen": "2026-04-04",
-      "last_seen": "2026-12-17",
-      "by_month": {
-        "2026-04": {
-          "mentions": 29,
-          "positive": 11,
-          "negative": 13,
-          "neutral": 5
-        },
-        "2026-05": {
-          "mentions": 14,
-          "positive": 6,
-          "negative": 4,
-          "neutral": 4
-        },
-        "2026-10": {
-          "mentions": 11,
-          "positive": 4,
-          "negative": 4,
-          "neutral": 3
-        },
-        "2026-11": {
-          "mentions": 17,
-          "positive": 8,
-          "negative": 7,
-          "neutral": 2
-        },
-        "2026-12": {
-          "mentions": 16,
-          "positive": 7,
-          "negative": 4,
-          "neutral": 5
-        }
-      }
-    },
     "Meta": {
-      "mentions": 72,
-      "positive": 33,
+      "mentions": 73,
+      "positive": 34,
       "negative": 26,
       "neutral": 13,
       "first_seen": "2026-04-08",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 15,
@@ -276,20 +276,20 @@
           "neutral": 4
         },
         "2026-12": {
-          "mentions": 15,
-          "positive": 7,
+          "mentions": 16,
+          "positive": 8,
           "negative": 4,
           "neutral": 4
         }
       }
     },
     "Microsoft": {
-      "mentions": 62,
+      "mentions": 63,
       "positive": 31,
       "negative": 13,
-      "neutral": 18,
+      "neutral": 19,
       "first_seen": "2026-04-05",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 14,
@@ -316,10 +316,10 @@
           "neutral": 5
         },
         "2026-12": {
-          "mentions": 9,
+          "mentions": 10,
           "positive": 4,
           "negative": 1,
-          "neutral": 4
+          "neutral": 5
         }
       }
     },
@@ -444,12 +444,12 @@
       }
     },
     "AWS": {
-      "mentions": 50,
-      "positive": 44,
+      "mentions": 51,
+      "positive": 45,
       "negative": 0,
       "neutral": 6,
       "first_seen": "2026-04-09",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 11,
@@ -476,8 +476,8 @@
           "neutral": 3
         },
         "2026-12": {
-          "mentions": 12,
-          "positive": 11,
+          "mentions": 13,
+          "positive": 12,
           "negative": 0,
           "neutral": 1
         }
@@ -557,6 +557,46 @@
         }
       }
     },
+    "Apple": {
+      "mentions": 32,
+      "positive": 13,
+      "negative": 6,
+      "neutral": 13,
+      "first_seen": "2026-04-13",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 4,
+          "positive": 1,
+          "negative": 2,
+          "neutral": 1
+        },
+        "2026-05": {
+          "mentions": 4,
+          "positive": 3,
+          "negative": 1,
+          "neutral": 0
+        },
+        "2026-10": {
+          "mentions": 3,
+          "positive": 3,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-11": {
+          "mentions": 12,
+          "positive": 2,
+          "negative": 1,
+          "neutral": 9
+        },
+        "2026-12": {
+          "mentions": 9,
+          "positive": 4,
+          "negative": 2,
+          "neutral": 3
+        }
+      }
+    },
     "Claude Code": {
       "mentions": 31,
       "positive": 14,
@@ -597,53 +637,13 @@
         }
       }
     },
-    "Apple": {
-      "mentions": 31,
-      "positive": 13,
-      "negative": 6,
-      "neutral": 12,
-      "first_seen": "2026-04-13",
-      "last_seen": "2026-12-15",
-      "by_month": {
-        "2026-04": {
-          "mentions": 4,
-          "positive": 1,
-          "negative": 2,
-          "neutral": 1
-        },
-        "2026-05": {
-          "mentions": 4,
-          "positive": 3,
-          "negative": 1,
-          "neutral": 0
-        },
-        "2026-10": {
-          "mentions": 3,
-          "positive": 3,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-11": {
-          "mentions": 12,
-          "positive": 2,
-          "negative": 1,
-          "neutral": 9
-        },
-        "2026-12": {
-          "mentions": 8,
-          "positive": 4,
-          "negative": 2,
-          "neutral": 2
-        }
-      }
-    },
     "Россия": {
-      "mentions": 29,
+      "mentions": 31,
       "positive": 0,
       "negative": 11,
-      "neutral": 18,
+      "neutral": 20,
       "first_seen": "2026-04-12",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-04": {
           "mentions": 7,
@@ -668,6 +668,12 @@
           "positive": 0,
           "negative": 4,
           "neutral": 12
+        },
+        "2026-12": {
+          "mentions": 2,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 2
         }
       }
     },
@@ -1093,6 +1099,46 @@
         }
       }
     },
+    "Bedrock": {
+      "mentions": 20,
+      "positive": 18,
+      "negative": 0,
+      "neutral": 2,
+      "first_seen": "2026-04-10",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 4,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-05": {
+          "mentions": 4,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-10": {
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-11": {
+          "mentions": 5,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 1
+        },
+        "2026-12": {
+          "mentions": 5,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
     "GitHub Copilot": {
       "mentions": 19,
       "positive": 12,
@@ -1124,46 +1170,6 @@
           "positive": 1,
           "negative": 0,
           "neutral": 0
-        }
-      }
-    },
-    "Bedrock": {
-      "mentions": 19,
-      "positive": 17,
-      "negative": 0,
-      "neutral": 2,
-      "first_seen": "2026-04-10",
-      "last_seen": "2026-12-15",
-      "by_month": {
-        "2026-04": {
-          "mentions": 4,
-          "positive": 4,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-05": {
-          "mentions": 4,
-          "positive": 4,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-10": {
-          "mentions": 2,
-          "positive": 2,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-11": {
-          "mentions": 5,
-          "positive": 4,
-          "negative": 0,
-          "neutral": 1
-        },
-        "2026-12": {
-          "mentions": 4,
-          "positive": 3,
-          "negative": 0,
-          "neutral": 1
         }
       }
     },
@@ -1281,6 +1287,40 @@
         }
       }
     },
+    "Великобритания": {
+      "mentions": 17,
+      "positive": 1,
+      "negative": 6,
+      "neutral": 10,
+      "first_seen": "2026-04-10",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 4,
+          "positive": 1,
+          "negative": 2,
+          "neutral": 1
+        },
+        "2026-05": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0
+        },
+        "2026-11": {
+          "mentions": 8,
+          "positive": 0,
+          "negative": 2,
+          "neutral": 6
+        },
+        "2026-12": {
+          "mentions": 4,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 3
+        }
+      }
+    },
     "Grok": {
       "mentions": 16,
       "positive": 3,
@@ -1386,40 +1426,6 @@
           "positive": 0,
           "negative": 0,
           "neutral": 1
-        }
-      }
-    },
-    "Великобритания": {
-      "mentions": 16,
-      "positive": 1,
-      "negative": 5,
-      "neutral": 10,
-      "first_seen": "2026-04-10",
-      "last_seen": "2026-12-13",
-      "by_month": {
-        "2026-04": {
-          "mentions": 4,
-          "positive": 1,
-          "negative": 2,
-          "neutral": 1
-        },
-        "2026-05": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0
-        },
-        "2026-11": {
-          "mentions": 8,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 6
-        },
-        "2026-12": {
-          "mentions": 3,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 3
         }
       }
     },
@@ -1679,6 +1685,40 @@
         }
       }
     },
+    "Perplexity": {
+      "mentions": 14,
+      "positive": 10,
+      "negative": 2,
+      "neutral": 2,
+      "first_seen": "2026-05-07",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-05": {
+          "mentions": 2,
+          "positive": 1,
+          "negative": 1,
+          "neutral": 0
+        },
+        "2026-10": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        },
+        "2026-11": {
+          "mentions": 6,
+          "positive": 5,
+          "negative": 1,
+          "neutral": 0
+        },
+        "2026-12": {
+          "mentions": 5,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
     "Allen Institute": {
       "mentions": 13,
       "positive": 10,
@@ -1756,40 +1796,6 @@
           "positive": 3,
           "negative": 0,
           "neutral": 0
-        }
-      }
-    },
-    "Perplexity": {
-      "mentions": 13,
-      "positive": 9,
-      "negative": 2,
-      "neutral": 2,
-      "first_seen": "2026-05-07",
-      "last_seen": "2026-12-18",
-      "by_month": {
-        "2026-05": {
-          "mentions": 2,
-          "positive": 1,
-          "negative": 1,
-          "neutral": 0
-        },
-        "2026-10": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1
-        },
-        "2026-11": {
-          "mentions": 6,
-          "positive": 5,
-          "negative": 1,
-          "neutral": 0
-        },
-        "2026-12": {
-          "mentions": 4,
-          "positive": 3,
-          "negative": 0,
-          "neutral": 1
         }
       }
     },
@@ -1991,6 +1997,40 @@
         }
       }
     },
+    "Южная Корея": {
+      "mentions": 11,
+      "positive": 3,
+      "negative": 2,
+      "neutral": 6,
+      "first_seen": "2026-04-11",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 3,
+          "positive": 2,
+          "negative": 0,
+          "neutral": 1
+        },
+        "2026-10": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        },
+        "2026-11": {
+          "mentions": 3,
+          "positive": 0,
+          "negative": 2,
+          "neutral": 1
+        },
+        "2026-12": {
+          "mentions": 4,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 3
+        }
+      }
+    },
     "Android": {
       "mentions": 11,
       "positive": 5,
@@ -2139,40 +2179,6 @@
         }
       }
     },
-    "Южная Корея": {
-      "mentions": 10,
-      "positive": 3,
-      "negative": 2,
-      "neutral": 5,
-      "first_seen": "2026-04-11",
-      "last_seen": "2026-12-15",
-      "by_month": {
-        "2026-04": {
-          "mentions": 3,
-          "positive": 2,
-          "negative": 0,
-          "neutral": 1
-        },
-        "2026-10": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1
-        },
-        "2026-11": {
-          "mentions": 3,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 1
-        },
-        "2026-12": {
-          "mentions": 3,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 2
-        }
-      }
-    },
     "Cursor": {
       "mentions": 10,
       "positive": 7,
@@ -2232,6 +2238,46 @@
           "positive": 3,
           "negative": 1,
           "neutral": 2
+        },
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "Nemotron": {
+      "mentions": 10,
+      "positive": 8,
+      "negative": 0,
+      "neutral": 2,
+      "first_seen": "2026-04-18",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-05": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-10": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-11": {
+          "mentions": 5,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 1
         },
         "2026-12": {
           "mentions": 1,
@@ -2474,40 +2520,6 @@
         "2026-10": {
           "mentions": 1,
           "positive": 0,
-          "negative": 0,
-          "neutral": 1
-        }
-      }
-    },
-    "Nemotron": {
-      "mentions": 9,
-      "positive": 8,
-      "negative": 0,
-      "neutral": 1,
-      "first_seen": "2026-04-18",
-      "last_seen": "2026-11-27",
-      "by_month": {
-        "2026-04": {
-          "mentions": 2,
-          "positive": 2,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-05": {
-          "mentions": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-10": {
-          "mentions": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-11": {
-          "mentions": 5,
-          "positive": 4,
           "negative": 0,
           "neutral": 1
         }
@@ -2947,6 +2959,46 @@
         }
       }
     },
+    "Andreessen Horowitz": {
+      "mentions": 7,
+      "positive": 1,
+      "negative": 1,
+      "neutral": 5,
+      "first_seen": "2026-04-14",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0
+        },
+        "2026-05": {
+          "mentions": 2,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 2
+        },
+        "2026-10": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-11": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        },
+        "2026-12": {
+          "mentions": 2,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 2
+        }
+      }
+    },
     "Moonshot AI": {
       "mentions": 7,
       "positive": 3,
@@ -3289,46 +3341,6 @@
         }
       }
     },
-    "Andreessen Horowitz": {
-      "mentions": 6,
-      "positive": 1,
-      "negative": 1,
-      "neutral": 4,
-      "first_seen": "2026-04-14",
-      "last_seen": "2026-12-10",
-      "by_month": {
-        "2026-04": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0
-        },
-        "2026-05": {
-          "mentions": 2,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 2
-        },
-        "2026-10": {
-          "mentions": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-11": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1
-        },
-        "2026-12": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1
-        }
-      }
-    },
     "Gemma": {
       "mentions": 6,
       "positive": 4,
@@ -3428,6 +3440,34 @@
           "positive": 1,
           "negative": 0,
           "neutral": 0
+        }
+      }
+    },
+    "Минюст США": {
+      "mentions": 6,
+      "positive": 1,
+      "negative": 2,
+      "neutral": 3,
+      "first_seen": "2026-04-25",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-04": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-11": {
+          "mentions": 2,
+          "positive": 0,
+          "negative": 2,
+          "neutral": 0
+        },
+        "2026-12": {
+          "mentions": 3,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 3
         }
       }
     },
@@ -4185,34 +4225,6 @@
         }
       }
     },
-    "Минюст США": {
-      "mentions": 5,
-      "positive": 1,
-      "negative": 2,
-      "neutral": 2,
-      "first_seen": "2026-04-25",
-      "last_seen": "2026-12-09",
-      "by_month": {
-        "2026-04": {
-          "mentions": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-11": {
-          "mentions": 2,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 0
-        },
-        "2026-12": {
-          "mentions": 2,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 2
-        }
-      }
-    },
     "DoorDash": {
       "mentions": 5,
       "positive": 3,
@@ -4237,6 +4249,34 @@
           "mentions": 3,
           "positive": 2,
           "negative": 1,
+          "neutral": 0
+        }
+      }
+    },
+    "Nous Research": {
+      "mentions": 5,
+      "positive": 5,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-05-17",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-05": {
+          "mentions": 3,
+          "positive": 3,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-11": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        },
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
           "neutral": 0
         }
       }
@@ -5127,28 +5167,6 @@
         }
       }
     },
-    "Nous Research": {
-      "mentions": 4,
-      "positive": 4,
-      "negative": 0,
-      "neutral": 0,
-      "first_seen": "2026-05-17",
-      "last_seen": "2026-11-21",
-      "by_month": {
-        "2026-05": {
-          "mentions": 3,
-          "positive": 3,
-          "negative": 0,
-          "neutral": 0
-        },
-        "2026-11": {
-          "mentions": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0
-        }
-      }
-    },
     "Ватикан": {
       "mentions": 4,
       "positive": 0,
@@ -5224,6 +5242,28 @@
           "positive": 0,
           "negative": 1,
           "neutral": 0
+        }
+      }
+    },
+    "FTC": {
+      "mentions": 4,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 4,
+      "first_seen": "2026-05-20",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-05": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        },
+        "2026-12": {
+          "mentions": 3,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 3
         }
       }
     },
@@ -6861,28 +6901,6 @@
         }
       }
     },
-    "FTC": {
-      "mentions": 3,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 3,
-      "first_seen": "2026-05-20",
-      "last_seen": "2026-12-18",
-      "by_month": {
-        "2026-05": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1
-        },
-        "2026-12": {
-          "mentions": 2,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 2
-        }
-      }
-    },
     "TechCrunch": {
       "mentions": 3,
       "positive": 0,
@@ -6995,6 +7013,28 @@
           "mentions": 1,
           "positive": 1,
           "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "Flock": {
+      "mentions": 3,
+      "positive": 0,
+      "negative": 3,
+      "neutral": 0,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-10": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0
+        },
+        "2026-12": {
+          "mentions": 2,
+          "positive": 0,
+          "negative": 2,
           "neutral": 0
         }
       }
@@ -9075,28 +9115,6 @@
         }
       }
     },
-    "Flock": {
-      "mentions": 2,
-      "positive": 0,
-      "negative": 2,
-      "neutral": 0,
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-04",
-      "by_month": {
-        "2026-10": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0
-        },
-        "2026-12": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0
-        }
-      }
-    },
     "vLLM": {
       "mentions": 2,
       "positive": 1,
@@ -9906,6 +9924,28 @@
       "neutral": 2,
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-11",
+      "by_month": {
+        "2026-11": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        },
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "OpenCode": {
+      "mentions": 2,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 2,
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-11": {
           "mentions": 1,
@@ -24121,22 +24161,6 @@
         }
       }
     },
-    "OpenCode": {
-      "mentions": 1,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 1,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "by_month": {
-        "2026-11": {
-          "mentions": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1
-        }
-      }
-    },
     "RatHat": {
       "mentions": 1,
       "positive": 0,
@@ -27920,6 +27944,262 @@
       "neutral": 1,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "Gemini Helium": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "GPT-Live-1.2": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "GLM 5.4": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "Scale Labs": {
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "Hermes Mobile": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "hh.ru": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "Martin Casado": {
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "Южная Каролина": {
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "EFF": {
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "Xmax AI": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "X2.2": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "Muse Video 2": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "MUSE": {
+      "mentions": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0
+        }
+      }
+    },
+    "Италия": {
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      }
+    },
+    "Qanda": {
+      "mentions": 1,
+      "positive": 0,
+      "negative": 1,
+      "neutral": 0,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "by_month": {
+        "2026-12": {
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0
+        }
+      }
+    },
+    "Дмитрий Медведев": {
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "by_month": {
         "2026-12": {
           "mentions": 1,
