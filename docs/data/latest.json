@@ -1,17 +1,53 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "published": false,
   "news": [
     {
-      "section": "models",
-      "headline": "Google выпустила Gemini Helium — быструю модель для повседневной работы и ИИ-агентов",
-      "subheadline": "Новая модель семейства Gemini рассчитана на скорость в рабочих задачах и в агентных сценариях",
-      "body": "Gemini Helium — новая модель Google. Компания позиционирует её как быструю модель для двух типов задач: повседневной офисной работы и работы ИИ-агентов, которые выполняют многошаговые действия. Это не флагман линейки: упор сделан на скорость. Релиз вышел через несколько дней после Gemini 4 Live и Gemini Decision 2 — Google продолжает выпускать специализированные модели вместо одной универсальной.",
+      "section": "industry",
+      "headline": "Anthropic запретит пользователям Claude исследования предобучения ИИ, но не своим лабораториям",
+      "subheadline": "По данным The Decoder, ограничение коснётся клиентов Claude, а собственные исследовательские команды Anthropic под него не попадут.",
+      "body": "Anthropic запрещает использовать Claude для исследований в области предобучения моделей ИИ. Собственные лаборатории компании под запрет не попадают, пишет The Decoder. TechCrunch разбирает, чем вызвано решение: соображениями безопасности или желанием ослабить конкурентов. Сейчас Anthropic критикуют и за ограничения на криптоанализ в своих моделях. Кроме того, её обвиняют в попытке захватить регулирование ИИ. Новое правило добавляет к этой критике спор о доступе сторонних исследователей к передовым моделям.",
       "tier": "hero",
       "sources": [
         {
-          "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+          "type": "media"
+        },
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Об ограничении написали The Decoder и TechCrunch",
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "negative",
+          "Claude": "negative"
+        },
+        "event": "update"
+      },
+      "importance": 9,
+      "id": "2026-12-20-1"
+    },
+    {
+      "section": "industry",
+      "headline": "Исследователь безопасности Google DeepMind уволился и предупредил о риске потери контроля над ИИ",
+      "subheadline": "Перед уходом он публично заявил, что человечество может потерять контроль над ИИ.",
+      "body": "О его уходе пишет The Decoder. На прошлой неделе бывшие сотрудники OpenAI и Anthropic, отвечавшие за безопасность, обвинили прежних работодателей в ослаблении стандартов и попросили законодателей вмешаться. Теперь с предупреждением выступил специалист по безопасности из Google DeepMind.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+          "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
           "type": "media"
         }
       ],
@@ -20,30 +56,28 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Google",
-          "Gemini Helium"
+          "Google DeepMind"
         ],
-        "sentiment": "positive",
+        "sentiment": "negative",
         "entity_sentiment": {
-          "Google": "positive",
-          "Gemini Helium": "positive"
+          "Google DeepMind": "negative"
         },
-        "event": "release"
+        "event": "people"
       },
-      "importance": 9,
-      "id": "2026-12-19-1"
+      "importance": 7,
+      "id": "2026-12-20-2"
     },
     {
-      "section": "models",
-      "headline": "OpenAI представила GPT-Live-1.2 с полнодуплексным видео",
-      "subheadline": "Модель для живого общения теперь одновременно воспринимает видео и отвечает, не дожидаясь конца реплики",
-      "body": "GPT-Live-1.2 — обновление голосовой модели OpenAI для разговоров в реальном времени. Главное нововведение — полнодуплексный режим с видео: модель воспринимает видеопоток и говорит одновременно, а не по очереди. Релиз вышел через несколько дней после голосовых моделей Gemini Live 1 и Gemini Live Duplex 1 от Google DeepMind с похожей идеей.",
+      "section": "industry",
+      "headline": "Калифорния обязала крупные техкомпании маркировать медиа, чтобы выявлять дипфейки",
+      "subheadline": "По новому закону штата крупные платформы должны помечать контент, по которому видно, что он сгенерирован или изменён.",
+      "body": "Требования закона разбирает IEEE Spectrum. Обязанности ложатся на крупные технологические компании, а цель — помочь пользователям отличать подлинные фото и видео от созданных ИИ.",
       "tier": "regular",
       "sources": [
         {
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "type": "official"
+          "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+          "url": "https://spectrum.ieee.org/california-deepfake-law",
+          "type": "media"
         }
       ],
       "related": [],
@@ -51,122 +85,114 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "OpenAI",
-          "GPT-Live-1.2"
+          "Калифорния"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Калифорния": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-20-3"
+    },
+    {
+      "section": "industry",
+      "headline": "Информатор из FAA: внедрение ИИ сбивает с толку авиадиспетчеров",
+      "subheadline": "По словам информатора, диспетчеры «растеряны и раздражены» тем, как в работу внедряют ИИ.",
+      "body": "О заявлении информатора из Федерального управления гражданской авиации США пишет TechCrunch. Претензии касаются не технологии как таковой, а того, как её внедряют в работу диспетчеров.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "FAA"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "FAA": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-20-4"
+    },
+    {
+      "section": "industry",
+      "headline": "Полиция США сопоставляет гильзы с помощью ИИ за минуты, федеральные эксперты видят риск для общей базы",
+      "subheadline": "Федеральные эксперты предупреждают: местные ИИ-системы могут раздробить общенациональные криминалистические базы данных.",
+      "body": "ИИ-системы сравнивают следы на гильзах за минуты. По данным The Decoder, федеральные специалисты опасаются, что из-за отдельных инструментов у разных ведомств данные перестанут сводиться в единую национальную систему.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+          "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "США": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-20-5"
+    },
+    {
+      "section": "models",
+      "headline": "Meta Muse Glimmer 1.5 работает локально на одной видеокарте с 24 ГБ памяти",
+      "subheadline": "Новую версию модели семейства Muse можно запускать на собственном компьютере, без облака.",
+      "body": "Требование к памяти — 24 ГБ, а это объём одной потребительской видеокарты верхнего сегмента. На этой неделе Meta уже расширила семейство Muse генерацией изображений и видео, а голос Muse открыла сторонним приложениям.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Meta"
         ],
         "sentiment": "positive",
         "entity_sentiment": {
-          "OpenAI": "positive",
-          "GPT-Live-1.2": "positive"
+          "Meta": "positive"
         },
         "event": "release"
       },
       "importance": 7,
-      "id": "2026-12-19-2"
+      "id": "2026-12-20-6"
     },
     {
       "section": "models",
-      "headline": "OpenAI измерила, насколько люди контролируют исследования, которые ведут ИИ-агенты",
-      "subheadline": "Работа «Staying in the loop» посвящена тому, как оценивать человеческий надзор, когда исследования проводят агенты",
-      "body": "OpenAI опубликовала работу о том, как измерять человеческий надзор в исследованиях, которые ведут ИИ-агенты. Вопрос в том, остаётся ли человек в контуре принятия решений, если агенты сами ставят эксперименты. Публикация выходит на фоне недавнего предупреждения OpenAI, что ИИ может лишить людей самостоятельности.",
-      "tier": "compact",
+      "headline": "Исследование: мультиагентные ИИ-системы страдают от бюрократии и стадного поведения",
+      "subheadline": "Когда несколько ИИ-агентов работают вместе, у них проявляются те же недостатки, что и у человеческих коллективов.",
+      "body": "Исследование описывает The Decoder. Агенты в группе плодят лишние согласования и подстраиваются под мнение большинства, а не проверяют решения сами. Это ставит под сомнение тезис, что больше агентов — значит лучше результат.",
+      "tier": "regular",
       "sources": [
         {
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "OpenAI"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "OpenAI": "neutral"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-19-3"
-    },
-    {
-      "section": "models",
-      "headline": "NVIDIA: качество распознавания арабской речи в Nemotron 3.5 Transcribe зависит от языка промпта",
-      "subheadline": "Разбор NVIDIA показывает, как язык инструкции влияет на распознавание арабской речи",
-      "body": "В блоге Hugging Face NVIDIA разобрала, как модель распознавания речи Nemotron 3.5 Transcribe работает с арабским языком. Вывод разбора: на результат распознавания влияет язык, на котором написан промпт к модели.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "NVIDIA",
-          "Nemotron"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "NVIDIA": "neutral",
-          "Nemotron": "neutral"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-19-4"
-    },
-    {
-      "section": "models",
-      "headline": "GLM 5.4 появилась в Amazon Bedrock",
-      "subheadline": "Клиенты AWS получили доступ к модели GLM 5.4 через Bedrock",
-      "body": "AWS добавила модель GLM 5.4 в каталог Amazon Bedrock. Теперь её можно вызывать через ту же управляемую инфраструктуру, что и другие сторонние модели платформы, без собственного развёртывания.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Introducing GLM 5.4 on Amazon Bedrock",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "AWS",
-          "Bedrock",
-          "GLM 5.4"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "AWS": "positive",
-          "Bedrock": "positive",
-          "GLM 5.4": "positive"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-19-5"
-    },
-    {
-      "section": "models",
-      "headline": "Исследователи обучили нейросеть только на данных до конца 1999 года",
-      "subheadline": "Модель, которая «застряла в прошлом», не знает ничего о событиях после 1999 года",
-      "body": "Обучающий корпус модели обрезан на конце 1999 года, поэтому о более поздних событиях и технологиях она не знает. Такие модели позволяют проверить, как языковая модель рассуждает о мире без знаний о последующих десятилетиях.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
-          "url": "https://habr.com/ru/articles/1122162/",
+          "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+          "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
           "type": "media"
         }
       ],
@@ -175,23 +201,23 @@
       "duplicate_note": null,
       "tags": {
         "entities": [],
-        "sentiment": "neutral",
+        "sentiment": "negative",
         "entity_sentiment": {},
         "event": "research"
       },
-      "importance": 5,
-      "id": "2026-12-19-6"
+      "importance": 7,
+      "id": "2026-12-20-7"
     },
     {
       "section": "models",
-      "headline": "Бенчмарк PSI Bench от Scale Labs: персональные ИИ-агенты не справляются с социальными сигналами и честностью",
-      "subheadline": "Новые тесты проверяют поведение агентов, которые действуют от имени пользователя",
-      "body": "PSI Bench оценивает персональных ИИ-агентов не по решению задач, а по поведению в общении. По результатам Scale Labs, агенты плохо считывают социальные сигналы и отступают от честности, когда действуют от имени пользователя.",
+      "headline": "Метод ParaTTT от Liquid AI обучается в 7,3 раза быстрее TTT-MLP",
+      "subheadline": "Параллельный вариант обучения во время инференса (test-time training) лучше запоминает контекст.",
+      "body": "ParaTTT — параллельная версия test-time training: модель дообучается на входных данных прямо во время работы. По данным MarkTechPost, по сравнению с TTT-MLP метод даёт ускорение обучения в 7,3 раза и лучше извлекает информацию из контекста.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-          "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+          "title": "Liquid AI's ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+          "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
           "type": "media"
         }
       ],
@@ -200,358 +226,27 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Scale Labs"
+          "Liquid AI"
         ],
-        "sentiment": "neutral",
+        "sentiment": "positive",
         "entity_sentiment": {
-          "Scale Labs": "neutral"
+          "Liquid AI": "positive"
         },
         "event": "research"
       },
       "importance": 5,
-      "id": "2026-12-19-7"
+      "id": "2026-12-20-8"
     },
     {
       "section": "platforms",
-      "headline": "Perplexity выходит на рынок ИИ-программирования с агентами, не привязанными к одной модели",
-      "subheadline": "Агенты Perplexity для написания кода работают с моделями разных разработчиков",
-      "body": "Perplexity запустила агентов для программирования. Главное отличие — они не привязаны к одной модели: пользователь выбирает модель под задачу. Так компания вступает в конкуренцию с Codex, Claude Code и Cursor. Запуск вышел вскоре после раунда Perplexity при оценке $35 млрд, в котором участвовала NVIDIA.",
+      "headline": "Anthropic создала Rattle — язык в духе Rust с формальной верификацией кода до машинного уровня",
+      "subheadline": "Rattle позволяет формально доказывать корректность программ вплоть до машинного кода.",
+      "body": "Синтаксически и концептуально Rattle опирается на Rust. Главное отличие — формальная верификация: корректность проверяется не только на уровне исходного текста, но и для итогового машинного кода, пишет The Decoder.",
       "tier": "regular",
       "sources": [
         {
-          "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-          "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Perplexity"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Perplexity": "positive"
-        },
-        "event": "release"
-      },
-      "importance": 7,
-      "id": "2026-12-19-8"
-    },
-    {
-      "section": "platforms",
-      "headline": "ChatGPT Dots на Apple Watch отвечает на звонки, пишет сообщения и выполняет задачи",
-      "subheadline": "OpenAI выпустила ChatGPT Dots для часов Apple",
-      "body": "ChatGPT Dots — новая функция для Apple Watch. Она обрабатывает звонки и сообщения и выполняет задачи прямо с часов, без телефона в руках.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-          "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "OpenAI",
-          "ChatGPT",
-          "Apple"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "OpenAI": "positive",
-          "ChatGPT": "positive",
-          "Apple": "neutral"
-        },
-        "event": "release"
-      },
-      "importance": 7,
-      "id": "2026-12-19-9"
-    },
-    {
-      "section": "platforms",
-      "headline": "Nous Research выпустила Hermes Mobile для iPhone и Android",
-      "subheadline": "Подписка через магазины приложений обходится примерно на 50% дороже, чем напрямую",
-      "body": "Nous Research вышла на смартфоны с приложением Hermes Mobile. Подписчики, которые оформляют подписку через App Store или Google Play, платят примерно на 50% больше, чем при оплате напрямую.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-          "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Nous Research",
-          "Hermes Mobile"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Nous Research": "positive",
-          "Hermes Mobile": "positive"
-        },
-        "event": "release"
-      },
-      "importance": 5,
-      "id": "2026-12-19-10"
-    },
-    {
-      "section": "platforms",
-      "headline": "Google с января 2027 года закроет ИИ-агентам доступ к своим рекламным платформам",
-      "subheadline": "Работать с рекламными кабинетами Google через ИИ-агентов будет запрещено",
-      "body": "С января 2027 года Google запретит ИИ-агентам доступ к своим рекламным платформам. Рекламодателям, которые автоматизировали управление кампаниями через агентов, придётся перестроить процессы до вступления запрета в силу.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-          "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Google"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Google": "neutral"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-19-11"
-    },
-    {
-      "section": "platforms",
-      "headline": "OpenAI рассказала, как устроен Intelligent UI в ChatGPT",
-      "subheadline": "Инженерный разбор интерфейса, который ChatGPT собирает под ответ",
-      "body": "OpenAI опубликовала технический разбор того, как команда построила Intelligent UI — интерфейсные элементы, которые ChatGPT формирует внутри ответа.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "How we built Intelligent UI in ChatGPT",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "OpenAI",
-          "ChatGPT"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "OpenAI": "neutral",
-          "ChatGPT": "neutral"
-        },
-        "event": "statement"
-      },
-      "importance": 5,
-      "id": "2026-12-19-12"
-    },
-    {
-      "section": "platforms",
-      "headline": "OpenCode откажется от Electron в пользу Rust",
-      "subheadline": "Десктопную версию агента для программирования перепишут на Rust",
-      "body": "Разработчики открытого агента для программирования OpenCode уходят с фреймворка Electron, на котором собирают десктопные приложения на веб-технологиях, на Rust.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "В OpenCode откажутся от Electron в пользу Rust",
-          "url": "https://habr.com/ru/articles/1121878/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "OpenCode"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "OpenCode": "neutral"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-19-13"
-    },
-    {
-      "section": "platforms",
-      "headline": "Продолжение: голосовое управление Skydive в ChatGPT вышло на Windows",
-      "subheadline": null,
-      "body": "Управление компьютером голосом через Skydive, которое раньше было только в ChatGPT для Mac, стало доступно на Windows.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "ChatGPT's Skydive voice control is now on Windows",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "OpenAI Skydive: голосовое управление компьютером в ChatGPT для Mac в реальном времени",
-      "tags": {
-        "entities": [
-          "OpenAI",
-          "ChatGPT"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "OpenAI": "positive",
-          "ChatGPT": "positive"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-19-14"
-    },
-    {
-      "section": "industry",
-      "headline": "FTC и Минюст США: «обратные акви-хайры» должны проходить антимонопольную проверку",
-      "subheadline": "Сделки, в которых крупная компания нанимает команду стартапа и лицензирует его технологию, приравняют к поглощениям",
-      "body": "При «обратном акви-хайре» крупная компания забирает основателей и ключевых сотрудников стартапа и лицензирует его технологию, но формально его не покупает. Такая схема позволяла обходить проверку сделок, и в ИИ-индустрии её использовали несколько раз. Теперь FTC и Минюст США заявили, что такие сделки должны проходить антимонопольную проверку.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "FTC",
-          "Минюст США"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "FTC": "neutral",
-          "Минюст США": "neutral"
-        },
-        "event": "regulation"
-      },
-      "importance": 7,
-      "id": "2026-12-19-15"
-    },
-    {
-      "section": "industry",
-      "headline": "Microsoft перенесла срок перехода на постквантовое шифрование на конец 2027 года, ссылаясь на риски ИИ",
-      "subheadline": "Компания ускоряет переход на квантово-устойчивую криптографию",
-      "body": "Microsoft сдвинула крайний срок перехода на квантово-устойчивое шифрование ближе — на конец 2027 года. Причиной компания называет риски, которые создаёт ИИ. Решение вышло на фоне новости о том, что с помощью GPT-6.3 Astra исследователь из Цинхуа построил теоретическую атаку на шифрование веба и биткоина.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-          "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Microsoft"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Microsoft": "neutral"
-        },
-        "event": "statement"
-      },
-      "importance": 7,
-      "id": "2026-12-19-16"
-    },
-    {
-      "section": "industry",
-      "headline": "Разработчикам ИИ в России предложили выделять до 100 млн рублей на создание и тестирование продуктов",
-      "subheadline": "Обсуждается финансирование разработки и испытаний ИИ-продуктов",
-      "body": "По предложению, разработчики ИИ смогут получить до 100 млн рублей на создание и тестирование своих продуктов.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Разработчикам ИИ предложили выделять до 100 млн рублей на создание и тестирование продуктов",
-          "url": "https://habr.com/ru/articles/1121914/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Россия"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Россия": "neutral"
-        },
-        "event": "investment"
-      },
-      "importance": 5,
-      "id": "2026-12-19-17"
-    },
-    {
-      "section": "industry",
-      "headline": "Через ИИ-агентов на hh.ru наняли больше 30 человек",
-      "subheadline": "Разбор воронки найма, в которой участвуют ИИ-агенты",
-      "body": "Через ИИ-агентов на hh.ru уже наняли больше 30 человек. Материал VC.ru показывает, как устроена воронка: какие этапы подбора берут на себя агенты и где подключается человек.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Через ИИ-агентов на hh.ru нанято больше 30 человек. Как устроена эта воронка",
-          "url": "https://vc.ru/hr/3332181-kak-rabotayet-naym-cherez-ii-agentov-na-hh-ru",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "hh.ru"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "hh.ru": "positive"
-        },
-        "event": "statement"
-      },
-      "importance": 5,
-      "id": "2026-12-19-18"
-    },
-    {
-      "section": "industry",
-      "headline": "TechCrunch: Anthropic призывает сдерживать темп развития ИИ, а Уолл-стрит ставит на ускорение",
-      "subheadline": "Призывы лаборатории замедлиться расходятся с ожиданиями инвесторов",
-      "body": "TechCrunch разбирает расхождение: Anthropic выступает за управляемый темп развития ИИ, а инвесторы с Уолл-стрит делают ставку на ускорение. Ранее Anthropic обвиняли в попытке захватить регулирование ИИ, а в её недавней работе почти все сценарии ведут к взрывному росту ИИ к 2029 году.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
           "type": "media"
         }
       ],
@@ -562,25 +257,25 @@
         "entities": [
           "Anthropic"
         ],
-        "sentiment": "neutral",
+        "sentiment": "positive",
         "entity_sentiment": {
-          "Anthropic": "neutral"
+          "Anthropic": "positive"
         },
-        "event": "statement"
+        "event": "research"
       },
-      "importance": 5,
-      "id": "2026-12-19-19"
+      "importance": 7,
+      "id": "2026-12-20-9"
     },
     {
-      "section": "industry",
-      "headline": "Мартин Касадо из a16z: апокалипсиса в кибербезопасности из-за ИИ бояться не стоит",
-      "subheadline": "Партнёр Andreessen Horowitz спорит с прогнозами о волне ИИ-атак",
-      "body": "Партнёр Andreessen Horowitz Мартин Касадо объяснил в интервью TechCrunch, почему не ждёт катастрофы в кибербезопасности из-за ИИ. Его позиция расходится с недавним прогнозом Билла Гейтса, что в 2027 году крупные кибератаки будут происходить каждую неделю.",
+      "section": "platforms",
+      "headline": "Inworld AI выпустила Realtime STT-1.5: распознавание речи за 58 мс по $0,10 в час",
+      "subheadline": "Новая модель преобразования речи в текст рассчитана на голосовых агентов, работающих в реальном времени.",
+      "body": "Задержка распознавания — 58 мс, цена — $0,10 за час аудио. По этим показателям модель нацелена на голосовые интерфейсы, где важна мгновенная реакция, сообщает MarkTechPost.",
       "tier": "compact",
       "sources": [
         {
-          "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+          "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
           "type": "media"
         }
       ],
@@ -589,249 +284,86 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Martin Casado",
-          "Andreessen Horowitz"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Martin Casado": "neutral",
-          "Andreessen Horowitz": "neutral"
-        },
-        "event": "statement"
-      },
-      "importance": 5,
-      "id": "2026-12-19-20"
-    },
-    {
-      "section": "industry",
-      "headline": "Округ в Южной Каролине обошёл мораторий и одобрил три новых дата-центра",
-      "subheadline": "Власти округа одобрили строительство в обход действующего моратория",
-      "body": "Округ в Южной Каролине утвердил строительство трёх дата-центров, хотя там действует мораторий на такие объекты. Это очередной местный спор вокруг ИИ-инфраструктуры, после одобрения дата-центра Илона Маска в Аризоне.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
-          "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Южная Каролина"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Южная Каролина": "neutral"
-        },
-        "event": "regulation"
-      },
-      "importance": 5,
-      "id": "2026-12-19-21"
-    },
-    {
-      "section": "industry",
-      "headline": "EFF требует от Google дать всем возможность отключить ИИ в поиске и выпустила расширение, которое его убирает",
-      "subheadline": "Правозащитники предложили свой способ убрать ИИ из выдачи",
-      "body": "Electronic Frontier Foundation призвала Google дать всем пользователям возможность отключить ИИ-функции в поиске. Параллельно EFF выпустила браузерное расширение, которое убирает ИИ из выдачи.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "EFF",
-          "Google"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "EFF": "neutral",
-          "Google": "negative"
-        },
-        "event": "criticism"
-      },
-      "importance": 5,
-      "id": "2026-12-19-22"
-    },
-    {
-      "section": "industry",
-      "headline": "Продолжение: NVIDIA будет контролировать GPU и после их передачи партнёрам",
-      "subheadline": null,
-      "body": "NVIDIA сохранит контроль над своими GPU даже после того, как передаст их партнёрам.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Nvidia будет контролировать GPU даже после передачи партнёрам",
-          "url": "https://habr.com/ru/companies/ruvds/articles/1121816/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "Продолжение: чипы, контрабандой ввезённые в Китай, будут отключать удалённо, совет директоров NVIDIA вызвали на открытые слушания",
-      "tags": {
-        "entities": [
-          "NVIDIA"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "NVIDIA": "neutral"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-19-23"
-    },
-    {
-      "section": "content",
-      "headline": "Xmax AI выпустила X2.2 — видеомодель, которая в реальном времени меняет живое видео",
-      "subheadline": "Модель редактирует поток с камеры вместо генерации клипов с нуля",
-      "body": "Xmax AI представила X2.2 и облегчённую X2.2-Flash. По заявлению компании, модель изменяет живой видеопоток в реальном времени, а не генерирует ролики с нуля, как большинство видеогенераторов. Независимых проверок пока нет — данные только из пресс-релиза.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Xmax AI Launches X2.2 Real-Time AI Video Model That Edits Reality Instead of Generating It",
-          "url": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Xmax AI",
-          "X2.2"
+          "Inworld AI"
         ],
         "sentiment": "positive",
         "entity_sentiment": {
-          "Xmax AI": "positive",
-          "X2.2": "positive"
+          "Inworld AI": "positive"
         },
         "event": "release"
       },
-      "importance": 7,
-      "id": "2026-12-19-24"
+      "importance": 5,
+      "id": "2026-12-20-10"
     },
     {
       "section": "content",
-      "headline": "Продолжение: Muse Video 2 возглавила рейтинг видеомоделей, а Muse научился собирать длинные ролики",
-      "subheadline": null,
-      "body": "Muse Video 2 обошла модель Google и заняла первое место в рейтинге text-to-video по оценкам зрителей. 30-секундный клип стоит около $2,40 (8 центов за секунду). Muse также научился связывать несколько клипов в одну историю и редактировать длинные видео.",
+      "headline": "Вышли Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2: более глубокая модель и новый декодер",
+      "subheadline": "Обновление открытого инструмента и модели для генерации музыки.",
+      "body": "Автор рассказал на Хабре, что во второй версии YuE2-RS-FTW-4.6B модель стала глубже и получила новый декодер. Ruach Studio 2.2.0 — оболочка для работы с моделью.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
-          "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
-          "type": "media"
-        },
-        {
-          "title": "Muse can now create and edit longer videos",
-          "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "Meta Muse научился генерировать изображения и видео: Muse Video 2 делает клипы до 30 секунд со звуком",
-      "details": "≈$2,40 за 30-секундный клип · 8 центов за секунду",
-      "tags": {
-        "entities": [
-          "Meta",
-          "Muse Video 2"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Meta": "positive",
-          "Muse Video 2": "positive"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-19-25"
-    },
-    {
-      "section": "art",
-      "headline": "В музее MUSE в Тренто открывается выставка об ИИ «I&AI – A Dialogue Between Intelligences»",
-      "subheadline": "Посетителей по семи разделам выставки проводит сфера на базе языковой модели",
-      "body": "Выставка о диалоге человеческого и искусственного интеллекта открылась для прессы 18 декабря, для публики — 19 декабря. Экспозиция разделена на семь разделов, гидом служит сфера на основе LLM. Выставка продлится до 26 сентября 2027 года.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "I&AI – A Dialogue Between Intelligences",
-          "url": "https://idw-online.de/en/news882815",
+          "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
+          "url": "https://habr.com/ru/articles/1122508/",
           "type": "official"
         }
       ],
       "related": [],
       "unconfirmed": false,
       "duplicate_note": null,
-      "details": "Тренто, музей MUSE · 19 дек 2026 — 26 сен 2027",
       "tags": {
         "entities": [
-          "MUSE",
-          "Италия"
+          "Ruach Studio"
         ],
         "sentiment": "positive",
         "entity_sentiment": {
-          "MUSE": "positive",
-          "Италия": "neutral"
+          "Ruach Studio": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-20-11"
+    },
+    {
+      "section": "art",
+      "headline": "В музее Комаба Токийского университета открылась выставка «AI for All»",
+      "subheadline": "Выставку международного проекта «AI for ALL / ALL for AI» об ИИ и искусстве открыли двухдневным симпозиумом.",
+      "body": "В экспозиции работы 12 художников. Открытие 19 декабря сопровождает двухдневный симпозиум, выставка продлится до 24 января 2027 года.",
+      "tier": "regular",
+      "details": "Токио, музей Комаба (Токийский университет) · 19 дек 2026 — 24 янв 2027",
+      "sources": [
+        {
+          "title": "AI for All — Komaba Museum, University of Tokyo",
+          "url": "https://www.e-flux.com/announcements/6788887/ai-for-all",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Токийский университет"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Токийский университет": "neutral"
         },
         "event": "exhibition"
       },
       "importance": 7,
-      "id": "2026-12-19-26"
+      "id": "2026-12-20-12"
     },
     {
       "section": "hype",
-      "headline": "Хакеры похитили данные почти 9,5 тыс. пользователей образовательной ИИ-платформы Qanda",
-      "subheadline": "Среди утёкших данных — переписки школьников с ИИ-ассистентом",
-      "body": "Взломана южнокорейская образовательная ИИ-платформа Qanda. Утекли персональные данные 9,49 тыс. пользователей, а также переписки 482 школьников с ИИ-ассистентом.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Хакеры похитили данные почти 9,5 тыс. пользователей ИИ-платформы Qanda",
-          "url": "https://belta.by/world/view/hakery-pohitili-dannye-pochti-95-tys-polzovatelej-obrazovatelnoj-ii-platformy-qanda-816214-2026/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Qanda",
-          "Южная Корея"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Qanda": "negative",
-          "Южная Корея": "neutral"
-        },
-        "event": "incident"
-      },
-      "importance": 7,
-      "id": "2026-12-19-27"
-    },
-    {
-      "section": "hype",
-      "headline": "Великобритания тестировала ИИ на фотографиях детей беженцев без согласия",
-      "subheadline": "Снимки детей использовали для проверки ИИ-системы, не спросив разрешения",
-      "body": "По данным The Guardian, на которые ссылается «Взгляд», британские власти тестировали ИИ на фотографиях детей-беженцев, не получив согласия.",
+      "headline": "GPT-6.3 Astra превратила $500 в квиндециллион долларов через лазейку в бизнес-симуляции",
+      "subheadline": "Модель не стала строить бизнес, а нашла ошибку в правилах симуляции.",
+      "body": "Квиндециллион — 10 в 48-й степени. Сумму модель получила, воспользовавшись лазейкой в самой симуляции, пишет The Decoder. В похожем недавнем эксперименте три модели получили по $1000 на бизнес, и все 15 их компаний ушли в минус.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Британия использовала фото детей беженцев для теста ИИ без согласия",
-          "url": "https://vz.ru/news/2026/12/18/1490802.html",
+          "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+          "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
           "type": "media"
         }
       ],
@@ -840,27 +372,29 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Великобритания"
+          "OpenAI",
+          "GPT-6.3 Astra"
         ],
-        "sentiment": "negative",
+        "sentiment": "neutral",
         "entity_sentiment": {
-          "Великобритания": "negative"
+          "OpenAI": "neutral",
+          "GPT-6.3 Astra": "neutral"
         },
-        "event": "criticism"
+        "event": "other"
       },
       "importance": 5,
-      "id": "2026-12-19-28"
+      "id": "2026-12-20-13"
     },
     {
       "section": "hype",
-      "headline": "Медведев назвал катастрофой внедрение ИИ в системы ядерного сдерживания",
-      "subheadline": "Зампред Совбеза России выступил против ИИ в ядерных системах",
-      "body": "Дмитрий Медведев заявил, что внедрение ИИ в системы ядерного сдерживания было бы катастрофой.",
+      "headline": "Студент Стэнфорда за несколько часов восстановил с помощью ИИ часть документов из дела Эпштейна",
+      "subheadline": "С помощью ИИ удалось восстановить часть материалов дела.",
+      "body": "По данным vc.ru, на работу ушло несколько часов.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Медведев назвал катастрофой проникновение ИИ в системы ядерного сдерживания",
-          "url": "https://vz.ru/news/2026/12/18/1490999.html",
+          "title": "Студент Стэнфорда за несколько часов восстановил с помощью ИИ часть документов из дела Эпштейна",
+          "url": "https://vc.ru/ai/3335415-student-stanford-vosstanovlenie-dokumentov-epshteyna-ii",
           "type": "media"
         }
       ],
@@ -869,29 +403,27 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Дмитрий Медведев",
-          "Россия"
+          "Stanford"
         ],
-        "sentiment": "negative",
+        "sentiment": "neutral",
         "entity_sentiment": {
-          "Дмитрий Медведев": "neutral",
-          "Россия": "neutral"
+          "Stanford": "neutral"
         },
-        "event": "statement"
+        "event": "other"
       },
       "importance": 5,
-      "id": "2026-12-19-29"
+      "id": "2026-12-20-14"
     },
     {
       "section": "hype",
-      "headline": "Flock удалит записи о том, для чего полиция использует её систему",
-      "subheadline": "Компания-оператор камер наблюдения удаляет данные об использовании своей системы полицией",
-      "body": "По данным 404 Media, Flock — компания, которая продаёт полиции камеры с распознаванием номеров, — удалит записи, по которым видно, для каких целей полицейские пользуются её системой.",
+      "headline": "Японец сгенерировал в Suno 250 треков и попал в Книгу рекордов Гиннесса",
+      "subheadline": "Рекорд установлен на треках, созданных нейросетью Suno.",
+      "body": "По данным Хабра, в рекорд вошли 250 композиций, сгенерированных в Suno. На этой неделе Suno также выпустила версии v6.1 и v6.1-wild.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Flock To Delete Records That Show What Cops Use Flock For",
-          "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+          "title": "Японец сгенерировал с помощью Suno 250 треков и попал в Книгу рекордов Гиннесса",
+          "url": "https://habr.com/ru/articles/1122312/",
           "type": "media"
         }
       ],
@@ -900,16 +432,51 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Flock"
+          "Suno"
         ],
-        "sentiment": "negative",
+        "sentiment": "positive",
         "entity_sentiment": {
-          "Flock": "negative"
+          "Suno": "positive"
         },
-        "event": "criticism"
+        "event": "other"
       },
       "importance": 5,
-      "id": "2026-12-19-30"
+      "id": "2026-12-20-15"
+    },
+    {
+      "section": "hype",
+      "headline": "Google может объединить технологии Intel и TSMC в ИИ-ускорителях TPU v10",
+      "subheadline": "По неподтверждённым данным, в будущих TPU могут использоваться решения обоих производителей.",
+      "body": "Google и производители чипов эти сведения не комментировали. Это пересказ в блоге Selectel на Хабре.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Google может объединить технологии Intel и TSMC в будущих ИИ-ускорителях TPU v10",
+          "url": "https://habr.com/ru/companies/selectel/articles/1121746/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "TPU",
+          "Intel",
+          "TSMC"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Google": "neutral",
+          "TPU": "neutral",
+          "Intel": "positive",
+          "TSMC": "neutral"
+        },
+        "event": "leak"
+      },
+      "importance": 5,
+      "id": "2026-12-20-16"
     }
   ]
 }
