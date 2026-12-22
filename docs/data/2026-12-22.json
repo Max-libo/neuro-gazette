@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-22",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+      "subheadline": "Две новые модели появились в Claude Platform: Opus 5.6 для долгих агентных задач, Sonnet 5.6 для чётко поставленных задач по коду и корпоративных сценариев.",
+      "body": "Новые модели появились в релизных заметках Claude Platform за 21 декабря. Opus 5.6 рассчитан на долгие агентные задачи по программированию и работу со знаниями. Цена — $4 за миллион входных токенов и $20 за миллион выходных, для модели есть режим fast mode. Sonnet 5.6 предназначен для чётко поставленных задач по коду, агентов и корпоративных сценариев и стоит $2 и $10 за миллион входных и выходных токенов. The Decoder пишет, что у обеих моделей улучшены управление компьютером и пространственное мышление.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Claude Platform — Release notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "type": "official"
+        }
+      ],
+      "related": [
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+          "entities": [
+            "Anthropic",
+            "Claude Opus 5.6",
+            "Claude Sonnet 5.6"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Anthropic": "positive",
+          "Claude Opus 5.6": "positive",
+          "Claude Sonnet 5.6": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 9,
+      "id": "2026-12-22-1"
+    },
+    {
+      "section": "models",
+      "headline": "OpenAI: модель GPT-Ada помогла физикам продвинуться в задачах, которые не решались десятилетиями",
+      "subheadline": "OpenAI опубликовала примеры, как физики используют GPT-Ada в исследованиях.",
+      "body": "OpenAI описала в своём блоге, как исследователи-физики применили GPT-Ada к задачам, открытым уже несколько десятилетий. По данным The Decoder, модель решила исследовательскую задачу, над которой специалист безуспешно бился несколько лет.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "type": "official"
+        }
+      ],
+      "related": [
+        {
+          "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+          "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+          "entities": [
+            "OpenAI",
+            "GPT-Ada"
+          ],
+          "sentiment": "positive"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "GPT-Ada"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "GPT-Ada": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-22-2"
+    },
+    {
+      "section": "models",
+      "headline": "Liquid AI ускорила LFM3 на ноутбуках и телефонах до 4,5 раза с помощью драфтеров DFlash2",
+      "subheadline": "Генерацию ускоряют вспомогательные модели-драфтеры для спекулятивного декодирования.",
+      "body": "В блоге на Hugging Face Liquid AI рассказала о драфтерах DFlash2 для моделей LFM3. Компания пишет, что на ноутбуках и смартфонах они ускоряют работу LFM3 до 4,5 раза.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Liquid AI",
+          "LFM3"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Liquid AI": "positive",
+          "LFM3": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-22-3"
+    },
+    {
+      "section": "platforms",
+      "headline": "OpenAI ослабляет ограничения своих моделей для специалистов по кибербезопасности",
+      "subheadline": "Специалисты по безопасности получат модели OpenAI с менее строгими ограничениями.",
+      "body": "TechCrunch сообщает, что OpenAI смягчает ограничения моделей для профессионалов в кибербезопасности, которым при работе нужны ответы на запросы, обычно блокируемые фильтрами. Решение принято на фоне споров о том, кому ИИ даёт больше преимуществ — атакующим или защитникам.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-22-4"
+    },
+    {
+      "section": "platforms",
+      "headline": "Instinct стал первым ИИ-агентом с доступом к каталогу товаров Amazon",
+      "subheadline": "ИИ-агент Instinct получил доступ к товарам на Amazon.",
+      "body": "По данным The Verge, Instinct — первый ИИ-агент, которого Amazon пустила к своему каталогу товаров. Раньше Instinct был в новостях из-за блокировки в WhatsApp: британский CMA после неё обязал мессенджер пускать сторонних ИИ-агентов.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Instinct",
+          "Amazon"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Instinct": "positive",
+          "Amazon": "neutral"
+        },
+        "event": "partnership"
+      },
+      "importance": 7,
+      "id": "2026-12-22-5"
+    },
+    {
+      "section": "platforms",
+      "headline": "Proton запустила сервис перевода, ориентированный на приватность, — конкурента Google Translate",
+      "subheadline": "Создатель Proton Mail вышел на рынок машинного перевода.",
+      "body": "TechCrunch пишет, что новый сервис Proton позиционируется как альтернатива Google Translate с упором на защиту данных пользователей, как и остальные продукты компании.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Proton",
+          "Google Translate"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Proton": "positive",
+          "Google Translate": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-22-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "Earendil выпустила Pi Roam — открытую агентную операционную систему",
+      "subheadline": "Компания выложила Pi Roam с открытым исходным кодом.",
+      "body": "По данным TechCrunch, Pi Roam от Earendil — операционная система, построенная вокруг ИИ-агентов. Исходный код открыт.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Earendil",
+          "Pi Roam"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Earendil": "positive",
+          "Pi Roam": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-22-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "AWS представила EFAv5 — новое поколение сетевого адаптера на AWS Nitro",
+      "subheadline": "Пятая версия Elastic Fabric Adapter стала итогом почти десяти лет инженерной работы.",
+      "body": "В блоге AWS о машинном обучении компания пишет, что EFAv5 построен на платформе AWS Nitro и стал результатом почти десятилетней инженерной работы над сетевым стеком для распределённых вычислений, в том числе обучения ИИ-моделей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "AWS"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "AWS": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-22-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "ИИ-ревьюеры кода пропускают три уязвимости из четырёх в pull request",
+      "subheadline": "Проверка показала, что автоматическое ревью находит лишь около четверти уязвимостей.",
+      "body": "По данным материала на Хабре, ИИ-инструменты для ревью кода, которые проверяли на pull request с внесёнными уязвимостями, пропустили около 75% проблем.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "ИИ-ревьюеры пропускают три из четырёх уязвимостей в pull request",
+          "url": "https://habr.com/ru/companies/bothub/articles/1123076/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Хабр"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Хабр": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-22-9"
+    },
+    {
+      "section": "platforms",
+      "headline": "Продолжение: Skydive стал доступен большему числу пользователей ChatGPT",
+      "subheadline": null,
+      "body": "По данным ZDNet, ИИ-агентом Skydive теперь могут пользоваться подписчики ChatGPT Plus и Business Standard без доплаты, но с ограничениями.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+          "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "OpenAI Skydive: голосовое управление компьютером в ChatGPT для Mac в реальном времени",
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "ChatGPT",
+          "Skydive"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "ChatGPT": "positive",
+          "Skydive": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-22-10"
+    },
+    {
+      "section": "industry",
+      "headline": "Нью-Йорк обязал разработчиков ИИ раскрывать, на каких данных обучаются их модели",
+      "subheadline": "Штат ввёл требование раскрывать обучающие данные ИИ-моделей.",
+      "body": "По данным The Decoder, разработчики ИИ-моделей в штате Нью-Йорк должны будут раскрывать, на каких данных обучали модели. Ранее Калифорния обязала крупные техкомпании маркировать медиа, чтобы выявлять дипфейки.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "New York requires AI developers to disclose what data they train their models on",
+          "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Нью-Йорк"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Нью-Йорк": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-22-11"
+    },
+    {
+      "section": "industry",
+      "headline": "В России подготовили проекты постановлений о больших фундаментальных моделях: разработчиков обяжут раскрывать обучающие данные",
+      "subheadline": "Минцифры предлагает систему учёта данных для обучения нейросетей, отрасль возражает.",
+      "body": "На Хабре опубликован разбор проектов постановлений правительства о больших фундаментальных моделях ИИ. По данным «Коммерсанта», которые пересказывает www1.ru, проекты Минцифры обязывают разработчиков раскрывать, на каких данных обучаются нейросети. Как пишет RB.ru, предлагается создать систему учёта данных для обучения ИИ. Разработчики сомневаются, что это требование вообще можно выполнить.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта",
+          "url": "https://habr.com/ru/articles/1123310/",
+          "type": "media"
+        },
+        {
+          "title": "Разработчиков ИИ могут обязать раскрывать, на каких данных обучаются нейросети",
+          "url": "https://www1.ru/news/2026/12/21/razrabotcikov-ii-mogut-obiazat-raskryvat-na-kakix-dannyx-obucaiutsia-neiroseti.html",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Контроль за обучением нейросетей ужесточат: в России предложили создать систему учёта данных для ИИ",
+          "url": "https://rb.ru/news/kontrol-za-obucheniem-nejrosetej-uzhestochat-v-rossii-predlozhili-sozdat-sistemu-uchyota-dannyh-dlya-ii/",
+          "entities": [
+            "Минцифры"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Несколько публикаций об одних и тех же проектах постановлений Минцифры объединены.",
+      "tags": {
+        "entities": [
+          "Минцифры",
+          "Россия"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Минцифры": "neutral",
+          "Россия": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 7,
+      "id": "2026-12-22-12"
+    },
+    {
+      "section": "industry",
+      "headline": "«Сбер» предложил давать госсубсидии только тем, кто использует российские модели",
+      "subheadline": "Компания хочет связать господдержку с применением отечественных ИИ-моделей.",
+      "body": "Как сообщает Хабр, «Сбер» предложил ввести условие для получения государственных субсидий: использовать российские ИИ-модели. Ранее разработчикам ИИ в России предложили выделять до 100 млн рублей на создание и тестирование продуктов.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "«Сбер» предложил сделать использование российских моделей условием получения госсубсидий",
+          "url": "https://habr.com/ru/articles/1123152/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Сбер"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Сбер": "positive"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-22-13"
+    },
+    {
+      "section": "industry",
+      "headline": "DeepSeek собирается сделать свой сервис платным",
+      "subheadline": "Китайский разработчик ИИ планирует брать плату с пользователей.",
+      "body": "По данным «Взгляда», DeepSeek планирует ввести плату для пользователей своего сервиса. Сроки и тарифы в сообщении не приводятся.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Разработчик ИИ DeepSeek запланировал ввести плату для пользователей",
+          "url": "https://vz.ru/news/2026/12/21/1491949.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "DeepSeek"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "DeepSeek": "neutral"
+        },
+        "event": "update"
+      },
+      "importance": 5,
+      "id": "2026-12-22-14"
+    },
+    {
+      "section": "industry",
+      "headline": "IndiGo Ventures вложилась в разработчика корпоративных ИИ-агентов NuPlay AI",
+      "subheadline": "Венчурное подразделение авиакомпании IndiGo сделало стратегическую инвестицию в рамках раунда Series A.",
+      "body": "Инвестиция IndiGo Ventures увеличила раунд Series A компании NuPlay AI, которая разрабатывает агентный ИИ для бизнеса. Сумма не раскрывается.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay",
+          "url": "https://letsdatascience.com/news/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-7e1e4383",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "IndiGo Ventures",
+          "NuPlay AI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "IndiGo Ventures": "neutral",
+          "NuPlay AI": "positive"
+        },
+        "event": "investment"
+      },
+      "importance": 5,
+      "id": "2026-12-22-15"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: OpenAI предлагает ограничивать скорость развития ИИ по метрике perplexity",
+      "subheadline": null,
+      "body": "По данным TechCrunch, OpenAI считает, что perplexity поможет задать «ограничение скорости» для развития ИИ. Исследователи указывают на слепые зоны этого подхода.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "OpenAI предупредила, что ИИ может лишить людей самостоятельности, и предложила замедлить прогресс",
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-22-16"
+    },
+    {
+      "section": "hype",
+      "headline": "СМИ: OpenAI и Anthropic предлагают сделки на сотни миллионов долларов за эксклюзивный доступ к невыпущенным моделям",
+      "subheadline": "Компаниям предлагают платить девятизначные суммы за ранний и эксклюзивный доступ к будущим моделям.",
+      "body": "The Decoder со ссылкой на сообщения СМИ пишет, что OpenAI и Anthropic обсуждают сделки на девятизначные суммы, то есть от $100 млн. По ним клиенты получат эксклюзивный доступ к моделям, которые ещё не выпущены. Компании это официально не подтверждали.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+          "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral",
+          "Anthropic": "neutral"
+        },
+        "event": "leak"
+      },
+      "importance": 7,
+      "id": "2026-12-22-17"
+    },
+    {
+      "section": "hype",
+      "headline": "Google в удалённом посте признала, что ИИ-ответы ломают 25-летний «договор» поиска с вебом",
+      "subheadline": "Компания удалила публикацию, где признала, что ИИ-ответы нарушают давний обмен между поиском и сайтами.",
+      "body": "По данным The Decoder, в посте Google признала, что ИИ-ответы в поиске подрывают модель, которая работала 25 лет: сайты дают поисковику контент, а поисковик приводит им трафик. Позже пост удалили.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+          "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Google": "negative"
+        },
+        "event": "statement"
+      },
+      "importance": 7,
+      "id": "2026-12-22-18"
+    },
+    {
+      "section": "hype",
+      "headline": "Бен Аффлек защищает ИИ в фильме Netflix «Animals»: Netflix купила его ИИ-компанию за $587 млн",
+      "subheadline": "У фильма 29% на Rotten Tomatoes, а после сделки Netflix попросила вернуть в картину ИИ.",
+      "body": "По данным ComingSoon, Аффлек выступил в защиту ИИ в фильме «Animals», у которого 29% положительных рецензий на Rotten Tomatoes. Netflix купила его ИИ-компанию InterPositive за $587 млн и после закрытия сделки попросила вернуть ИИ в картину.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Ben Affleck Animals AI controversy, $587 million Netflix deal",
+          "url": "https://www.comingsoon.net/movies/news/2249732-ben-affleck-animals-ai-controversy-587-million-netflix-deal",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Ben Affleck",
+          "Netflix",
+          "InterPositive"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Ben Affleck": "negative",
+          "Netflix": "negative",
+          "InterPositive": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2026-12-22-19"
+    },
+    {
+      "section": "hype",
+      "headline": "На Android-смартфонах может появиться команда «Hey ChatGPT»",
+      "subheadline": "ChatGPT, возможно, будет запускаться голосом на телефонах Samsung Galaxy.",
+      "body": "ZDNet собрал, что известно о голосовой команде «Hey ChatGPT» для смартфонов Samsung Galaxy. Официально её не анонсировали, сроков нет.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Your Android phone could wake to 'Hey ChatGPT' soon – what we know",
+          "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+          "type": "rumor"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "ChatGPT",
+          "Samsung",
+          "Android"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "ChatGPT": "positive",
+          "Samsung": "neutral",
+          "Android": "neutral"
+        },
+        "event": "leak"
+      },
+      "importance": 5,
+      "id": "2026-12-22-20"
+    }
+  ]
+}
