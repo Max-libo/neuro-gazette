@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-27",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "Внутренняя модель Anthropic «Model 7» решает сложные задачи, не показывая хода рассуждений",
+      "subheadline": "По данным The Decoder, внутренняя модель Anthropic приходит к ответу без видимой цепочки рассуждений.",
+      "body": "The Decoder пишет о внутренней модели Anthropic под рабочим названием «Model 7». Она решает сложные задачи без явной пошаговой цепочки рассуждений, по которой обычно проверяют ход мысли модели. Это важно для безопасности: исследователи и сама Anthropic проверяют поведение моделей в том числе через видимые рассуждения. Если модель находит решение «про себя», такой контроль усложняется. О сроках выхода модели публично не сообщалось.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 9,
+      "id": "2026-12-27-1"
+    },
+    {
+      "section": "models",
+      "headline": "Mistral 5 Nano прибавила 11 пунктов в тесте агентов для программирования после обновления Vibe",
+      "subheadline": "После обновления агентной обвязки Vibe маленькая модель Mistral заметно лучше справляется с задачами программирования.",
+      "body": "Сама модель не менялась: прирост на 11 пунктов в тесте агентов для программирования дало обновление Vibe — среды, в которой Mistral запускает свои модели как агентов для работы с кодом. Это ещё один пример того, что результат агента в бенчмарках сильно зависит от обвязки, а не только от модели.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+          "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Mistral",
+          "Mistral 5 Nano",
+          "Mistral Vibe"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Mistral": "positive",
+          "Mistral 5 Nano": "positive",
+          "Mistral Vibe": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-27-2"
+    },
+    {
+      "section": "models",
+      "headline": "Из модели Qwen убрали 97% нейронов, а способность рассуждать сохранилась",
+      "subheadline": "Исследователи нашли в модели Alibaba компактное «ядро», которое отвечает за рассуждения.",
+      "body": "Исследователи удалили из модели Qwen 97% нейронов, и оставшаяся небольшая часть сети по-прежнему справлялась с задачами на рассуждение. Отсюда вывод: за рассуждения в модели отвечает сравнительно небольшая подсеть, а основная масса параметров нужна для других функций. Такие работы помогают понять устройство моделей и подсказывают, как их сжимать.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Qwen",
+          "Alibaba"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Qwen": "neutral",
+          "Alibaba": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-27-3"
+    },
+    {
+      "section": "models",
+      "headline": "Ant Group выпустила открытую модель Ling-3.3-flash под лицензией MIT",
+      "subheadline": "По оценке VC.ru, модель заняла второе место среди открытых, но при запуске есть подводные камни.",
+      "body": "VC.ru разбирает Ling-3.3-flash от Ant Group. Модель распространяется под лицензией MIT, то есть без ограничений на коммерческое использование, и занимает второе место среди открытых моделей. Автор отдельно описывает три проблемы, с которыми сталкиваются при её запуске.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Ling-3.3-flash от Ant Group: второе место среди открытых моделей, лицензия MIT и три ловушки при запуске",
+          "url": "https://vc.ru/ai/3355414-ling-3-3-flash-ot-ant-group-otkrytaya-model-s-lizentsiey-mit?from=rss",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Ant Group",
+          "Ling-3.3-flash"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Ant Group": "positive",
+          "Ling-3.3-flash": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-27-4"
+    },
+    {
+      "section": "models",
+      "headline": "Исследование: на медицинские вопросы чат-боты отвечают хуже, если на них давить",
+      "subheadline": "Авторы советуют не требовать от ChatGPT и других чат-ботов категоричных медицинских рекомендаций.",
+      "body": "Авторы проверили, как ChatGPT и другие чат-боты отвечают на медицинские вопросы, когда пользователь настаивает на ответе. Под давлением качество советов падает, поэтому исследователи рекомендуют не добиваться от моделей однозначных медицинских рекомендаций.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+          "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "ChatGPT"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "ChatGPT": "negative"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-27-5"
+    },
+    {
+      "section": "platforms",
+      "headline": "ИИ-агентов проверили на клонировании популярных open-source программ без доступа к исходникам",
+      "subheadline": "Исследователи проверили, могут ли агенты воссоздать известное ПО только по его поведению.",
+      "body": "Агентам ставили задачу воспроизвести популярные open-source программы, не давая им исходного кода. Ориентироваться можно было только на поведение и описание программы. Такой тест показывает, насколько агенты способны к реверс-инжинирингу и разработке с нуля, без копирования существующего кода.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Researchers test AI agents on cloning popular open-source software without source code",
+          "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-27-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "Cloudflare Infire — движок инференса на Rust для более полной загрузки GPU",
+      "subheadline": "Cloudflare написала собственный движок для запуска моделей в своей сети.",
+      "body": "InfoQ разбирает Infire — движок инференса, который Cloudflare написала на Rust. Его задача — полнее загружать видеокарты при запуске моделей на инфраструктуре Cloudflare, то есть обслуживать больше запросов на том же оборудовании.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Cloudflare",
+          "Infire"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Cloudflare": "positive",
+          "Infire": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-27-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "Netflix запускает все ML-модели на одной инфраструктуре инференса",
+      "subheadline": "На конференции QCon AI NY 2026 инженеры Netflix рассказали об общей платформе для моделей.",
+      "body": "Вместо отдельных систем под каждую задачу Netflix обслуживает все модели машинного обучения через единую инфраструктуру инференса. Подход представили на QCon AI NY 2026. Цель — упростить вывод новых моделей в продакшен и сократить затраты на поддержку.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Netflix"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Netflix": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-27-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "Аудит публичных MCP-серверов: 6894 эндпоинта в мире и 30 рабочих шлюзов в России",
+      "subheadline": "На Хабре сравнили общедоступные MCP-серверы в мире и в России по итогам 2026 года.",
+      "body": "Автор нашёл 6894 общедоступных эндпоинта MCP-серверов в мире и 30 российских шлюзов, которые работают в продакшене. Через MCP ИИ-агенты подключаются к внешним сервисам. Разница в цифрах показывает, насколько российский рынок отстаёт по внедрению протокола.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов",
+          "url": "https://habr.com/ru/articles/1125534/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "MCP",
+          "Россия"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "MCP": "neutral",
+          "Россия": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-27-9"
+    },
+    {
+      "section": "industry",
+      "headline": "Северокорейские хакеры используют ИИ и социальную инженерию для кражи криптовалюты",
+      "subheadline": "TechCrunch: в атаках на криптокомпании, которые приписывают КНДР, всё чаще применяют ИИ.",
+      "body": "По данным TechCrunch, хакеры, связанные с КНДР, сочетают ИИ-инструменты с социальной инженерией, то есть с обманом сотрудников. ИИ помогает им готовить правдоподобные сообщения и легенды и при этом тратить меньше сил на каждую атаку.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "КНДР"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "КНДР": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 7,
+      "id": "2026-12-27-10"
+    },
+    {
+      "section": "industry",
+      "headline": "IEEE Spectrum: в 2027 году в дата-центры придут аналоговые ИИ-чипы",
+      "subheadline": "Энергопотребление ИИ подталкивает операторов дата-центров к аналоговым вычислениям.",
+      "body": "По прогнозу IEEE Spectrum, в 2027 году операторы дата-центров начнут внедрять аналоговые чипы для ИИ. На некоторых задачах инференса они потребляют меньше энергии, чем цифровые ускорители. Главная причина интереса — нехватка мощностей и рост расходов на электричество.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "IEEE Spectrum"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "IEEE Spectrum": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-27-11"
+    },
+    {
+      "section": "content",
+      "headline": "Alibaba представила музыкальную модель HappyShrimp 2.0, которая копирует голос певца вплоть до акцента",
+      "subheadline": "По заявлению Alibaba, новая версия модели воспроизводит тембр и манеру конкретного исполнителя.",
+      "body": "По словам Alibaba, HappyShrimp 2.0 генерирует вокал, в котором сохраняются голос, акцент и манера исполнения конкретного певца. Качество компания оценивает сама, независимых проверок пока нет. Такие возможности обостряют споры о правах исполнителей на собственный голос.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+          "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Alibaba",
+          "HappyShrimp 2.0"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Alibaba": "positive",
+          "HappyShrimp 2.0": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-27-12"
+    },
+    {
+      "section": "hype",
+      "headline": "Профессор из Сеула подозревает утечку своих неопубликованных идей к ИИ-компании",
+      "subheadline": "Мартин Штайнеггер отказывается от Claude, хотя доказать причинную связь не может.",
+      "body": "Профессор Сеульского национального университета Мартин Штайнеггер заявил, что перестанет пользоваться Claude. По его словам, идеи, которые он обсуждал с моделью, совпали с содержанием появившегося позже письма. Сам он признаёт, что доказать причинную связь не может. OpenAI отрицает, что просматривала связанные с этой историей сессии Codex. В Южной Корее случай подогрел дискуссию о том, можно ли учёным обсуждать с ИИ неопубликованные исследования.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Suspected Leak of Unpublished Research to AI Firm Emerges in South Korea, Fueling Science's 'AI Dilemma'",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910969",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Martin Steinegger",
+          "Claude",
+          "OpenAI",
+          "Codex"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Martin Steinegger": "neutral",
+          "Claude": "negative",
+          "OpenAI": "neutral",
+          "Codex": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-27-13"
+    }
+  ]
+}
