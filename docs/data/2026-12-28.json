@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-28",
+  "published": false,
+  "news": [
+    {
+      "section": "industry",
+      "headline": "TRACE Act: в США при скачивании открытых моделей могут потребовать номер телефона и вести журнал IP-адресов",
+      "subheadline": "В США предложили законопроект, по которому за скачиванием открытых ИИ-моделей будут следить: пользователь оставит номер телефона, а площадка запишет его IP-адрес.",
+      "body": "Законопроект называется TRACE Act. Он касается площадок, где выкладывают открытые модели. Перед скачиванием весов они должны будут получить от пользователя номер телефона и записать IP-адреса загрузок в журнал. Сейчас открытые модели обычно скачивают без проверки личности. Если закон примут, анонимно скачать веса будет нельзя, а у властей появится способ узнать, кто загрузил конкретную модель.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Законопроект TRACE Act в США: при скачивании открытых моделей могут потребовать телефон и журнал IP",
+          "url": "https://vc.ru/ai/3357179-trace-act-ssha-trebovaniya-dlya-skachivaniya-otkrytykh-modeley?from=rss",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "США",
+          "TRACE Act"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "США": "neutral",
+          "TRACE Act": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 9,
+      "id": "2026-12-28-1"
+    },
+    {
+      "section": "models",
+      "headline": "Google DeepMind добавила в Gemini отдельную защиту от использования модели для криптоанализа",
+      "subheadline": "Теперь у Gemini есть отдельные ограничения на запросы, связанные со взломом шифров.",
+      "body": "Google DeepMind сообщила об этом в официальном блоге. Ограничения на криптоанализ выделены в отдельный набор и не входят в общие фильтры безопасности. Цель — не дать модели помогать взламывать шифры и криптографические системы. Неделей ранее OpenAI ослабила ограничения своих моделей для специалистов по кибербезопасности.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "type": "official"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google DeepMind",
+          "Gemini"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Google DeepMind": "neutral",
+          "Gemini": "neutral"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-28-2"
+    },
+    {
+      "section": "models",
+      "headline": "ИИ-модели считают шутки GPT-6.2 Astra смешными, а люди — нет",
+      "subheadline": "Модели и люди по-разному оценивают юмор GPT-6.2 Astra.",
+      "body": "Исследователи дали шутки GPT-6.2 Astra на оценку другим моделям и людям. Модели ставили этим шуткам высокие оценки, люди — нет. Из этого следует, что модели плохо подходят на роль судей в творческих задачах: их оценки не совпадают с человеческим вкусом.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+          "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "GPT-6.2 Astra",
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "GPT-6.2 Astra": "negative",
+          "OpenAI": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-28-3"
+    },
+    {
+      "section": "models",
+      "headline": "«Отравление без яда»: бэкдор в модель можно заложить небольшими правками обучающих промптов",
+      "subheadline": "Чтобы встроить в модель бэкдор, оказалось достаточно чуть изменить промпты в обучающих данных.",
+      "body": "Метод назвали Poisonless Poisoning. Обычно для бэкдора в обучающие данные добавляют явно вредоносные примеры. Здесь исследователи вместо этого слегка изменяли формулировки промптов. Такие изменения трудно заметить при проверке данных. Под угрозой — дообучение на данных из сторонних источников.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+          "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-28-4"
+    },
+    {
+      "section": "models",
+      "headline": "Продолжение: OpenAI заявила о решении усиленной версии задачи тысячелетия",
+      "subheadline": null,
+      "body": "OpenAI сообщила, что её ИИ решил усиленную формулировку одной из задач тысячелетия. До этого математики требовали от компании доказательств прежнего заявления.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Продолжение: OpenAI заявила, что её внутренняя модель решила ещё одну крупную математическую проблему",
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-28-5"
+    },
+    {
+      "section": "models",
+      "headline": "Вышла Superintelligence 1 — модель с рассуждениями на 72,9 млн параметров",
+      "subheadline": "Это модель с рассуждениями размером всего 72,9 млн параметров.",
+      "body": "Типичные модели с рассуждениями в тысячи раз больше. При таком размере модель может работать на слабом оборудовании.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+          "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Superintelligence 1"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Superintelligence 1": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2026-12-28-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "Тесты показали, что детектору ИИ-текста Pangram доверяют слишком сильно",
+      "subheadline": "По новым тестам, детектор Pangram ошибается чаще, чем принято считать.",
+      "body": "Pangram известен как один из самых точных детекторов ИИ-текста. Новые тесты выявили у него заметную долю ошибок. Если опираться на его вердикты при проверке студенческих и научных работ, можно ошибочно обвинить автора или пропустить сгенерированный текст.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+          "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Pangram"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Pangram": "negative"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-28-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "TinyASR от Telegram сравнили с Whisper и GigaAM на 1015 русских записях",
+      "subheadline": "Автор статьи на Хабре сравнил три системы распознавания речи на русских аудиозаписях.",
+      "body": "Для теста взяли 1015 русскоязычных записей и одну запись рабочей планёрки. Сравнивали TinyASR от Telegram, Whisper от OpenAI и GigaAM от «Сбера». Цель — понять, подходят ли они для реальных задач.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке",
+          "url": "https://habr.com/ru/articles/1125866/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Telegram",
+          "TinyASR",
+          "Whisper",
+          "GigaAM"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Telegram": "neutral",
+          "TinyASR": "neutral",
+          "Whisper": "neutral",
+          "GigaAM": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-28-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "ARTEX, Hexstrike и CAIRN: обзор мультиагентных фреймворков для пентеста",
+      "subheadline": "На Хабре разобрали три фреймворка, в которых ИИ-агенты проводят тестирование на проникновение.",
+      "body": "В ARTEX, Hexstrike и CAIRN несколько ИИ-агентов делят между собой этапы атаки: разведку, поиск уязвимостей и их эксплуатацию. Пентестеры используют такие фреймворки для автоматизации, но ими могут воспользоваться и злоумышленники.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "ARTEX, Hexstrike и CAIRN: мультиагентные фреймворки для взлома и пентестинга",
+          "url": "https://habr.com/ru/companies/globalsign/articles/1125806/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "ARTEX",
+          "Hexstrike",
+          "CAIRN"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "ARTEX": "neutral",
+          "Hexstrike": "neutral",
+          "CAIRN": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-28-9"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: Трамп заявил, что законопроект об экспорте чипов сделает нападение на Тайвань «неизбежным»",
+      "subheadline": null,
+      "body": "Дональд Трамп предостерёг республиканцев от поддержки законопроекта об ограничении экспорта чипов. По его словам, если закон примут, нападение на Тайвань станет «неизбежным».",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Сенат США принял новые ограничения на экспорт чипов",
+      "tags": {
+        "entities": [
+          "Donald Trump",
+          "Конгресс США",
+          "Тайвань"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Donald Trump": "neutral",
+          "Конгресс США": "neutral",
+          "Тайвань": "negative"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-28-10"
+    },
+    {
+      "section": "industry",
+      "headline": "Продолжение: северокорейские хакеры с помощью ИИ похитили криптовалюту на $400 млн",
+      "subheadline": null,
+      "body": "По данным ФБР и WSJ, хакеры из КНДР использовали ChatGPT, Gemini, Claude и Grok и похитили криптовалюту на $400 млн. OpenAI и Anthropic заявили, что заблокировали связанные с ними аккаунты.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Хакеры из КНДР разбогатели с помощью ИИ: похитили криптовалюты на 400 млн долларов",
+          "url": "https://mentoday.ru/technics/news/27-12-2026/hakery-iz-kndr-razbogateli-s-pomoshchyu-ii-oni-pohitili-kriptovalyuty-na-400-mln-dollarov",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Северокорейские хакеры используют ИИ и социальную инженерию для кражи криптовалюты",
+      "tags": {
+        "entities": [
+          "КНДР",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "КНДР": "negative",
+          "OpenAI": "neutral",
+          "Anthropic": "neutral"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-28-11"
+    },
+    {
+      "section": "content",
+      "headline": "Tencent выпустила Hy World 3: модель превращает текст или изображение в редактируемый 3D-мир",
+      "subheadline": "По текстовому описанию или картинке Hy World 3 строит 3D-мир, который потом можно редактировать.",
+      "body": "Многие генераторы миров выдают готовое видео или неизменяемую сцену. Hy World 3 отличается тем, что созданную среду можно дальше править. Модель конкурирует с Genie от Google DeepMind и разработками World Labs. Ей могут пользоваться разработчики игр и 3D-художники.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Tencent",
+          "Hy World 3"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Tencent": "positive",
+          "Hy World 3": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-28-12"
+    },
+    {
+      "section": "hype",
+      "headline": "Фанаты эмулятора Dolphin недовольны тем, что в обновлении упомянут ИИ-агент Claude",
+      "subheadline": "Часть пользователей грозит отказаться от Dolphin из-за ИИ в обновлении 2612.",
+      "body": "В обновлении 2612 эмулятора Dolphin упоминается ИИ-агент Claude. До этого команда проекта принимала код только от людей, поэтому часть сообщества восприняла это как отказ от прежнего правила.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Разработчиков эмулятора Dolphin раскритиковали за использование ИИ в новом обновлении",
+          "url": "https://vgtimes.ru/news/178862-chast-fanatov-grozit-otkazatsya-ot-dolphin-iz-za-ii-agenta-claude-v-obnovlenii-2612.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Dolphin",
+          "Claude"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Dolphin": "negative",
+          "Claude": "neutral"
+        },
+        "event": "criticism"
+      },
+      "importance": 7,
+      "id": "2026-12-28-13"
+    },
+    {
+      "section": "hype",
+      "headline": "В Китае от кибератак с применением ИИ пострадали более 50 компаний",
+      "subheadline": "В рождественскую неделю ИИ-атаки затронули более 50 китайских платёжных компаний.",
+      "body": "Все пострадавшие — платёжные компании. Атаки, по сообщению, проводились с помощью ИИ.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Более 50 компаний в Китае стали жертвами кибератаки с помощью ИИ",
+          "url": "https://vz.ru/news/2026/12/27/1494553.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Китай"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Китай": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-28-14"
+    },
+    {
+      "section": "hype",
+      "headline": "ИИ нашёл на спутниковых снимках вспышку от китайского ядерного испытания 1968 года",
+      "subheadline": "Нейросеть обнаружила на старых снимках Земли след ядерного испытания.",
+      "body": "Вспышку от китайского ядерного испытания 1968 года нашли на архивных спутниковых снимках с помощью ИИ. Это пример того, как нейросети помогают разбирать исторические архивы.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
+          "url": "https://habr.com/ru/articles/1125650/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Китай"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Китай": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-28-15"
+    }
+  ]
+}
