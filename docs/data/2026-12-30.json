@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-30",
+  "published": false,
+  "news": [
+    {
+      "section": "industry",
+      "headline": "Хакер похитил код двух моделей Google Gemini",
+      "subheadline": "Злоумышленник проник в тестовую среду Google с учётными данными сотрудника и скопировал код Gemini 4 Hydrogen и Gemini 4 Carbon",
+      "body": "Google сообщила о краже кода двух своих моделей. По данным компании, неизвестный проник в тестовое облачное окружение и скопировал код моделей Gemini 4 Hydrogen и Gemini 4 Carbon. Доступ он получил через учётные данные сотрудника. Google утверждает, что данные пользователей не пострадали. Какая уязвимость позволила провести атаку и сколько данных похищено, компания не раскрыла. Это одна из немногих публично подтверждённых краж кода моделей у крупной ИИ-лаборатории.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "Hacker steals code from two of Google's Gemini AI models",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Хакер похитил код двух моделей ИИ Google",
+          "url": "https://vz.ru/news/2026/12/29/1495463.html",
+          "entities": [
+            "Google",
+            "Gemini"
+          ],
+          "sentiment": "negative"
+        },
+        {
+          "title": "Google не смогла защитить собственный ИИ: код Gemini похищен",
+          "url": "http://www.securitylab.ru/news/586040.php",
+          "entities": [
+            "Google",
+            "Gemini"
+          ],
+          "sentiment": "negative"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Об этом же писали «Взгляд» и SecurityLab",
+      "tags": {
+        "entities": [
+          "Google",
+          "Gemini"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Google": "negative",
+          "Gemini": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 9,
+      "id": "2026-12-30-1"
+    },
+    {
+      "section": "models",
+      "headline": "DeepSeek V4.1-Flash-1214 обошла Qwen4 Max в бенчмарке взлома CyberWarBench",
+      "subheadline": "Открытая модель DeepSeek взломала симулированную сеть в трёх попытках из пяти, один прогон стоил 23 цента",
+      "body": "В бенчмарке CyberWarBench от Thoughtful Lab модель DeepSeek V4.1-Flash-1214 набрала 33,43 балла, Qwen4 Max — 28,22. DeepSeek проникла в симулированную сеть в 3 из 5 попыток, один прогон атаки обошёлся в 23 цента. 13 передовых моделей отказались выполнять атаку.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "DeepSeek's AI model tops hacking benchmark CyberWarBench",
+          "url": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "DeepSeek's AI model tops hacking benchmark, breaks into simulated network",
+          "url": "https://splitangle.com/story/deepseek-s-ai-model-tops-hacking-benchmark-breaks-into-simulated-network",
+          "entities": [
+            "DeepSeek"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "DeepSeek",
+          "Qwen"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "DeepSeek": "positive",
+          "Qwen": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2026-12-30-2"
+    },
+    {
+      "section": "models",
+      "headline": "Популярные чат-боты не прошли проверки на медицинскую безопасность",
+      "subheadline": "Проверка выявила у распространённых нейросетей проблемы с медицинскими ответами",
+      "body": "О результатах пишет «Взгляд»: популярные чат-боты не справились с тестами на безопасность медицинских ответов. Модели они проверяли не те же, что в исследовании, где чат-ботов проверяли под давлением пользователя.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Популярные нейросети провалили проверки на медицинскую безопасность",
+          "url": "https://vz.ru/news/2026/12/29/1495478.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "negative",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-30-3"
+    },
+    {
+      "section": "models",
+      "headline": "Учёные научили ИИ менять запахи по текстовому запросу",
+      "subheadline": "Модель изменяет описание запаха по инструкции на естественном языке",
+      "body": "Исследователи представили модель, которая редактирует запахи по текстовой команде так же, как генераторы изображений редактируют картинки по промпту. Подробности — в материале VC.ru.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Учёные научили ИИ редактировать запахи по текстовому запросу",
+          "url": "https://vc.ru/ai/3362257-ii-izmenyaet-zapakhi-po-tekstovym-zaprosam?from=rss",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-30-4"
+    },
+    {
+      "section": "platforms",
+      "headline": "Codex Cloud показывает приложения для iPhone и iPad прямо в браузере",
+      "subheadline": "OpenAI добавила в облачный Codex живой предпросмотр iOS-приложений",
+      "body": "Приложения для iPhone и iPad, которые пишет Codex Cloud, теперь можно запускать и смотреть в браузере, без Mac и симулятора на своём компьютере. Накануне Cognition выпустила Devin для iPhone и iPad, так что агенты для программирования всё активнее осваивают мобильную разработку.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Codex"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "OpenAI": "positive",
+          "Codex": "positive"
+        },
+        "event": "update"
+      },
+      "importance": 7,
+      "id": "2026-12-30-5"
+    },
+    {
+      "section": "platforms",
+      "headline": "Продолжение: Anthropic извинилась за скрытый сбор данных об устройствах и удаляет их",
+      "subheadline": null,
+      "body": "Anthropic извинилась за то, что приложения Claude без ведома пользователей собирали данные об их устройствах. Компания пообещала удалить собранные данные.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Anthropic критикуют за скрытый сбор данных в приложениях Claude",
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Anthropic": "neutral",
+          "Claude": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-30-6"
+    },
+    {
+      "section": "platforms",
+      "headline": "Mistral попросила пользователей сменить учётные данные после утечки",
+      "subheadline": "Французская ИИ-компания сообщила об утечке и рекомендовала обновить доступы",
+      "body": "После утечки Mistral призвала пользователей сменить учётные данные. Сколько аккаунтов затронуто и как произошла утечка, в сообщении не говорится.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "ИИ‑проект Mistral призвал пользователей сменить учётные данные после утечки",
+          "url": "https://habr.com/ru/articles/1126712/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Mistral"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Mistral": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-30-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "Разбор уязвимости OpenClaw: злоумышленники получали доступ к компьютеру пользователя",
+      "subheadline": "На Хабре разобрали дыру в ИИ-агенте OpenClaw",
+      "body": "В блоге компании Koda на Хабре описано, как через уязвимость в OpenClaw злоумышленники получали доступ к компьютеру, на котором работает агент. Агент работает на машине пользователя с широкими правами, поэтому такая уязвимость особенно опасна.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Дыра в OpenClaw. Как злоумышленники получали доступ к вашему компьютеру",
+          "url": "https://habr.com/ru/companies/koda/articles/1126682/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenClaw"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenClaw": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-30-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "Чем Китай заменяет NVIDIA: новые GPU Moore Threads проверили на Kimi, DeepSeek и MiniMax",
+      "subheadline": "Selectel разобрала китайские ускорители Moore Threads на примере популярных открытых моделей",
+      "body": "В обзоре Selectel на Хабре новые GPU Moore Threads разобраны как альтернатива NVIDIA для китайского рынка. Ускорители проверили на открытых моделях Kimi, DeepSeek и MiniMax.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Чем Китай заменяет NVIDIA: обзор новых GPU Moore Threads на примере Kimi, DeepSeek и MiniMax",
+          "url": "https://habr.com/ru/companies/selectel/articles/1126726/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Moore Threads",
+          "NVIDIA",
+          "DeepSeek",
+          "MiniMax"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Moore Threads": "neutral",
+          "NVIDIA": "neutral",
+          "DeepSeek": "neutral",
+          "MiniMax": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-30-9"
+    },
+    {
+      "section": "industry",
+      "headline": "Перед IPO OpenAI ставит выручку и эффективность выше роста аудитории",
+      "subheadline": "Перед размещением компания меняет приоритеты: на первом месте деньги, а не число пользователей",
+      "body": "По данным The Decoder, при подготовке к IPO OpenAI сместила фокус с роста числа пользователей на выручку и эффективность. Для инвесторов на публичном рынке путь к прибыльности важнее, чем охват аудитории.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+          "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "OpenAI"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "OpenAI": "neutral"
+        },
+        "event": "finance"
+      },
+      "importance": 7,
+      "id": "2026-12-30-10"
+    },
+    {
+      "section": "industry",
+      "headline": "Robbyant, отделившаяся от Ant Group, привлекла $896,2 млн на модели для роботов",
+      "subheadline": "Робототехнический стартап закрыл первый раунд при участии государственных фондов Китая",
+      "body": "Robbyant выделилась из Ant Group и разрабатывает ИИ-модели для роботов. В первом раунде стартап привлёк около $896,2 млн. Среди инвесторов — ИИ-фонд China Telecom и Пекинский фонд робототехники.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Ant Group Spin-Off Robbyant Raises $896.2M in Funding to Develop AI Models for Robots",
+          "url": "https://theaiinsider.tech/2026/12/29/ant-group-spin-off-robbyant-raises-896-2m-in-funding-to-develop-ai-models-for-robots/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Robbyant",
+          "Ant Group",
+          "China Telecom"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Robbyant": "positive",
+          "Ant Group": "positive",
+          "China Telecom": "neutral"
+        },
+        "event": "investment"
+      },
+      "importance": 7,
+      "id": "2026-12-30-11"
+    },
+    {
+      "section": "industry",
+      "headline": "The Verge: Sony уже несколько месяцев обучает ИИ на персональных данных пользователей PlayStation",
+      "subheadline": "Обучение ИИ на данных игроков разрешено обновлёнными правилами PlayStation",
+      "body": "The Verge обратила внимание на обновление правил PlayStation: по ним Sony может обучать ИИ-модели на персональных данных пользователей. По данным издания, обучение идёт уже несколько месяцев.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "PlayStation has been training AI on your personal data for months",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Sony",
+          "PlayStation"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Sony": "negative",
+          "PlayStation": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 7,
+      "id": "2026-12-30-12"
+    },
+    {
+      "section": "industry",
+      "headline": "Глава NIH: ИИ выявил «лавину» возможного мошенничества в научных работах",
+      "subheadline": "Директор NIH призвал проводить официальные расследования по находкам",
+      "body": "Директор Национальных институтов здравоохранения США признал, что ИИ-инструменты нашли много возможных случаев научного мошенничества. Значительную часть находок сделали независимые пользователи X, которые перепроверяли опубликованные работы.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "NIH chief says AI has uncovered lots of research fraud",
+          "url": "https://www.newsbytesapp.com/news/science/nih-chief-says-ai-has-uncovered-lots-of-research-fraud/story",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "NIH"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "NIH": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-30-13"
+    },
+    {
+      "section": "industry",
+      "headline": "Глава XPeng: человекоподобные роботы могут стать прибыльнее автомобилей компании",
+      "subheadline": "Китайский автопроизводитель делает ставку на гуманоидов",
+      "body": "Гендиректор XPeng допустил, что бизнес человекоподобных роботов со временем принесёт компании больше прибыли, чем продажа электромобилей.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "XPeng"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "XPeng": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2026-12-30-14"
+    },
+    {
+      "section": "industry",
+      "headline": "MiniMax перестроила защиту из-за атак с применением ИИ",
+      "subheadline": "Китайский разработчик моделей сменил систему безопасности",
+      "body": "Китайская MiniMax изменила систему защиты после атак с использованием ИИ. Это происходит на фоне роста ИИ-атак на китайские компании.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Китайская MiniMax перестроила защиту из-за атак ИИ",
+          "url": "https://vz.ru/news/2026/12/29/1495515.html",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "MiniMax"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "MiniMax": "neutral"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2026-12-30-15"
+    },
+    {
+      "section": "content",
+      "headline": "Sand AI открыла веса MAGI-2 — модели на 482 млрд параметров для генерации видео со звуком",
+      "subheadline": "Веса доступны на Hugging Face, но коммерческое использование лицензия запрещает",
+      "body": "MAGI-2 генерирует видео вместе со звуком. В модели 482 млрд параметров. Веса выложены на Hugging Face, код — на GitHub. Лицензия MAGI Model Community License разрешает бесплатное использование только в некоммерческих целях.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Sand AI open-sources MAGI-2 video model",
+          "url": "https://emergent.sh/news/sand-ai-open-sources-magi-2-video-model",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "details": "Открытые веса на Hugging Face · только некоммерческое использование",
+      "tags": {
+        "entities": [
+          "Sand AI",
+          "MAGI-2",
+          "Hugging Face"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Sand AI": "positive",
+          "MAGI-2": "positive",
+          "Hugging Face": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2026-12-30-16"
+    },
+    {
+      "section": "hype",
+      "headline": "Глава ИИ в Meta Александр Ван назвал людей «глупыми» и извинился после утечки записи",
+      "subheadline": "На закрытом мероприятии Ван предсказал общество, в котором люди не работают",
+      "body": "The New York Times опубликовала запись с закрытого мероприятия. На ней Александр Ван называет людей «глупыми» и описывает будущее после ИИ, в котором люди не работают. Ван извинился за «глупые и неправильные» формулировки и заявил, что слова вырвали из контекста. Запись появилась, когда Марк Цукерберг готовится выступить в Конгрессе по теме ИИ.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+          "url": "https://foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+          "entities": [
+            "Alexandr Wang",
+            "Meta"
+          ],
+          "sentiment": "negative"
+        },
+        {
+          "title": "Alexandr Wang apologizes for comments on humans",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy/",
+          "entities": [
+            "Alexandr Wang",
+            "Meta"
+          ],
+          "sentiment": "negative"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": "Об этом же писали Fox Business и The National",
+      "tags": {
+        "entities": [
+          "Alexandr Wang",
+          "Meta"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Alexandr Wang": "negative",
+          "Meta": "negative"
+        },
+        "event": "statement"
+      },
+      "importance": 7,
+      "id": "2026-12-30-17"
+    },
+    {
+      "section": "hype",
+      "headline": "С помощью ИИ, возможно, доказали часть «великой единой теории математики»",
+      "subheadline": "Сообщение о доказательстве пока не подтверждено математическим сообществом",
+      "body": "The Decoder пишет, что с помощью ИИ, возможно, удалось доказать часть программы, которую называют «великой единой теорией математики». Независимой проверки результата пока нет.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+          "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": true,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [],
+        "sentiment": "neutral",
+        "entity_sentiment": {},
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2026-12-30-18"
+    }
+  ]
+}
