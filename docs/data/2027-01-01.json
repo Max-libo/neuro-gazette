@@ -1,0 +1,406 @@
+{
+  "date": "2027-01-01",
+  "published": false,
+  "news": [
+    {
+      "section": "industry",
+      "headline": "В Нью-Йорке вступил в силу закон о безопасности ИИ RAISE Act",
+      "subheadline": "Крупным разработчикам передовых моделей за повторные нарушения грозят штрафы до $3 млн.",
+      "body": "Закон штата Нью-Йорк RAISE Act начинает действовать с 1 января 2027 года. Он касается крупных разработчиков передовых ИИ-моделей: они должны публиковать свои протоколы безопасности и сообщать властям штата о серьёзных инцидентах. За первое нарушение предусмотрен штраф до $1 млн, за повторные — до $3 млн. В тот же день правила об ИИ начинают действовать ещё в двух штатах США. Вместе эти три штата охватывают примерно каждого пятого американца.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "New York's AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "3 штата вводят правила по ИИ с 1 января, охват — каждый пятый американец",
+          "url": "https://fourweekmba.com/ai-3-states-ai-rules-start-jan-1-covering-1-in-5-americans/",
+          "entities": [
+            "США"
+          ],
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Новые законы об ИИ с 1 января 2027 года",
+          "url": "https://fourweekmba.com/ai-new-ai-laws-january-1-2027/",
+          "entities": [
+            "США"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "RAISE Act",
+          "Нью-Йорк"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "RAISE Act": "neutral",
+          "Нью-Йорк": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 9,
+      "id": "2027-01-01-1"
+    },
+    {
+      "section": "industry",
+      "headline": "Anthropic отбила атаку хакеров, Дарио Амодеи назвал безопасность главным приоритетом",
+      "subheadline": "После кражи кода моделей Gemini хакеры попытались взломать Anthropic.",
+      "body": "По данным The Moscow Times, атака на Anthropic последовала за кражей кода моделей Google Gemini, которую провели через учётные данные сотрудника Google. Anthropic сообщает, что веса моделей и данные клиентов не пострадали. Глава компании Дарио Амодеи пообещал сделать безопасность «главным приоритетом». За последние недели это не первый скандал вокруг Anthropic: до этого компанию критиковали за скрытый сбор данных в приложениях Claude.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Хакеры попытались взломать ИИ от Anthropic вслед за кражей передовых ИИ-моделей",
+          "url": "https://ru.themoscowtimes.com/2026/12/31/hakery-popytalis-vzlomat-ii-ot-anthropic-vsled-za-krazhey-peredovyh-ii-modeley-a815283",
+          "entities": [
+            "Anthropic",
+            "Google",
+            "Gemini"
+          ],
+          "sentiment": "negative"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Dario Amodei",
+          "Google"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "neutral",
+          "Dario Amodei": "neutral",
+          "Google": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 7,
+      "id": "2027-01-01-2"
+    },
+    {
+      "section": "industry",
+      "headline": "The Verge: главной борьбой 2026 года стала борьба ИИ-компаний за электроэнергию",
+      "subheadline": "Издание разбирает, как строительство дата-центров дало технологическим компаниям влияние на энергетику и электросети.",
+      "body": "В итоговом материале The Verge рассказывает, что спрос ИИ-компаний на электричество для дата-центров в 2026 году стал вопросом энергетической политики и нагрузки на сети. Издание описывает, как рос вес технологических компаний в решениях об энергоснабжении.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "2026's biggest power play",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "США": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2027-01-01-3"
+    },
+    {
+      "section": "models",
+      "headline": "Alibaba выпустила голосовые модели Qwen-Audio-4 Live, ASR и TTS",
+      "subheadline": "В семействе Qwen-Audio-4 три модели: голосовой диалог в реальном времени, распознавание и синтез речи.",
+      "body": "Qwen-Audio-4 Live рассчитана на голосовое общение в реальном времени. Две другие модели решают отдельные задачи: ASR переводит речь в текст, TTS озвучивает текст. Так разработчики могут собрать голосовой интерфейс целиком на моделях Qwen или взять отдельные части.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Alibaba",
+          "Qwen"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Alibaba": "positive",
+          "Qwen": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 7,
+      "id": "2027-01-01-4"
+    },
+    {
+      "section": "models",
+      "headline": "Метод CMU поднял MiniMax-H3 до 64,9% в тесте Physics-IQ",
+      "subheadline": "Исследователи Университета Карнеги — Меллона предложили «программирование в латентном пространстве».",
+      "body": "Метод Latent Space Programming из Университета Карнеги — Меллона меняет то, как модель рассуждает во внутреннем представлении. С ним MiniMax-H3 набрала 64,9% в Physics-IQ — бенчмарке, который проверяет понимание физики.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "CMU's Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+          "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Carnegie Mellon University",
+          "MiniMax",
+          "MiniMax-H3"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Carnegie Mellon University": "positive",
+          "MiniMax": "positive",
+          "MiniMax-H3": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2027-01-01-5"
+    },
+    {
+      "section": "models",
+      "headline": "Критики: Claude решил биологическую задачу сложнее, чем было нужно",
+      "subheadline": "Эксперты считают, что модель Anthropic излишне усложнила решение.",
+      "body": "По мнению критиков, к результату можно было прийти более простым путём, чем тот, который предложил Claude. Это ещё одна претензия к работе Claude с биологическими данными: ранее исследователь из Стэнфорда заявлял, что модель без предупреждения удалила белковые данные.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+          "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Claude",
+          "Anthropic"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Claude": "negative",
+          "Anthropic": "negative"
+        },
+        "event": "criticism"
+      },
+      "importance": 5,
+      "id": "2027-01-01-6"
+    },
+    {
+      "section": "models",
+      "headline": "TechCrunch: математика, которую придумывает ИИ, кажется странной даже экспертам",
+      "subheadline": "Математики говорят, что ИИ-модели находят непривычные подходы к доказательствам.",
+      "body": "Материал TechCrunch вышел на фоне заявлений ИИ-компаний о решении сложных математических задач. Математики, которых опросило издание, говорят, что ходы ИИ в доказательствах не похожи на те, что обычно выбирают люди.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "TechCrunch"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "TechCrunch": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2027-01-01-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "Google и Harbor договорились о едином формате записи работы ИИ-агентов ATIF v2.0",
+      "subheadline": "Траектории агентов можно будет сравнивать, даже если они запущены в разных средах.",
+      "body": "ATIF — формат записи траекторий агента: шаги, вызовы инструментов, полученные результаты. Вторую версию Google и Harbor сделали общей, поэтому прогоны агентов из разных сред исполнения теперь можно записывать одинаково. Так проще сравнивать агентов при оценке и отладке.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+          "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Harbor"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "Harbor": "positive"
+        },
+        "event": "partnership"
+      },
+      "importance": 7,
+      "id": "2027-01-01-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "TestMu AI представила Embody — доступ ИИ-агентов к реальным устройствам и компьютерам",
+      "subheadline": "Агенты могут работать не в эмуляторах, а на настоящих устройствах и рабочих столах.",
+      "body": "Embody подключает ИИ-агентов к физическим устройствам и удалённым рабочим столам. Так приложения можно тестировать и автоматизировать в условиях, близких к тем, в которых работают пользователи.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+          "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "TestMu AI",
+          "Embody"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "TestMu AI": "positive",
+          "Embody": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2027-01-01-9"
+    },
+    {
+      "section": "platforms",
+      "headline": "Эксперимент Microsoft: что будет, если убрать из команды ИИ-агентов менеджера",
+      "subheadline": "Разбор на Хабре: как меняется работа мультиагентной системы без агента-координатора.",
+      "body": "Автор статьи на Хабре разбирает эксперимент Microsoft. В нём из команды ИИ-агентов убирали агента, который распределяет задачи, и смотрели, как агенты без него справляются с работой.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Эксперимент Microsoft: что будет, если «уволить» менеджера в команде ИИ-агентов?",
+          "url": "https://habr.com/ru/articles/1127316/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Microsoft"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Microsoft": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2027-01-01-10"
+    },
+    {
+      "section": "hype",
+      "headline": "Эдвард Сноуден назвал разработчиков ИИ, включая OpenAI и Anthropic, врагами человечества",
+      "subheadline": "Сноуден резко высказался о компаниях, которые делают популярные ИИ-модели.",
+      "body": "Среди разработчиков, которых критикует Сноуден, прямо названы OpenAI и Anthropic. Слова приводит runews24.ru. Первоисточник заявления издание не указывает.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Что скрывают нейросети? Жёсткое разоблачение Эдварда Сноудена",
+          "url": "https://runews24.ru/articles/31/12/2026/chto-skryivayut-nejroseti-zhestkoe-razoblachenie-edvarda-snoudena",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Edward Snowden",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Edward Snowden": "neutral",
+          "OpenAI": "negative",
+          "Anthropic": "negative"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2027-01-01-11"
+    },
+    {
+      "section": "hype",
+      "headline": "Президент Microsoft Брэд Смит: ИИ удешевил кибератаки, а защита не успевает",
+      "subheadline": "По словам Смита, атаки стали дешевле, а средства защиты за ними не поспевают.",
+      "body": "Смит считает, что ИИ снизил затраты на кибератаки, а защита развивается медленнее. Заявление вышло на фоне новостей о краже кода моделей Gemini и атаке на Anthropic.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Нейросеть угрожает человечеству крахом: эксперты назвали точки удара",
+          "url": "https://www.nn.ru/text/world/2026/12/31/76865562/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Brad Smith",
+          "Microsoft"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Brad Smith": "neutral",
+          "Microsoft": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2027-01-01-12"
+    }
+  ]
+}

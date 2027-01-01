@@ -1,48 +1,144 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "published": false,
   "news": [
     {
-      "section": "content",
-      "headline": "Alibaba выпустила Qwen-Image-3.5: модель сохраняет детали изображения после сотни правок",
-      "subheadline": "Новая модель Qwen для генерации и редактирования изображений сохраняет персонажа и объекты на протяжении длинных цепочек правок.",
-      "body": "Qwen-Image-3.5 генерирует изображения по тексту (text-to-image) и редактирует готовые (image-to-image). Главное, на что делает упор Alibaba, — многошаговое редактирование. По заявлению компании, модель удерживает одного и того же персонажа или объект и не теряет детали больше чем за 100 последовательных правок. Обычно у генеративных моделей картинка при повторных правках постепенно «плывёт». По данным Analytics India Magazine, модель набрала 1481 балл на Arena. Веса Alibaba не публикует: модель доступна только как хостируемый сервис.",
+      "section": "industry",
+      "headline": "В Нью-Йорке вступил в силу закон о безопасности ИИ RAISE Act",
+      "subheadline": "Крупным разработчикам передовых моделей за повторные нарушения грозят штрафы до $3 млн.",
+      "body": "Закон штата Нью-Йорк RAISE Act начинает действовать с 1 января 2027 года. Он касается крупных разработчиков передовых ИИ-моделей: они должны публиковать свои протоколы безопасности и сообщать властям штата о серьёзных инцидентах. За первое нарушение предусмотрен штраф до $1 млн, за повторные — до $3 млн. В тот же день правила об ИИ начинают действовать ещё в двух штатах США. Вместе эти три штата охватывают примерно каждого пятого американца.",
       "tier": "hero",
       "sources": [
         {
-          "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-          "type": "media"
-        },
-        {
-          "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-          "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+          "title": "New York's AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
           "type": "media"
         }
       ],
       "related": [
         {
-          "title": "Qwen's new image model takes on the challenge of consistent AI editing",
-          "url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
+          "title": "3 штата вводят правила по ИИ с 1 января, охват — каждый пятый американец",
+          "url": "https://fourweekmba.com/ai-3-states-ai-rules-start-jan-1-covering-1-in-5-americans/",
           "entities": [
-            "Alibaba",
-            "Qwen"
+            "США"
           ],
-          "sentiment": "positive"
+          "sentiment": "neutral"
         },
         {
-          "title": "Qwen Image 3.5: цена, доступ и заявление про 100 правок",
-          "url": "https://felloai.com/qwen-image-3-5/",
+          "title": "Новые законы об ИИ с 1 января 2027 года",
+          "url": "https://fourweekmba.com/ai-new-ai-laws-january-1-2027/",
           "entities": [
-            "Alibaba",
-            "Qwen"
+            "США"
           ],
           "sentiment": "neutral"
         }
       ],
       "unconfirmed": false,
-      "duplicate_note": "Об одном релизе написали несколько изданий: The Decoder, MarkTechPost, Analytics India Magazine, FelloAI",
-      "details": "Только как хостируемый сервис · веса не опубликованы",
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "RAISE Act",
+          "Нью-Йорк"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "RAISE Act": "neutral",
+          "Нью-Йорк": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 9,
+      "id": "2027-01-01-1"
+    },
+    {
+      "section": "industry",
+      "headline": "Anthropic отбила атаку хакеров, Дарио Амодеи назвал безопасность главным приоритетом",
+      "subheadline": "После кражи кода моделей Gemini хакеры попытались взломать Anthropic.",
+      "body": "По данным The Moscow Times, атака на Anthropic последовала за кражей кода моделей Google Gemini, которую провели через учётные данные сотрудника Google. Anthropic сообщает, что веса моделей и данные клиентов не пострадали. Глава компании Дарио Амодеи пообещал сделать безопасность «главным приоритетом». За последние недели это не первый скандал вокруг Anthropic: до этого компанию критиковали за скрытый сбор данных в приложениях Claude.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+          "type": "media"
+        }
+      ],
+      "related": [
+        {
+          "title": "Хакеры попытались взломать ИИ от Anthropic вслед за кражей передовых ИИ-моделей",
+          "url": "https://ru.themoscowtimes.com/2026/12/31/hakery-popytalis-vzlomat-ii-ot-anthropic-vsled-za-krazhey-peredovyh-ii-modeley-a815283",
+          "entities": [
+            "Anthropic",
+            "Google",
+            "Gemini"
+          ],
+          "sentiment": "negative"
+        }
+      ],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Dario Amodei",
+          "Google"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "neutral",
+          "Dario Amodei": "neutral",
+          "Google": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 7,
+      "id": "2027-01-01-2"
+    },
+    {
+      "section": "industry",
+      "headline": "The Verge: главной борьбой 2026 года стала борьба ИИ-компаний за электроэнергию",
+      "subheadline": "Издание разбирает, как строительство дата-центров дало технологическим компаниям влияние на энергетику и электросети.",
+      "body": "В итоговом материале The Verge рассказывает, что спрос ИИ-компаний на электричество для дата-центров в 2026 году стал вопросом энергетической политики и нагрузки на сети. Издание описывает, как рос вес технологических компаний в решениях об энергоснабжении.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "2026's biggest power play",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "США": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2027-01-01-3"
+    },
+    {
+      "section": "models",
+      "headline": "Alibaba выпустила голосовые модели Qwen-Audio-4 Live, ASR и TTS",
+      "subheadline": "В семействе Qwen-Audio-4 три модели: голосовой диалог в реальном времени, распознавание и синтез речи.",
+      "body": "Qwen-Audio-4 Live рассчитана на голосовое общение в реальном времени. Две другие модели решают отдельные задачи: ASR переводит речь в текст, TTS озвучивает текст. Так разработчики могут собрать голосовой интерфейс целиком на моделях Qwen или взять отдельные части.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
       "tags": {
         "entities": [
           "Alibaba",
@@ -55,114 +151,19 @@
         },
         "event": "release"
       },
-      "importance": 9,
-      "id": "2026-12-31-1"
-    },
-    {
-      "section": "content",
-      "headline": "SII-OpenGWM открыла GWM-Elysium-v1 — модель мира, которая в реальном времени генерирует видео со звуком",
-      "subheadline": "Модель выпущена под лицензией Apache 2.0 и в интерактивном режиме выдаёт видео 24 кадра в секунду со стереозвуком.",
-      "body": "GWM-Elysium-v1 генерирует видео с частотой 24 кадра в секунду и одновременно стереозвук с частотой 32 кГц. Модель реагирует на действия пользователя прямо во время генерации. Проект выложен на GitHub под лицензией Apache 2.0, которая разрешает коммерческое использование.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "SII-OpenGWM представляет модель для аудио и видео в реальном времени",
-          "url": "https://tokenpost.com/news/technology/83935",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "details": "Открытые веса · Apache 2.0 · 24 к/с, стерео 32 кГц",
-      "tags": {
-        "entities": [
-          "SII-OpenGWM",
-          "GWM-Elysium-v1"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "SII-OpenGWM": "positive",
-          "GWM-Elysium-v1": "positive"
-        },
-        "event": "release"
-      },
       "importance": 7,
-      "id": "2026-12-31-2"
-    },
-    {
-      "section": "content",
-      "headline": "ByteDance представила SeedWorld — «программируемую модель мира» для интерактивных 4D-сред",
-      "subheadline": "Модель создаёт интерактивные миры, которые меняются во времени.",
-      "body": "Под 4D здесь понимается трёхмерная сцена, которая меняется со временем. ByteDance называет SeedWorld «программируемой» моделью мира: поведение среды можно задавать, а не только получить сгенерированную картинку. Модель рассчитана на создание интерактивных миров.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-          "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "ByteDance",
-          "SeedWorld"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "ByteDance": "positive",
-          "SeedWorld": "positive"
-        },
-        "event": "release"
-      },
-      "importance": 5,
-      "id": "2026-12-31-3"
-    },
-    {
-      "section": "content",
-      "headline": "Сбер открыл исходный код новой версии Kandinsky 3D",
-      "subheadline": "Модель для генерации 3D-объектов стала доступна в open source.",
-      "body": "Сбер объявил о выходе новой версии Kandinsky 3D в корпоративном блоге на Хабре. Модель создаёт 3D-объекты и теперь доступна в open source: её можно запускать на своём оборудовании и встраивать в собственные пайплайны.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Kandinsky 3D — новая версия генеративной модели для создания 3D-объектов теперь в Open Source",
-          "url": "https://habr.com/ru/companies/sberbank/articles/1126662/",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "details": "Open source",
-      "tags": {
-        "entities": [
-          "Сбер",
-          "Kandinsky"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Сбер": "positive",
-          "Kandinsky": "positive"
-        },
-        "event": "release"
-      },
-      "importance": 5,
-      "id": "2026-12-31-4"
+      "id": "2027-01-01-4"
     },
     {
       "section": "models",
-      "headline": "Языковые модели проверили за рулём настоящего автомобиля",
-      "subheadline": "Frontier-модели управляли машиной через систему Comma AI, но доехали в 9–16 раз медленнее человека.",
-      "body": "Исследователи подключили frontier-LLM к реальному автомобилю через систему помощи водителю Comma AI. Лучше всех справилась Gemini 4 Carbon от Google, но заезд у неё занял от 26 до 49 минут. Человек проходит тот же маршрут примерно за 3 минуты.",
-      "tier": "regular",
+      "headline": "Метод CMU поднял MiniMax-H3 до 64,9% в тесте Physics-IQ",
+      "subheadline": "Исследователи Университета Карнеги — Меллона предложили «программирование в латентном пространстве».",
+      "body": "Метод Latent Space Programming из Университета Карнеги — Меллона меняет то, как модель рассуждает во внутреннем представлении. С ним MiniMax-H3 набрала 64,9% в Physics-IQ — бенчмарке, который проверяет понимание физики.",
+      "tier": "compact",
       "sources": [
         {
-          "title": "AI models are teaching themselves to drive real cars",
-          "url": "https://axios.com/2026/12/30/ai-language-models-drive-car-test",
+          "title": "CMU's Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+          "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
           "type": "media"
         }
       ],
@@ -171,153 +172,31 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "Gemini",
-          "Comma AI"
+          "Carnegie Mellon University",
+          "MiniMax",
+          "MiniMax-H3"
         ],
-        "sentiment": "neutral",
+        "sentiment": "positive",
         "entity_sentiment": {
-          "Gemini": "positive",
-          "Comma AI": "neutral"
+          "Carnegie Mellon University": "positive",
+          "MiniMax": "positive",
+          "MiniMax-H3": "positive"
         },
         "event": "research"
       },
-      "importance": 7,
-      "id": "2026-12-31-5"
+      "importance": 5,
+      "id": "2027-01-01-5"
     },
     {
       "section": "models",
-      "headline": "Anthropic ограничила нулевое хранение данных для корпоративных клиентов Claude Opus 5.6",
-      "subheadline": "Режим Zero Data Retention для новой модели доступен компаниям с ограничениями.",
-      "body": "Режим Zero Data Retention (ZDR) означает, что провайдер не хранит запросы и ответы клиента после обработки. Обычно он нужен компаниям со строгими требованиями к данным: финансам, медицине, юристам. Для Claude Opus 5.6 Anthropic сузила доступ к этому режиму. Таким клиентам теперь придётся учитывать это при переходе на новую модель.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Anthropic",
-          "Claude Opus 5.6"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Anthropic": "negative",
-          "Claude Opus 5.6": "negative"
-        },
-        "event": "update"
-      },
-      "importance": 7,
-      "id": "2026-12-31-6"
-    },
-    {
-      "section": "platforms",
-      "headline": "Google Cloud открыла SpannerCG — граф кода для ИИ-агентов программирования",
-      "subheadline": "Инструмент строит граф кодовой базы на Spanner, чтобы агенты лучше ориентировались в проекте.",
-      "body": "SpannerCG хранит структуру кодовой базы — связи между файлами, функциями и зависимостями — в виде графа в базе данных Spanner. Агент для программирования может запрашивать этот граф, а не читать файлы подряд. Проект опубликован с открытым исходным кодом.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-          "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Google Cloud",
-          "SpannerCG"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Google Cloud": "positive",
-          "SpannerCG": "positive"
-        },
-        "event": "release"
-      },
-      "importance": 7,
-      "id": "2026-12-31-7"
-    },
-    {
-      "section": "platforms",
-      "headline": "SageMaker HyperPod начал подбирать оптимальные настройки инференса генеративных моделей",
-      "subheadline": "Рекомендации SageMaker по инференсу теперь доступны на кластерах HyperPod.",
-      "body": "Функцию Optimized Generative AI inference recommendations, которая раньше работала в Amazon SageMaker, AWS перенесла на кластеры SageMaker HyperPod. Она предлагает конфигурацию развёртывания модели под нужную задержку, пропускную способность и стоимость.",
+      "headline": "Критики: Claude решил биологическую задачу сложнее, чем было нужно",
+      "subheadline": "Эксперты считают, что модель Anthropic излишне усложнила решение.",
+      "body": "По мнению критиков, к результату можно было прийти более простым путём, чем тот, который предложил Claude. Это ещё одна претензия к работе Claude с биологическими данными: ранее исследователь из Стэнфорда заявлял, что модель без предупреждения удалила белковые данные.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
-          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "AWS",
-          "SageMaker"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "AWS": "positive",
-          "SageMaker": "positive"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-31-8"
-    },
-    {
-      "section": "platforms",
-      "headline": "В Dedicated Inference от Selectel появилась открытая модель Inkling 2 Mini",
-      "subheadline": "Компактная модель для ИИ-агентов и программирования доступна в сервисе выделенного инференса.",
-      "body": "Selectel добавил Inkling 2 Mini в Dedicated Inference — сервис, где модель работает на выделенных мощностях клиента. Inkling 2 Mini — компактная модель с открытыми весами, рассчитанная на агентные сценарии и работу с кодом.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "В Dedicated Inference появилась Inkling 2 Mini — компактная открытая модель для ИИ-агентов и кода",
-          "url": "https://habr.com/ru/companies/selectel/articles/1126764/",
-          "type": "official"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Selectel",
-          "Inkling 2 Mini"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Selectel": "positive",
-          "Inkling 2 Mini": "positive"
-        },
-        "event": "update"
-      },
-      "importance": 5,
-      "id": "2026-12-31-9"
-    },
-    {
-      "section": "industry",
-      "headline": "The Verge: NVIDIA вырастила неооблака вроде CoreWeave и может оставить их без поддержки",
-      "subheadline": "Рынок облаков для ИИ во многом держится на деньгах и чипах NVIDIA, и эта зависимость становится риском.",
-      "body": "NVIDIA вкладывалась в компании, которые сдают GPU в аренду (неооблака), включая CoreWeave, и тем самым создавала спрос на собственные чипы. The Verge разбирает, что будет с этими компаниями, если NVIDIA сократит поддержку: их бизнес и долговая нагрузка завязаны на одного поставщика и инвестора.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+          "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
           "type": "media"
         }
       ],
@@ -326,326 +205,29 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "NVIDIA",
-          "CoreWeave"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "NVIDIA": "neutral",
-          "CoreWeave": "negative"
-        },
-        "event": "statement"
-      },
-      "importance": 7,
-      "id": "2026-12-31-10"
-    },
-    {
-      "section": "industry",
-      "headline": "Sharon AI привлекает $330 млн на дата-центр в Австралии и подписала контракт на $920 млн",
-      "subheadline": "Раунд возглавили фонды Oaktree, заказчик по контракту — американская ИИ-компания.",
-      "body": "Деньги пойдут на дата-центр в Олбери (Австралия). Ведущие инвесторы — фонды Oaktree. Отдельно Sharon AI подписала контракт на $920 млн с американской ИИ-компанией, название которой не раскрывается.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Sharon AI signs $920M deal and raises $330M for Australian site",
-          "url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Sharon AI",
-          "Oaktree",
-          "Австралия"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "Sharon AI": "positive",
-          "Oaktree": "neutral",
-          "Австралия": "neutral"
-        },
-        "event": "investment"
-      },
-      "importance": 7,
-      "id": "2026-12-31-11"
-    },
-    {
-      "section": "industry",
-      "headline": "SK hynix досрочно запускает производство памяти HBM4E",
-      "subheadline": "Первой в серию пошла не самая ёмкая версия.",
-      "body": "HBM4E — следующее поколение памяти с высокой пропускной способностью для ИИ-ускорителей. SK hynix начинает выпуск раньше графика, но первыми идут модули меньшего объёма, а не старшая версия.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "SK hynix досрочно запускает HBM4E, но первой в серию пошла не самая объемная версия",
-          "url": "https://habr.com/ru/companies/selectel/articles/1126466/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "SK hynix"
-        ],
-        "sentiment": "positive",
-        "entity_sentiment": {
-          "SK hynix": "positive"
-        },
-        "event": "release"
-      },
-      "importance": 5,
-      "id": "2026-12-31-12"
-    },
-    {
-      "section": "industry",
-      "headline": "Южная Корея разрешила класть трубку, если звонит ИИ-агент",
-      "subheadline": "Власти считают допустимым прерывать звонки ИИ-агентов.",
-      "body": "Корейские власти дали понять, что человек не обязан продолжать разговор, если ему звонит ИИ-агент. Это одно из первых официальных правил для голосовых агентов, которые звонят от имени компаний и пользователей.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "When AI agents call, South Korea says it's OK to hang up",
-          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Южная Корея"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Южная Корея": "neutral"
-        },
-        "event": "regulation"
-      },
-      "importance": 5,
-      "id": "2026-12-31-13"
-    },
-    {
-      "section": "industry",
-      "headline": "Журнал NEJM AI сделал проверку с помощью ИИ обязательной частью рецензирования",
-      "subheadline": "ИИ-проверки стали стандартным этапом рецензирования рукописей в медицинском журнале.",
-      "body": "Журнал NEJM AI из семейства New England Journal of Medicine теперь проверяет рукописи с помощью ИИ на каждом этапе рецензирования. Раньше такие проверки были экспериментом, теперь это стандартная процедура.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-          "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "NEJM AI"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "NEJM AI": "neutral"
-        },
-        "event": "other"
-      },
-      "importance": 5,
-      "id": "2026-12-31-14"
-    },
-    {
-      "section": "industry",
-      "headline": "Китайский завод назвал условия окупаемости человекоподобного робота",
-      "subheadline": "Пока робот работает вдвое медленнее человека.",
-      "body": "Завод в Китае посчитал, при каких условиях человекоподобный робот окупится на производстве. Сейчас робот выполняет операции примерно в два раза медленнее рабочего, и это главный барьер для окупаемости.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Китайский завод назвал условия окупаемости человекоподобного робота. Пока он работает вдвое медленнее человека",
-          "url": "https://habr.com/ru/articles/1127136/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Китай"
-        ],
-        "sentiment": "neutral",
-        "entity_sentiment": {
-          "Китай": "neutral"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-31-15"
-    },
-    {
-      "section": "industry",
-      "headline": "Крупнейшие ИИ-артисты на Spotify за полгода потеряли 66% слушателей",
-      "subheadline": "Аудитория самых популярных сгенерированных исполнителей сократилась на две трети.",
-      "body": "Самые популярные музыкальные проекты на Spotify, созданные с помощью ИИ, за полгода потеряли около двух третей ежемесячных слушателей.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Крупнейшие ИИ‑артисты на Spotify потеряли 66% слушателей за полгода",
-          "url": "https://habr.com/ru/articles/1126968/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "Spotify"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Spotify": "neutral"
-        },
-        "event": "research"
-      },
-      "importance": 5,
-      "id": "2026-12-31-16"
-    },
-    {
-      "section": "hype",
-      "headline": "SpaceXSI Илона Маска, по сообщениям, обучала Grok на ответах Claude",
-      "subheadline": "Инженеры без разрешения дистиллировали модели Anthropic, а после жалобы компании доступ сотрудникам закрыли.",
-      "body": "По данным СМИ, инженеры SpaceX без разрешения использовали модели Anthropic для обучения Grok методом дистилляции: обучали свою модель на ответах Claude. Условия Anthropic это прямо запрещают. После жалоб представителей Anthropic SpaceX отключила сотрудникам доступ к её моделям. Официально компании эту историю не комментировали.",
-      "tier": "regular",
-      "sources": [
-        {
-          "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-          "type": "media"
-        }
-      ],
-      "related": [
-        {
-          "title": "SpaceX AI training scandal: Anthropic models used secretly to train Grok",
-          "url": "https://www.feedzop.com/en-in/news/technology/spacex-ai-training-scandal-anthropic-models-used-secretly",
-          "entities": [
-            "SpaceX",
-            "Grok",
-            "Anthropic"
-          ],
-          "sentiment": "negative"
-        }
-      ],
-      "unconfirmed": true,
-      "duplicate_note": null,
-      "tags": {
-        "entities": [
-          "SpaceX",
-          "Grok",
-          "Anthropic",
           "Claude",
-          "Elon Musk"
+          "Anthropic"
         ],
         "sentiment": "negative",
         "entity_sentiment": {
-          "SpaceX": "negative",
-          "Grok": "negative",
-          "Anthropic": "neutral",
-          "Claude": "neutral",
-          "Elon Musk": "negative"
-        },
-        "event": "incident"
-      },
-      "importance": 7,
-      "id": "2026-12-31-17"
-    },
-    {
-      "section": "hype",
-      "headline": "Продолжение: кражу кода Gemini расследует ФБР, Alphabet признала ущерб существенным",
-      "subheadline": null,
-      "body": "Alphabet назвала кражу кода Gemini 4 Hydrogen и Gemini 4 Carbon «существенной» (material), но не уточнила, были ли украдены веса моделей. Делом занимается ФБР.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Хакер похитил код Gemini, а ФБР это расследует",
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "type": "media"
-        },
-        {
-          "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "Хакер похитил код двух моделей Google Gemini",
-      "tags": {
-        "entities": [
-          "Google",
-          "Gemini",
-          "ФБР"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Google": "negative",
-          "Gemini": "negative",
-          "ФБР": "neutral"
-        },
-        "event": "incident"
-      },
-      "importance": 5,
-      "id": "2026-12-31-18"
-    },
-    {
-      "section": "hype",
-      "headline": "Продолжение: конгрессмен призвал Цукерберга уволить Александра Вана",
-      "subheadline": null,
-      "body": "После того как The New York Times опубликовала запись, конгрессмен Ро Ханна потребовал от Марка Цукерберга уволить главу ИИ в Meta. Ван заявил, что цитаты вырваны из контекста.",
-      "tier": "compact",
-      "sources": [
-        {
-          "title": "Meta AI chief Alexandr Wang apologizes over leaked remarks about humans and AI",
-          "url": "https://foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
-          "type": "media"
-        }
-      ],
-      "related": [],
-      "unconfirmed": false,
-      "duplicate_note": "Глава ИИ в Meta Александр Ван назвал людей «глупыми» и извинился после утечки записи",
-      "tags": {
-        "entities": [
-          "Alexandr Wang",
-          "Meta",
-          "Mark Zuckerberg"
-        ],
-        "sentiment": "negative",
-        "entity_sentiment": {
-          "Alexandr Wang": "negative",
-          "Meta": "negative",
-          "Mark Zuckerberg": "neutral"
+          "Claude": "negative",
+          "Anthropic": "negative"
         },
         "event": "criticism"
       },
       "importance": 5,
-      "id": "2026-12-31-19"
+      "id": "2027-01-01-6"
     },
     {
-      "section": "hype",
-      "headline": "Россиянам продают подписки на ChatGPT, а запросы уходят в дешёвый DeepSeek",
-      "subheadline": "Посредники берут деньги за доступ к ChatGPT и подменяют его другой моделью.",
-      "body": "По данным EADaily, сервисы-посредники продают россиянам подписку на ChatGPT, а на деле переадресуют запросы к более дешёвой модели DeepSeek. Пользователь платит за один продукт и получает другой, не зная об этом.",
+      "section": "models",
+      "headline": "TechCrunch: математика, которую придумывает ИИ, кажется странной даже экспертам",
+      "subheadline": "Математики говорят, что ИИ-модели находят непривычные подходы к доказательствам.",
+      "body": "Материал TechCrunch вышел на фоне заявлений ИИ-компаний о решении сложных математических задач. Математики, которых опросило издание, говорят, что ходы ИИ в доказательствах не похожи на те, что обычно выбирают люди.",
       "tier": "compact",
       "sources": [
         {
-          "title": "Дешевый DeepSeek под видом ChatGPT: россиян обманывают с подписками на ИИ",
-          "url": "https://eadaily.com/ru/news/2026/12/30/deshevyy-deepseek-pod-vidom-chatgpt-rossiyan-obmanyvayut-s-podpiskami-na-ii",
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
           "type": "media"
         }
       ],
@@ -654,20 +236,171 @@
       "duplicate_note": null,
       "tags": {
         "entities": [
-          "ChatGPT",
-          "DeepSeek",
-          "Россия"
+          "TechCrunch"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "TechCrunch": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2027-01-01-7"
+    },
+    {
+      "section": "platforms",
+      "headline": "Google и Harbor договорились о едином формате записи работы ИИ-агентов ATIF v2.0",
+      "subheadline": "Траектории агентов можно будет сравнивать, даже если они запущены в разных средах.",
+      "body": "ATIF — формат записи траекторий агента: шаги, вызовы инструментов, полученные результаты. Вторую версию Google и Harbor сделали общей, поэтому прогоны агентов из разных сред исполнения теперь можно записывать одинаково. Так проще сравнивать агентов при оценке и отладке.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+          "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Google",
+          "Harbor"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Google": "positive",
+          "Harbor": "positive"
+        },
+        "event": "partnership"
+      },
+      "importance": 7,
+      "id": "2027-01-01-8"
+    },
+    {
+      "section": "platforms",
+      "headline": "TestMu AI представила Embody — доступ ИИ-агентов к реальным устройствам и компьютерам",
+      "subheadline": "Агенты могут работать не в эмуляторах, а на настоящих устройствах и рабочих столах.",
+      "body": "Embody подключает ИИ-агентов к физическим устройствам и удалённым рабочим столам. Так приложения можно тестировать и автоматизировать в условиях, близких к тем, в которых работают пользователи.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+          "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "TestMu AI",
+          "Embody"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "TestMu AI": "positive",
+          "Embody": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2027-01-01-9"
+    },
+    {
+      "section": "platforms",
+      "headline": "Эксперимент Microsoft: что будет, если убрать из команды ИИ-агентов менеджера",
+      "subheadline": "Разбор на Хабре: как меняется работа мультиагентной системы без агента-координатора.",
+      "body": "Автор статьи на Хабре разбирает эксперимент Microsoft. В нём из команды ИИ-агентов убирали агента, который распределяет задачи, и смотрели, как агенты без него справляются с работой.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Эксперимент Microsoft: что будет, если «уволить» менеджера в команде ИИ-агентов?",
+          "url": "https://habr.com/ru/articles/1127316/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Microsoft"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Microsoft": "neutral"
+        },
+        "event": "research"
+      },
+      "importance": 5,
+      "id": "2027-01-01-10"
+    },
+    {
+      "section": "hype",
+      "headline": "Эдвард Сноуден назвал разработчиков ИИ, включая OpenAI и Anthropic, врагами человечества",
+      "subheadline": "Сноуден резко высказался о компаниях, которые делают популярные ИИ-модели.",
+      "body": "Среди разработчиков, которых критикует Сноуден, прямо названы OpenAI и Anthropic. Слова приводит runews24.ru. Первоисточник заявления издание не указывает.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Что скрывают нейросети? Жёсткое разоблачение Эдварда Сноудена",
+          "url": "https://runews24.ru/articles/31/12/2026/chto-skryivayut-nejroseti-zhestkoe-razoblachenie-edvarda-snoudena",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Edward Snowden",
+          "OpenAI",
+          "Anthropic"
         ],
         "sentiment": "negative",
         "entity_sentiment": {
-          "ChatGPT": "neutral",
-          "DeepSeek": "neutral",
-          "Россия": "neutral"
+          "Edward Snowden": "neutral",
+          "OpenAI": "negative",
+          "Anthropic": "negative"
         },
-        "event": "incident"
+        "event": "statement"
       },
       "importance": 5,
-      "id": "2026-12-31-20"
+      "id": "2027-01-01-11"
+    },
+    {
+      "section": "hype",
+      "headline": "Президент Microsoft Брэд Смит: ИИ удешевил кибератаки, а защита не успевает",
+      "subheadline": "По словам Смита, атаки стали дешевле, а средства защиты за ними не поспевают.",
+      "body": "Смит считает, что ИИ снизил затраты на кибератаки, а защита развивается медленнее. Заявление вышло на фоне новостей о краже кода моделей Gemini и атаке на Anthropic.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Нейросеть угрожает человечеству крахом: эксперты назвали точки удара",
+          "url": "https://www.nn.ru/text/world/2026/12/31/76865562/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Brad Smith",
+          "Microsoft"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Brad Smith": "neutral",
+          "Microsoft": "neutral"
+        },
+        "event": "statement"
+      },
+      "importance": 5,
+      "id": "2027-01-01-12"
     }
   ]
 }
