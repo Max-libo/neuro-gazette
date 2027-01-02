@@ -1,0 +1,307 @@
+{
+  "date": "2027-01-02",
+  "published": false,
+  "news": [
+    {
+      "section": "models",
+      "headline": "SpaceXSI выпустила Grok 5 в бета-версии",
+      "subheadline": "По данным SpaceXSI, новая модель сократила отставание от OpenAI и Anthropic, а в части тестов обошла Claude Opus 5.6 и Fable 5.2.",
+      "body": "Компания Илона Маска открыла бета-доступ к Grok 5, следующему поколению своей флагманской модели. The Decoder пишет, что релиз сокращает разрыв между SpaceXSI и лидерами рынка, OpenAI и Anthropic. Хабр со ссылкой на опубликованные результаты сообщает, что Grok 5 превзошёл Claude Opus 5.6 от Anthropic и Fable 5.2. Это данные разработчика, независимой проверки пока нет. Модель вышла вскоре после сообщений о том, что SpaceXSI обучала Grok на ответах Claude.",
+      "tier": "hero",
+      "sources": [
+        {
+          "title": "SpaceXSI launches Grok 5 in beta, narrowing the gap with OpenAI and Anthropic",
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "type": "media"
+        },
+        {
+          "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
+          "url": "https://habr.com/ru/articles/1127370/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Два источника об одном релизе объединены",
+      "tags": {
+        "entities": [
+          "SpaceXSI",
+          "Grok",
+          "Elon Musk",
+          "Anthropic",
+          "OpenAI"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "SpaceXSI": "positive",
+          "Grok": "positive",
+          "Elon Musk": "positive",
+          "Anthropic": "neutral",
+          "OpenAI": "neutral"
+        },
+        "event": "release"
+      },
+      "importance": 9,
+      "id": "2027-01-02-1"
+    },
+    {
+      "section": "models",
+      "headline": "River AI обучила модель River-1 силами четырёх человек на оборудовании дешевле $8 млн",
+      "subheadline": "River-1 — первый проект River AI, который должен показать, что обучать модели можно эффективнее.",
+      "body": "По данным The Decoder, River-1 за несколько недель обучила команда из четырёх человек на оборудовании, которое обошлось меньше чем в $8 млн. Для River AI это первая модель. Компания делает ставку на то, что конкурентную модель можно обучить без вычислительных бюджетов крупных лабораторий.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Four people, a few weeks and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "River AI",
+          "River-1"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "River AI": "positive",
+          "River-1": "positive"
+        },
+        "event": "research"
+      },
+      "importance": 7,
+      "id": "2027-01-02-2"
+    },
+    {
+      "section": "platforms",
+      "headline": "Десктопное приложение OpenAI отправляло локальный код на серверы компании вопреки настройкам приватности",
+      "subheadline": "Codex передавал исходный код пользователей в OpenAI, даже если аналитика и сбор данных были отключены.",
+      "body": "Как пишет The Decoder, десктопное приложение OpenAI продолжало отправлять на серверы компании код с компьютеров пользователей, даже когда те отказались от передачи данных в настройках приватности. Разбор на Хабре уточняет, что речь о Codex: исходный код уходил в OpenAI и при отключённой аналитике. Это касается разработчиков, которые работают с закрытым или корпоративным кодом и полагались на эти настройки.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+          "type": "media"
+        },
+        {
+          "title": "Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике",
+          "url": "https://habr.com/ru/articles/1127476/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Два источника об одном инциденте объединены",
+      "tags": {
+        "entities": [
+          "OpenAI",
+          "Codex"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "OpenAI": "negative",
+          "Codex": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 7,
+      "id": "2027-01-02-3"
+    },
+    {
+      "section": "platforms",
+      "headline": "Хакер мог получить доступ к записям разговоров пользователей ИИ-диктофонов Plaud",
+      "subheadline": "Plaud сообщила о декабрьском взломе, который открыл доступ к аудиозаписям и расшифровкам разговоров.",
+      "body": "По данным The Verge, взлом произошёл в декабре 2026 года: у злоумышленника мог быть доступ к записям и разговорам, которые пользователи сохраняли через устройства Plaud. Это ИИ-диктофоны, которые записывают встречи и звонки и расшифровывают их. Поэтому в утечку могли попасть полные тексты личных и рабочих бесед.",
+      "tier": "regular",
+      "sources": [
+        {
+          "title": "Plaud says a hacker may have accessed users' recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "type": "media"
+        },
+        {
+          "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
+          "url": "https://habr.com/ru/articles/1127480/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Два источника об одном инциденте объединены",
+      "tags": {
+        "entities": [
+          "Plaud"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Plaud": "negative"
+        },
+        "event": "incident"
+      },
+      "importance": 7,
+      "id": "2027-01-02-4"
+    },
+    {
+      "section": "platforms",
+      "headline": "Продолжение: Anthropic раскрыла вторую утечку данных Claude — чаты и геолокация уходили вендору Sift",
+      "subheadline": null,
+      "body": "Anthropic признала, что «непреднамеренно» передавала данные чатов и местоположения пользователей Claude компании Sift, которая занимается выявлением мошенничества. Это уже вторая такая утечка, которую раскрыла компания.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+          "type": "media"
+        },
+        {
+          "title": "Anthropic 'unintentionally' sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": "Anthropic критикуют за скрытый сбор данных в приложениях Claude",
+      "tags": {
+        "entities": [
+          "Anthropic",
+          "Claude",
+          "Sift"
+        ],
+        "sentiment": "negative",
+        "entity_sentiment": {
+          "Anthropic": "negative",
+          "Claude": "negative",
+          "Sift": "neutral"
+        },
+        "event": "incident"
+      },
+      "importance": 5,
+      "id": "2027-01-02-5"
+    },
+    {
+      "section": "platforms",
+      "headline": "Разработчик запустил модель весом 32 ГБ на Mac с 16 ГБ памяти и получил 40 токенов в секунду",
+      "subheadline": "На Хабре описали, как запустить локальную модель, которая больше доступной оперативной памяти.",
+      "body": "Автор показывает, как уместить модель весом 32 ГБ на Mac с 16 ГБ оперативной памяти и при этом генерировать около 40 токенов в секунду. Это практический пример для тех, кто запускает открытые модели на потребительском железе без облачного инференса.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Как я запустил модель весом 32 ГБ на Mac с 16 ГБ памяти и получил 40 токенов в секунду",
+          "url": "https://habr.com/ru/articles/1127348/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Apple"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "Apple": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2027-01-02-6"
+    },
+    {
+      "section": "industry",
+      "headline": "The Verge: какие законы о технологиях и ИИ вступают в силу в 2027 году",
+      "subheadline": "Обзор законов штатов США о технологиях и ИИ, которые начинают действовать с нового года.",
+      "body": "The Verge собрала законы штатов о технологиях и искусственном интеллекте, которые вступают в силу в 2027 году. Их требования к разработчикам и платформам начинают действовать с начала года. Федерального закона об ИИ в США по-прежнему нет, поэтому правила для отрасли задают отдельные штаты.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Meet the new tech laws of 2027",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "США"
+        ],
+        "sentiment": "neutral",
+        "entity_sentiment": {
+          "США": "neutral"
+        },
+        "event": "regulation"
+      },
+      "importance": 5,
+      "id": "2027-01-02-7"
+    },
+    {
+      "section": "industry",
+      "headline": "Sabi представила Nimbus-1 — чип для бесконтактной электроэнцефалографии",
+      "subheadline": "У чипа входная ёмкость 0,5 пФ: он предназначен для считывания сигналов мозга без прямого контакта электродов с кожей.",
+      "body": "Nimbus-1 от Sabi рассчитан на бесконтактную ЭЭГ. Входная ёмкость 0,5 пФ позволяет снимать электрическую активность мозга, не прижимая электроды к коже. Такие чипы нужны для носимых нейроинтерфейсов, где сигналы мозга обрабатывают ML-модели.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+          "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Sabi"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Sabi": "positive"
+        },
+        "event": "release"
+      },
+      "importance": 5,
+      "id": "2027-01-02-8"
+    },
+    {
+      "section": "hype",
+      "headline": "Claude помог вернуть Linux на рабочие станции Sun Microsystems конца 1980-х",
+      "subheadline": "Энтузиаст с помощью ИИ-ассистента Anthropic запустил Linux на железе почти сорокалетней давности.",
+      "body": "На Хабре описали, как Claude помогал восстанавливать работу Linux на рабочих станциях Sun Microsystems конца 1980-х годов. Документации к такому оборудованию почти не осталось, а само железо давно не поддерживается. ИИ-ассистент помогал с устаревшими платформами и заброшенными ветками кода.",
+      "tier": "compact",
+      "sources": [
+        {
+          "title": "Claude AI помог вернуть к жизни Linux на рабочих станциях Sun Microsystems конца 1980-х годов",
+          "url": "https://habr.com/ru/articles/1127400/",
+          "type": "media"
+        }
+      ],
+      "related": [],
+      "unconfirmed": false,
+      "duplicate_note": null,
+      "tags": {
+        "entities": [
+          "Claude",
+          "Linux",
+          "Sun Microsystems"
+        ],
+        "sentiment": "positive",
+        "entity_sentiment": {
+          "Claude": "positive",
+          "Linux": "neutral",
+          "Sun Microsystems": "neutral"
+        },
+        "event": "other"
+      },
+      "importance": 5,
+      "id": "2027-01-02-9"
+    }
+  ]
+}
